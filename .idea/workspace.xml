@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="02ba151e-a2b0-4fdf-aa30-60991061b3ae" name="Changes" comment="testi" />
+    <list default="true" id="02ba151e-a2b0-4fdf-aa30-60991061b3ae" name="Changes" comment="testi2" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -12,6 +12,9 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
   </component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
@@ -61,11 +64,19 @@
       <option name="presentableId" value="LOCAL−00001" />
       <updated>1713857891819</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL−00002" summary="testi2">
+      <option name="closed" value="true" />
+      <created>1713858176620</created>
+      <option name="number" value="LOCAL−00002" />
+      <option name="presentableId" value="LOCAL−00002" />
+      <updated>1713858176620</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="testi" />
-    <option name="LAST_COMMIT_MESSAGE" value="testi" />
+    <MESSAGE value="testi2" />
+    <option name="LAST_COMMIT_MESSAGE" value="testi2" />
   </component>
 </project>
