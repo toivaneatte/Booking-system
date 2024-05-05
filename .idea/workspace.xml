@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="testailua v2">
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="testailua v3">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README" beforeDir="false" afterPath="$PROJECT_DIR$/README" afterDir="false" />
     </list>
@@ -70,13 +70,35 @@
       <option name="presentableId" value="LOCAL−00004" />
       <updated>1714922263941</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL−00005" summary="testailua v3">
+      <option name="closed" value="true" />
+      <created>1714923170332</created>
+      <option name="number" value="LOCAL−00005" />
+      <option name="presentableId" value="LOCAL−00005" />
+      <updated>1714923170332</updated>
+    </task>
+    <task id="LOCAL−00006" summary="testailua v3">
+      <option name="closed" value="true" />
+      <created>1714923384176</created>
+      <option name="number" value="LOCAL−00006" />
+      <option name="presentableId" value="LOCAL−00006" />
+      <updated>1714923384176</updated>
+    </task>
+    <task id="LOCAL−00007" summary="testailua v3">
+      <option name="closed" value="true" />
+      <created>1714924052106</created>
+      <option name="number" value="LOCAL−00007" />
+      <option name="presentableId" value="LOCAL−00007" />
+      <updated>1714924052106</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="lisätty projekti" />
     <MESSAGE value="testailua" />
     <MESSAGE value="testailua v2" />
-    <option name="LAST_COMMIT_MESSAGE" value="testailua v2" />
+    <MESSAGE value="testailua v3" />
+    <option name="LAST_COMMIT_MESSAGE" value="testailua v3" />
   </component>
 </project>
