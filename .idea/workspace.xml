@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="lisätty projekti">
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="testailua v2">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README" beforeDir="false" afterPath="$PROJECT_DIR$/README" afterDir="false" />
     </list>
@@ -15,7 +15,6 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
-    <option name="UPDATE_TYPE" value="REBASE" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 8
@@ -57,11 +56,27 @@
       <option name="presentableId" value="LOCAL−00002" />
       <updated>1714920195929</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL−00003" summary="testailua">
+      <option name="closed" value="true" />
+      <created>1714921237396</created>
+      <option name="number" value="LOCAL−00003" />
+      <option name="presentableId" value="LOCAL−00003" />
+      <updated>1714921237396</updated>
+    </task>
+    <task id="LOCAL−00004" summary="testailua v2">
+      <option name="closed" value="true" />
+      <created>1714922263941</created>
+      <option name="number" value="LOCAL−00004" />
+      <option name="presentableId" value="LOCAL−00004" />
+      <updated>1714922263941</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="lisätty projekti" />
-    <option name="LAST_COMMIT_MESSAGE" value="lisätty projekti" />
+    <MESSAGE value="testailua" />
+    <MESSAGE value="testailua v2" />
+    <option name="LAST_COMMIT_MESSAGE" value="testailua v2" />
   </component>
 </project>
