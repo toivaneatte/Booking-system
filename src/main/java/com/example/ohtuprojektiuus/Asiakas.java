@@ -17,5 +17,7 @@ public class Asiakas {
      */
     public String nimi;
 
+    public int moi;
+
 
 }
