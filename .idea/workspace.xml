@@ -6,7 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="testailua v2">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Toimipiste.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Toimipiste.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Lasku.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Lasku.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Palvelu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Palvelu.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -139,7 +140,14 @@
       <option name="project" value="LOCAL" />
       <updated>1714997963539</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL−00012" summary="testailua v2">
+      <option name="closed" value="true" />
+      <created>1714999874869</created>
+      <option name="number" value="LOCAL−00012" />
+      <option name="presentableId" value="LOCAL−00012" />
+      <updated>1714999874869</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
