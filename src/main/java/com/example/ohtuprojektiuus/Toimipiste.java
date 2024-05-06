@@ -1,7 +1,7 @@
 package com.example.ohtuprojektiuus;
 
 /**
- * Luokka sisältää toimipisteen tiedot
+ * Toimipiste uokka sisältää toimipisteen tiedot
  */
 public class Toimipiste {
 
@@ -36,48 +36,48 @@ public class Toimipiste {
     public String toimipistePuhelin;
 
     /**
-     * Toimipisteen tunnuksen palauttaminen
-     * @return toimipisteen tunnus kokonaislukuna
+     * Toimipisteen tunnuksen palauttaminen kokonaislukuna
+     * @return toimipisteen tunnus
      */
     public int getToimipisteTunnus() {
         return toimipisteTunnus;
     }
 
     /**
-     * Toimipisteen nimen palauttaminen
-     * @return toimipisteen nimi merkkijonona
+     * Toimipisteen nimen palauttaminen merkkijonona
+     * @return toimipisteen nimi
      */
     public String getToimipisteNimi() {
         return toimipisteNimi;
     }
 
     /**
-     * Toimipisteen osoitteen palauttaminen
-     * @return toimipisteen osoite merkkijonona
+     * Toimipisteen osoitteen palauttaminen merkkijonona
+     * @return toimipisteen osoite
      */
     public String getToimipisteOsoite() {
         return toimipisteOsoite;
     }
 
     /**
-     * Toimipisteen postinumeron palauttaminen
-     * @return toimipisteen postinumero merkkijonona
+     * Toimipisteen postinumeron palauttaminen merkkijonona
+     * @return toimipisteen postinumero
      */
     public String getToimipistePostinro() {
         return toimipistePostinro;
     }
 
     /**
-     * Toimipisteen postitoimipaikan palauttaminen
-     * @return toimipisteen postitoimipaikka merkkijonona
+     * Toimipisteen postitoimipaikan palauttaminen merkkijonona
+     * @return toimipisteen postitoimipaikka
      */
     public String getToimipistePostitoimipaikka() {
         return toimipistePostitoimipaikka;
     }
 
     /**
-     * Toimipisteen puhelimen palauttaminen
-     * @return toimipisteen puhelin merkkijonona
+     * Toimipisteen puhelimen palauttaminen merkkijonona
+     * @return toimipisteen puhelin
      */
     public String getToimipistePuhelin() {
         return toimipistePuhelin;
