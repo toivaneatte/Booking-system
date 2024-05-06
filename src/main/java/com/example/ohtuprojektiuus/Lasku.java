@@ -1,5 +1,8 @@
 package com.example.ohtuprojektiuus;
 
+/**
+ * Luokka laskun tiedoille
+ */
 public class Lasku {
     /**
      * Laskun tunnus
@@ -30,10 +33,12 @@ public class Lasku {
      */
     public double laskunAlv;
 
-/**
- * Get- ja setmetodit
- */
+    /**
+     * Palauttaa laskun tunnuksen kokonaislukuna
+     * @return laskun tunnus
+     */
     public int getLaskuTunnus() {
+
         return laskuTunnus;
     }
 

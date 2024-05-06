@@ -34,56 +34,56 @@ public class Palvelu {
     public int tpID;
 
     /**
-     * Palauttaa palvelun ID:n
-     * @return palvelun ID kokonaislukuna
+     * Palauttaa palvelun ID:n kokonaislukuna
+     * @return palvelun ID
      */
     public int getPalveluID() {
         return palveluID;
     }
 
     /**
-     * Palauttaa palvelun nimen
-     * @return palvelun nimi merkkijonona
+     * Palauttaa palvelun nimen merkkijonona
+     * @return palvelun nimi
      */
     public String getpNimi() {
         return pNimi;
     }
 
     /**
-     * Palauttaa palvelun tyypin
-     * @return palvelun tyyppi merkkijonona
+     * Palauttaa palvelun tyypin merkkijonona
+     * @return palvelun tyyppi
      */
     public String getpTyyppi() {
         return pTyyppi;
     }
 
     /**
-     * Palauttaa palvelun kuvauksen
-     * @return palvelun kuvaus merkkijonona
+     * Palauttaa palvelun kuvauksen merkkijonona
+     * @return palvelun kuvaus
      */
     public String getKuvaus() {
         return kuvaus;
     }
 
     /**
-     * Palauttaa palvelun hinnan
-     * @return palvelun hinta desimaalilukuna
+     * Palauttaa palvelun hinnan desimaalilukuna
+     * @return palvelun hinta
      */
     public Double getHinta() {
         return hinta;
     }
 
     /**
-     * Palauttaa toimipisteen ID:n
-     * @return toimipisteen ID kokonaislukuna
+     * Palauttaa toimipisteen ID:n kokonaislukuna
+     * @return toimipisteen ID
      */
     public int getTpID() {
         return tpID;
     }
 
     /**
-     * Palauttaa palvelun hinnan alv
-     * @return palvelun hinnan alv desimaalilukuna
+     * Palauttaa palvelun hinnan alv desimaalilukuna
+     * @return palvelun hinnan alv
      */
     public Double getAlv() {
         return alv;
