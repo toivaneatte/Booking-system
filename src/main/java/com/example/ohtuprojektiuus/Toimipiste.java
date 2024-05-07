@@ -8,126 +8,126 @@ public class Toimipiste {
     /**
      * Toimipisteen tunnus
      */
-    public int toimipisteTunnus;
+    public int toimipiste_ID;
 
     /**
      * Toimipisteen nimi
      */
-    public String toimipisteNimi;
+    public String nimi;
 
     /**
      * Toimipisteen osoite
      */
-    public String toimipisteOsoite;
+    public String osoite;
 
     /**
      * Toimipisteen postinumero
      */
-    public String toimipistePostinro;
+    public String postinro;
 
     /**
      * Toimipisteen postitoimipaikka
      */
-    public String toimipistePostitoimipaikka;
+    public String postitoimipaikka;
 
     /**
      * Toimipisteen puhelin
      */
-    public String toimipistePuhelin;
+    public String puhelin;
 
     /**
      * Toimipisteen tunnuksen palauttaminen kokonaislukuna
      * @return toimipisteen tunnus
      */
-    public int getToimipisteTunnus() {
-        return toimipisteTunnus;
+    public int getToimipiste_ID () {
+        return toimipiste_ID;
     }
 
     /**
      * Toimipisteen nimen palauttaminen merkkijonona
      * @return toimipisteen nimi
      */
-    public String getToimipisteNimi() {
-        return toimipisteNimi;
+    public String getNimi() {
+        return nimi;
     }
 
     /**
      * Toimipisteen osoitteen palauttaminen merkkijonona
      * @return toimipisteen osoite
      */
-    public String getToimipisteOsoite() {
-        return toimipisteOsoite;
+    public String getOsoite() {
+        return osoite;
     }
 
     /**
      * Toimipisteen postinumeron palauttaminen merkkijonona
      * @return toimipisteen postinumero
      */
-    public String getToimipistePostinro() {
-        return toimipistePostinro;
+    public String getPostinro() {
+        return postinro;
     }
 
     /**
      * Toimipisteen postitoimipaikan palauttaminen merkkijonona
      * @return toimipisteen postitoimipaikka
      */
-    public String getToimipistePostitoimipaikka() {
-        return toimipistePostitoimipaikka;
+    public String getPostitoimipaikka() {
+        return postitoimipaikka;
     }
 
     /**
      * Toimipisteen puhelimen palauttaminen merkkijonona
      * @return toimipisteen puhelin
      */
-    public String getToimipistePuhelin() {
-        return toimipistePuhelin;
+    public String getPuhelin() {
+        return puhelin;
     }
 
     /**
      * Toimipisteen tunnuksen asettaminen
-     * @param toimipisteTunnus asetettu toimipisteen tunnus
+     * @param toimipiste_ID asetettu toimipisteen tunnus
      */
-    public void setToimipisteTunnus(int toimipisteTunnus) {
-        this.toimipisteTunnus = toimipisteTunnus;
+    public void setToimipiste_ID(int toimipiste_ID) {
+        this.toimipiste_ID = toimipiste_ID;
     }
 
     /**
      * Asettaa toimipisteelle nimen
-     * @param toimipisteNimi asetettu toimipisteen nimi
+     * @param nimi asetettu toimipisteen nimi
      */
-    public void setToimipisteNimi(String toimipisteNimi) {
-        this.toimipisteNimi = toimipisteNimi;
+    public void setNimi(String nimi) {
+        this.nimi = nimi;
     }
 
     /**
      * Asettaa toimipisteelle osoitteen
-     * @param toimipisteOsoite asetettu toimipisteen osoite
+     * @param osoite asetettu toimipisteen osoite
      */
-    public void setToimipisteOsoite(String toimipisteOsoite) {
-        this.toimipisteOsoite = toimipisteOsoite;
+    public void setOsoite(String osoite) {
+        this.osoite = osoite;
     }
 
     /**
      * Asettaa toimipisteelle postinumeron
-     * @param toimipistePostinro asetettu toimipisteen postinumero
+     * @param Postinro asetettu toimipisteen postinumero
      */
-    public void setToimipistePostinro(String toimipistePostinro) {
-        this.toimipistePostinro = toimipistePostinro;
+    public void setPostinro(String Postinro) {
+        this.postinro = Postinro;
     }
 
     /**
      * Asettaa toimipisteelle postitoimipaikan
-     * @param toimipistePostitoimipaikka asetettu toimipisteen postitoimipaikka
+     * @param Postitoimipaikka asetettu toimipisteen postitoimipaikka
      */
-    public void setToimipistePostitoimipaikka(String toimipistePostitoimipaikka) {
-        this.toimipistePostitoimipaikka = toimipistePostitoimipaikka;
+    public void setPostitoimipaikka(String Postitoimipaikka) {
+        this.postitoimipaikka = Postitoimipaikka;
     }
 
     /**
      * Asettaa toimipisteelle puhelimen
-     * @param toimipistePuhelin asetettu toimipisteen puhelin
+     * @param Puhelin asetettu toimipisteen puhelin
      */
-    public void setToimipistePuhelin(String toimipistePuhelin) {
-        this.toimipistePuhelin = toimipistePuhelin;
+    public void setPuhelin(String Puhelin) {
+        this.puhelin = Puhelin;
     }
 }
