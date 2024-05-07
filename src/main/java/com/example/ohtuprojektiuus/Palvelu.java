@@ -7,15 +7,15 @@ public class Palvelu {
     /**
      * Tietyn palvelun ID
      */
-    public int palveluID;
+    public int palvelu_ID;
     /**
      * Palvelun nimi
      */
-    public String pNimi;
+    public String nimi;
     /**
      * Palvelun tyyppi
      */
-    public String pTyyppi;
+    public String tyyppi;
     /**
      * Palvelun kuvaus
      */
@@ -31,30 +31,30 @@ public class Palvelu {
     /**
      * toimipisteen ID
      */
-    public int tpID;
+    public int toimipiste_ID;
 
     /**
      * Palauttaa palvelun ID:n kokonaislukuna
      * @return palvelun ID
      */
-    public int getPalveluID() {
-        return palveluID;
+    public int getPalvelu_ID() {
+        return palvelu_ID;
     }
 
     /**
      * Palauttaa palvelun nimen merkkijonona
      * @return palvelun nimi
      */
-    public String getpNimi() {
-        return pNimi;
+    public String getNimi() {
+        return nimi;
     }
 
     /**
      * Palauttaa palvelun tyypin merkkijonona
      * @return palvelun tyyppi
      */
-    public String getpTyyppi() {
-        return pTyyppi;
+    public String getTyyppi() {
+        return tyyppi;
     }
 
     /**
@@ -77,8 +77,8 @@ public class Palvelu {
      * Palauttaa toimipisteen ID:n kokonaislukuna
      * @return toimipisteen ID
      */
-    public int getTpID() {
-        return tpID;
+    public int getToimipiste_ID() {
+        return toimipiste_ID;
     }
 
     /**
@@ -107,10 +107,10 @@ public class Palvelu {
 
     /**
      * Asettaa palvelun ID:n
-     * @param palveluID asetettu palvelun ID
+     * @param palvelu_ID asetettu palvelun ID
      */
-    public void setPalveluID(int palveluID) {
-        this.palveluID = palveluID;
+    public void setPalvelu_ID(int palvelu_ID) {
+        this.palvelu_ID = palvelu_ID;
     }
 
     /**
@@ -123,25 +123,25 @@ public class Palvelu {
 
     /**
      * Asettaa palvelun nimen
-     * @param pNimi asetettu palvelun nimi
+     * @param nimi asetettu palvelun nimi
      */
-    public void setpNimi(String pNimi) {
-        this.pNimi = pNimi;
+    public void setNimi(String nimi) {
+        this.nimi = nimi;
     }
 
     /**
      * Asettaa palvelun tyypin
-     * @param pTyyppi asetettu palvelun tyyppi
+     * @param tyyppi asetettu palvelun tyyppi
      */
-    public void setpTyyppi(String pTyyppi) {
-        this.pTyyppi = pTyyppi;
+    public void setTyyppi(String tyyppi) {
+        this.tyyppi = tyyppi;
     }
 
     /**
      * Asettaa palvelun ID:n
-     * @param tpID asetettu palvelun ID
+     * @param toimipiste_ID asetettu palvelun ID
      */
-    public void setTpID(int tpID) {
-        this.tpID = tpID;
+    public void setToimipiste_ID(int toimipiste_ID) {
+        this.toimipiste_ID = toimipiste_ID;
     }
 }
