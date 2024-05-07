@@ -1,0 +1,20 @@
+Index: src/main/java/com/example/ohtuprojektiuus/Varaus.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>package com.example.ohtuprojektiuus;\n\npublic class Varaus {\n}\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/main/java/com/example/ohtuprojektiuus/Varaus.java b/src/main/java/com/example/ohtuprojektiuus/Varaus.java
+--- a/src/main/java/com/example/ohtuprojektiuus/Varaus.java	
++++ b/src/main/java/com/example/ohtuprojektiuus/Varaus.java	
+@@ -1,4 +1,9 @@
+ package com.example.ohtuprojektiuus;
+ 
++import java.util.Date;
++
+ public class Varaus {
++
++    public Date varausPvm;
++    public
+ }

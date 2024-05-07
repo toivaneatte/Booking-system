@@ -1,0 +1,387 @@
+Index: src/main/java/com/example/ohtuprojektiuus/Varaus.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>package com.example.ohtuprojektiuus;\n\nimport java.util.Date;\n\n/**\n * Tämä luokka sisältää varauksen tiedot\n */\npublic class Varaus {\n\n    /**\n     * Varauksen tunnus\n     */\n    public int varausTunnus;\n    /**\n     * Päivämäärä, jolloin varaus alkaa\n     */\n    public Date varausAlkuPvm;\n\n    /**\n     * Päivämäärä, jolloin varaus loppuu\n     */\n    public Date varausLoppuPvm;\n    /**\n     * Asiakkaan tunnus\n     */\n    public int asiakasTunnus;\n\n    /**\n     * Laskun tunnus\n     */\n    public int laskuTunnus;\n    /**\n     * Toimipisteen tunnus\n     */\n    public int toimiPisteTunnus;\n\n    /**\n     * Haetaan varauksen tunnus\n     * @return varauksen tunnus\n     */\n    public int getVarausTunnus() {\n        return varausTunnus;\n    }\n\n    /**\n     * Asetetaan varauksen tunnus\n     * @param varausTunnus varauksen tunnus\n     */\n    public void setVarausTunnus(int varausTunnus) {\n        this.varausTunnus = varausTunnus;\n    }\n\n    /**\n     * Haetaan varauksen alkupäivämäärä\n     * @return varauksen alkupäivämäärä\n     */\n    public Date getVarausAlkuPvm() {\n        return varausAlkuPvm;\n    }\n\n    /**\n     * Asetetaan varauksen alkupäivämäärä\n     * @param varausAlkuPvm Varauksen alkupäivämäärä\n     */\n    public void setVarausAlkuPvm(Date varausAlkuPvm) {\n        this.varausAlkuPvm = varausAlkuPvm;\n    }\n\n    /**\n     * Haetaan varauksen loppumispäivämäärä\n     * @return varauksen loppumispäivämäärä\n     */\n    public Date getVarausLoppuPvm() {\n        return varausLoppuPvm;\n    }\n\n    /**\n     * Asetetaan varauksen loppumispäivämäärä\n     * @param varausLoppuPvm Varauksen loppupäivämäärä\n     */\n    public void setVarausLoppuPvm(Date varausLoppuPvm) {\n        this.varausLoppuPvm = varausLoppuPvm;\n    }\n\n    /**\n     * Haetaan asiakkaan tunnus\n     * @return asiakkaan tunnus\n     */\n    public int getAsiakasTunnus() {\n        return asiakasTunnus;\n    }\n\n    /**\n     * Asetetaan asiakkaan tunnus\n     * @param asiakasTunnus Asiakkaan tunnus\n     */\n    public void setAsiakasTunnus(int asiakasTunnus) {\n        this.asiakasTunnus = asiakasTunnus;\n    }\n\n    /**\n     * Haetaan laskun tunnus\n     * @return laskun tunnus\n     */\n    public int getLaskuTunnus() {\n        return laskuTunnus;\n    }\n\n    /**\n     * Asetetaan laskun tunnus\n     * @param laskuTunnus laskun tunnus\n     */\n    public void setLaskuTunnus(int laskuTunnus) {\n        this.laskuTunnus = laskuTunnus;\n    }\n\n    /**\n     * Haetaan toimipisteen tunnus\n     * @return toimipisteen tunnus\n     */\n    public int getToimiPisteTunnus() {\n        return toimiPisteTunnus;\n    }\n\n    /**\n     * Asetetaan toimipisteen tunnus\n     * @param toimiPisteTunnus toimipisteen tunnus\n     */\n    public void setToimiPisteTunnus(int toimiPisteTunnus) {\n        this.toimiPisteTunnus = toimiPisteTunnus;\n    }\n}\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/main/java/com/example/ohtuprojektiuus/Varaus.java b/src/main/java/com/example/ohtuprojektiuus/Varaus.java
+--- a/src/main/java/com/example/ohtuprojektiuus/Varaus.java	
++++ b/src/main/java/com/example/ohtuprojektiuus/Varaus.java	
+@@ -10,123 +10,123 @@
+     /**
+      * Varauksen tunnus
+      */
+-    public int varausTunnus;
++    public int varaus_ID;
+     /**
+      * Päivämäärä, jolloin varaus alkaa
+      */
+-    public Date varausAlkuPvm;
++    public Date varattu_pvm;
+ 
+     /**
+      * Päivämäärä, jolloin varaus loppuu
+      */
+-    public Date varausLoppuPvm;
++    public Date varattu_loppu_pvm;
+     /**
+      * Asiakkaan tunnus
+      */
+-    public int asiakasTunnus;
++    public int asiakas_ID;
+ 
+     /**
+      * Laskun tunnus
+      */
+-    public int laskuTunnus;
++    public int lasku_ID;
+     /**
+      * Toimipisteen tunnus
+      */
+-    public int toimiPisteTunnus;
++    public int toimipiste_ID;
+ 
+     /**
+      * Haetaan varauksen tunnus
+      * @return varauksen tunnus
+      */
+-    public int getVarausTunnus() {
+-        return varausTunnus;
++    public int getVaraus_ID() {
++        return varaus_ID;
+     }
+ 
+     /**
+      * Asetetaan varauksen tunnus
+-     * @param varausTunnus varauksen tunnus
++     * @param varaus_ID varauksen tunnus
+      */
+-    public void setVarausTunnus(int varausTunnus) {
+-        this.varausTunnus = varausTunnus;
++    public void setVaraus_ID(int varaus_ID) {
++        this.varaus_ID = varaus_ID;
+     }
+ 
+     /**
+      * Haetaan varauksen alkupäivämäärä
+      * @return varauksen alkupäivämäärä
+      */
+-    public Date getVarausAlkuPvm() {
+-        return varausAlkuPvm;
++    public Date getVarattu_pvm() {
++        return varattu_pvm;
+     }
+ 
+     /**
+      * Asetetaan varauksen alkupäivämäärä
+-     * @param varausAlkuPvm Varauksen alkupäivämäärä
++     * @param varattu_pvm Varauksen alkupäivämäärä
+      */
+-    public void setVarausAlkuPvm(Date varausAlkuPvm) {
+-        this.varausAlkuPvm = varausAlkuPvm;
++    public void setVarattu_pvm(Date varattu_pvm) {
++        this.varattu_pvm = varattu_pvm;
+     }
+ 
+     /**
+      * Haetaan varauksen loppumispäivämäärä
+      * @return varauksen loppumispäivämäärä
+      */
+-    public Date getVarausLoppuPvm() {
+-        return varausLoppuPvm;
++    public Date getVarattu_loppu_pvm() {
++        return varattu_loppu_pvm;
+     }
+ 
+     /**
+      * Asetetaan varauksen loppumispäivämäärä
+-     * @param varausLoppuPvm Varauksen loppupäivämäärä
++     * @param varattu_loppu_pvm Varauksen loppupäivämäärä
+      */
+-    public void setVarausLoppuPvm(Date varausLoppuPvm) {
+-        this.varausLoppuPvm = varausLoppuPvm;
++    public void setVarattu_loppu_pvm(Date varattu_loppu_pvm) {
++        this.varattu_loppu_pvm = varattu_loppu_pvm;
+     }
+ 
+     /**
+      * Haetaan asiakkaan tunnus
+      * @return asiakkaan tunnus
+      */
+-    public int getAsiakasTunnus() {
+-        return asiakasTunnus;
++    public int getAsiakas_ID() {
++        return asiakas_ID;
+     }
+ 
+     /**
+      * Asetetaan asiakkaan tunnus
+-     * @param asiakasTunnus Asiakkaan tunnus
++     * @param asiakas_ID Asiakkaan tunnus
+      */
+-    public void setAsiakasTunnus(int asiakasTunnus) {
+-        this.asiakasTunnus = asiakasTunnus;
++    public void setAsiakas_ID(int asiakas_ID) {
++        this.asiakas_ID = asiakas_ID;
+     }
+ 
+     /**
+      * Haetaan laskun tunnus
+      * @return laskun tunnus
+      */
+-    public int getLaskuTunnus() {
+-        return laskuTunnus;
++    public int getLasku_ID() {
++        return lasku_ID;
+     }
+ 
+     /**
+      * Asetetaan laskun tunnus
+-     * @param laskuTunnus laskun tunnus
++     * @param lasku_ID laskun tunnus
+      */
+-    public void setLaskuTunnus(int laskuTunnus) {
+-        this.laskuTunnus = laskuTunnus;
++    public void setLasku_ID(int lasku_ID) {
++        this.lasku_ID = lasku_ID;
+     }
+ 
+     /**
+      * Haetaan toimipisteen tunnus
+      * @return toimipisteen tunnus
+      */
+-    public int getToimiPisteTunnus() {
+-        return toimiPisteTunnus;
++    public int getToimipiste_ID() {
++        return toimipiste_ID;
+     }
+ 
+     /**
+      * Asetetaan toimipisteen tunnus
+-     * @param toimiPisteTunnus toimipisteen tunnus
++     * @param toimipiste_ID toimipisteen tunnus
+      */
+-    public void setToimiPisteTunnus(int toimiPisteTunnus) {
+-        this.toimiPisteTunnus = toimiPisteTunnus;
++    public void setToimipiste_ID(int toimipiste_ID) {
++        this.toimipiste_ID = toimipiste_ID;
+     }
+ }
+Index: .idea/workspace.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+><?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project version=\"4\">\n  <component name=\"AutoImportSettings\">\n    <option name=\"autoReloadType\" value=\"SELECTIVE\" />\n  </component>\n  <component name=\"ChangeListManager\">\n    <list default=\"true\" id=\"0a90df54-fe71-409e-93ab-4019a988c104\" name=\"Changes\" comment=\"testailua v2\">\n      <change beforePath=\"$PROJECT_DIR$/.idea/workspace.xml\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/.idea/workspace.xml\" afterDir=\"false\" />\n      <change beforePath=\"$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Palvelu.java\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Palvelu.java\" afterDir=\"false\" />\n      <change beforePath=\"$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Toimipiste.java\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Toimipiste.java\" afterDir=\"false\" />\n    </list>\n    <option name=\"SHOW_DIALOG\" value=\"false\" />\n    <option name=\"HIGHLIGHT_CONFLICTS\" value=\"true\" />\n    <option name=\"HIGHLIGHT_NON_ACTIVE_CHANGELIST\" value=\"false\" />\n    <option name=\"LAST_RESOLUTION\" value=\"IGNORE\" />\n  </component>\n  <component name=\"FileTemplateManagerImpl\">\n    <option name=\"RECENT_TEMPLATES\">\n      <list>\n        <option value=\"JavaFXApplication\" />\n        <option value=\"FxmlFile\" />\n        <option value=\"Class\" />\n      </list>\n    </option>\n  </component>\n  <component name=\"Git.Settings\">\n    <option name=\"RECENT_GIT_ROOT_PATH\" value=\"$PROJECT_DIR$\" />\n  </component>\n  <component name=\"GitToolBoxStore\">\n    <option name=\"projectConfigVersion\" value=\"5\" />\n  </component>\n  <component name=\"ProjectColorInfo\">{\n  &quot;associatedIndex&quot;: 8\n}</component>\n  <component name=\"ProjectId\" id=\"2g3Ghjx2QeBG0PQFVdjYtsjGsvb\" />\n  <component name=\"ProjectLevelVcsManager\" settingsEditedManually=\"true\" />\n  <component name=\"ProjectViewState\">\n    <option name=\"hideEmptyMiddlePackages\" value=\"true\" />\n    <option name=\"showLibraryContents\" value=\"true\" />\n  </component>\n  <component name=\"PropertiesComponent\">{\n  &quot;keyToString&quot;: {\n    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,\n    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,\n    &quot;git-widget-placeholder&quot;: &quot;main&quot;,\n    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,\n    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;\n  }\n}</component>\n  <component name=\"SharedIndexes\">\n    <attachedChunks>\n      <set>\n        <option value=\"jdk-21.0.1-corretto-21.0.1-f644763e9732-557044da\" />\n      </set>\n    </attachedChunks>\n  </component>\n  <component name=\"SpellCheckerSettings\" RuntimeDictionaries=\"0\" Folders=\"0\" CustomDictionaries=\"0\" DefaultDictionary=\"application-level\" UseSingleDictionary=\"true\" transferred=\"true\" />\n  <component name=\"TaskManager\">\n    <task active=\"true\" id=\"Default\" summary=\"Default task\">\n      <changelist id=\"0a90df54-fe71-409e-93ab-4019a988c104\" name=\"Changes\" comment=\"\" />\n      <created>1714918975246</created>\n      <option name=\"number\" value=\"Default\" />\n      <option name=\"presentableId\" value=\"Default\" />\n      <updated>1714918975246</updated>\n    </task>\n    <task id=\"LOCAL−00001\" summary=\"lisätty projekti\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1714919776490</created>\n      <option name=\"number\" value=\"LOCAL−00001\" />\n      <option name=\"presentableId\" value=\"LOCAL−00001\" />\n      <updated>1714919776490</updated>\n    </task>\n    <task id=\"LOCAL−00002\" summary=\"lisätty projekti\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1714920195929</created>\n      <option name=\"number\" value=\"LOCAL−00002\" />\n      <option name=\"presentableId\" value=\"LOCAL−00002\" />\n      <updated>1714920195929</updated>\n    </task>\n    <task id=\"LOCAL−00003\" summary=\"testailua\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1714921237396</created>\n      <option name=\"number\" value=\"LOCAL−00003\" />\n      <option name=\"presentableId\" value=\"LOCAL−00003\" />\n      <updated>1714921237396</updated>\n    </task>\n    <task id=\"LOCAL−00004\" summary=\"testailua v2\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1714922263941</created>\n      <option name=\"number\" value=\"LOCAL−00004\" />\n      <option name=\"presentableId\" value=\"LOCAL−00004\" />\n      <updated>1714922263941</updated>\n    </task>\n    <task id=\"LOCAL−00005\" summary=\"testailua v3\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1714923170332</created>\n      <option name=\"number\" value=\"LOCAL−00005\" />\n      <option name=\"presentableId\" value=\"LOCAL−00005\" />\n      <updated>1714923170332</updated>\n    </task>\n    <task id=\"LOCAL−00006\" summary=\"testailua v3\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1714923384176</created>\n      <option name=\"number\" value=\"LOCAL−00006\" />\n      <option name=\"presentableId\" value=\"LOCAL−00006\" />\n      <updated>1714923384176</updated>\n    </task>\n    <task id=\"LOCAL−00007\" summary=\"testailua v3\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1714924052106</created>\n      <option name=\"number\" value=\"LOCAL−00007\" />\n      <option name=\"presentableId\" value=\"LOCAL−00007\" />\n      <updated>1714924052106</updated>\n    </task>\n    <task id=\"LOCAL-00008\" summary=\"testailua v2\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1714925346663</created>\n      <option name=\"number\" value=\"00008\" />\n      <option name=\"presentableId\" value=\"LOCAL-00008\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1714925346663</updated>\n    </task>\n    <task id=\"LOCAL-00009\" summary=\"testailua v2\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1714927081303</created>\n      <option name=\"number\" value=\"00009\" />\n      <option name=\"presentableId\" value=\"LOCAL-00009\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1714927081303</updated>\n    </task>\n    <task id=\"LOCAL-00010\" summary=\"testailua v2\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1714997482841</created>\n      <option name=\"number\" value=\"00010\" />\n      <option name=\"presentableId\" value=\"LOCAL-00010\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1714997482841</updated>\n    </task>\n    <task id=\"LOCAL-00011\" summary=\"testailua v2\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1714997963539</created>\n      <option name=\"number\" value=\"00011\" />\n      <option name=\"presentableId\" value=\"LOCAL-00011\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1714997963539</updated>\n    </task>\n    <task id=\"LOCAL-00012\" summary=\"testailua v3\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1715000691747</created>\n      <option name=\"number\" value=\"00012\" />\n      <option name=\"presentableId\" value=\"LOCAL-00012\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1715000691747</updated>\n    </task>\n    <task id=\"LOCAL-00013\" summary=\"testailua v3\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1715001398740</created>\n      <option name=\"number\" value=\"00013\" />\n      <option name=\"presentableId\" value=\"LOCAL-00013\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1715001398740</updated>\n    </task>\n    <task id=\"LOCAL-00014\" summary=\"testailua v2\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1715003064395</created>\n      <option name=\"number\" value=\"00014\" />\n      <option name=\"presentableId\" value=\"LOCAL-00014\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1715003064395</updated>\n    </task>\n    <option name=\"localTasksCounter\" value=\"15\" />\n    <servers />\n  </component>\n  <component name=\"VcsManagerConfiguration\">\n    <MESSAGE value=\"lisätty projekti\" />\n    <MESSAGE value=\"testailua\" />\n    <MESSAGE value=\"testailua v3\" />\n    <MESSAGE value=\"testailua v2\" />\n    <option name=\"LAST_COMMIT_MESSAGE\" value=\"testailua v2\" />\n  </component>\n</project>
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/workspace.xml b/.idea/workspace.xml
+--- a/.idea/workspace.xml	
++++ b/.idea/workspace.xml	
+@@ -4,178 +4,44 @@
+     <option name="autoReloadType" value="SELECTIVE" />
+   </component>
+   <component name="ChangeListManager">
+-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="testailua v2">
+-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Palvelu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Palvelu.java" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Toimipiste.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Toimipiste.java" afterDir="false" />
++    <list default="true" id="21a1eb0c-5905-42c6-aea1-ee5a713edfa9" name="Changes" comment="testailua v3">
++      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" />
++      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Varaus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Varaus.java" afterDir="false" />
+     </list>
+     <option name="SHOW_DIALOG" value="false" />
+     <option name="HIGHLIGHT_CONFLICTS" value="true" />
+     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+     <option name="LAST_RESOLUTION" value="IGNORE" />
+   </component>
+-  <component name="FileTemplateManagerImpl">
+-    <option name="RECENT_TEMPLATES">
+-      <list>
+-        <option value="JavaFXApplication" />
+-        <option value="FxmlFile" />
+-        <option value="Class" />
+-      </list>
+-    </option>
+-  </component>
+-  <component name="Git.Settings">
+-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+-  </component>
+-  <component name="GitToolBoxStore">
+-    <option name="projectConfigVersion" value="5" />
+-  </component>
+-  <component name="ProjectColorInfo">{
+-  &quot;associatedIndex&quot;: 8
+-}</component>
+-  <component name="ProjectId" id="2g3Ghjx2QeBG0PQFVdjYtsjGsvb" />
+   <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+-  <component name="ProjectViewState">
+-    <option name="hideEmptyMiddlePackages" value="true" />
+-    <option name="showLibraryContents" value="true" />
++  <component name="PropertiesComponent"><![CDATA[{
++  "keyToString": {
++    "git-widget-placeholder": "main",
++    "node.js.detected.package.eslint": "true",
++    "node.js.detected.package.tslint": "true",
++    "node.js.selected.package.eslint": "(autodetect)",
++    "node.js.selected.package.tslint": "(autodetect)"
++  }
++}]]></component>
++  <component name="TaskManager">
++    <servers />
+   </component>
+-  <component name="PropertiesComponent">{
+-  &quot;keyToString&quot;: {
+-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;
+-  }
+-}</component>
+-  <component name="SharedIndexes">
+-    <attachedChunks>
+-      <set>
+-        <option value="jdk-21.0.1-corretto-21.0.1-f644763e9732-557044da" />
+-      </set>
+-    </attachedChunks>
++  <component name="TypeScriptGeneratedFilesManager">
++    <option name="version" value="3" />
+   </component>
+-  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+-  <component name="TaskManager">
+-    <task active="true" id="Default" summary="Default task">
+-      <changelist id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="" />
+-      <created>1714918975246</created>
+-      <option name="number" value="Default" />
+-      <option name="presentableId" value="Default" />
+-      <updated>1714918975246</updated>
+-    </task>
+-    <task id="LOCAL−00001" summary="lisätty projekti">
+-      <option name="closed" value="true" />
+-      <created>1714919776490</created>
+-      <option name="number" value="LOCAL−00001" />
+-      <option name="presentableId" value="LOCAL−00001" />
+-      <updated>1714919776490</updated>
+-    </task>
+-    <task id="LOCAL−00002" summary="lisätty projekti">
+-      <option name="closed" value="true" />
+-      <created>1714920195929</created>
+-      <option name="number" value="LOCAL−00002" />
+-      <option name="presentableId" value="LOCAL−00002" />
+-      <updated>1714920195929</updated>
+-    </task>
+-    <task id="LOCAL−00003" summary="testailua">
+-      <option name="closed" value="true" />
+-      <created>1714921237396</created>
+-      <option name="number" value="LOCAL−00003" />
+-      <option name="presentableId" value="LOCAL−00003" />
+-      <updated>1714921237396</updated>
+-    </task>
+-    <task id="LOCAL−00004" summary="testailua v2">
+-      <option name="closed" value="true" />
+-      <created>1714922263941</created>
+-      <option name="number" value="LOCAL−00004" />
+-      <option name="presentableId" value="LOCAL−00004" />
+-      <updated>1714922263941</updated>
+-    </task>
+-    <task id="LOCAL−00005" summary="testailua v3">
+-      <option name="closed" value="true" />
+-      <created>1714923170332</created>
+-      <option name="number" value="LOCAL−00005" />
+-      <option name="presentableId" value="LOCAL−00005" />
+-      <updated>1714923170332</updated>
+-    </task>
+-    <task id="LOCAL−00006" summary="testailua v3">
+-      <option name="closed" value="true" />
+-      <created>1714923384176</created>
+-      <option name="number" value="LOCAL−00006" />
+-      <option name="presentableId" value="LOCAL−00006" />
+-      <updated>1714923384176</updated>
+-    </task>
+-    <task id="LOCAL−00007" summary="testailua v3">
+-      <option name="closed" value="true" />
+-      <created>1714924052106</created>
+-      <option name="number" value="LOCAL−00007" />
+-      <option name="presentableId" value="LOCAL−00007" />
+-      <updated>1714924052106</updated>
+-    </task>
+-    <task id="LOCAL-00008" summary="testailua v2">
+-      <option name="closed" value="true" />
+-      <created>1714925346663</created>
+-      <option name="number" value="00008" />
+-      <option name="presentableId" value="LOCAL-00008" />
+-      <option name="project" value="LOCAL" />
+-      <updated>1714925346663</updated>
+-    </task>
+-    <task id="LOCAL-00009" summary="testailua v2">
+-      <option name="closed" value="true" />
+-      <created>1714927081303</created>
+-      <option name="number" value="00009" />
+-      <option name="presentableId" value="LOCAL-00009" />
+-      <option name="project" value="LOCAL" />
+-      <updated>1714927081303</updated>
+-    </task>
+-    <task id="LOCAL-00010" summary="testailua v2">
+-      <option name="closed" value="true" />
+-      <created>1714997482841</created>
+-      <option name="number" value="00010" />
+-      <option name="presentableId" value="LOCAL-00010" />
+-      <option name="project" value="LOCAL" />
+-      <updated>1714997482841</updated>
+-    </task>
+-    <task id="LOCAL-00011" summary="testailua v2">
+-      <option name="closed" value="true" />
+-      <created>1714997963539</created>
+-      <option name="number" value="00011" />
+-      <option name="presentableId" value="LOCAL-00011" />
+-      <option name="project" value="LOCAL" />
+-      <updated>1714997963539</updated>
+-    </task>
+-    <task id="LOCAL-00012" summary="testailua v3">
+-      <option name="closed" value="true" />
+-      <created>1715000691747</created>
+-      <option name="number" value="00012" />
+-      <option name="presentableId" value="LOCAL-00012" />
+-      <option name="project" value="LOCAL" />
+-      <updated>1715000691747</updated>
+-    </task>
+-    <task id="LOCAL-00013" summary="testailua v3">
+-      <option name="closed" value="true" />
+-      <created>1715001398740</created>
+-      <option name="number" value="00013" />
+-      <option name="presentableId" value="LOCAL-00013" />
+-      <option name="project" value="LOCAL" />
+-      <updated>1715001398740</updated>
+-    </task>
+-    <task id="LOCAL-00014" summary="testailua v2">
+-      <option name="closed" value="true" />
+-      <created>1715003064395</created>
+-      <option name="number" value="00014" />
+-      <option name="presentableId" value="LOCAL-00014" />
+-      <option name="project" value="LOCAL" />
+-      <updated>1715003064395</updated>
+-    </task>
+-    <option name="localTasksCounter" value="15" />
+-    <servers />
++  <component name="Vcs.Log.Tabs.Properties">
++    <option name="TAB_STATES">
++      <map>
++        <entry key="MAIN">
++          <value>
++            <State />
++          </value>
++        </entry>
++      </map>
++    </option>
+   </component>
+   <component name="VcsManagerConfiguration">
+-    <MESSAGE value="lisätty projekti" />
+-    <MESSAGE value="testailua" />
+     <MESSAGE value="testailua v3" />
+-    <MESSAGE value="testailua v2" />
+-    <option name="LAST_COMMIT_MESSAGE" value="testailua v2" />
++    <option name="LAST_COMMIT_MESSAGE" value="testailua v3" />
+   </component>
+ </project>
+\ No newline at end of file
