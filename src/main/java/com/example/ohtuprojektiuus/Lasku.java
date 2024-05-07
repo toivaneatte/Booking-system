@@ -7,142 +7,142 @@ public class Lasku {
     /**
      * Laskun asiakas_ID
      */
-    public int laskuTunnus;
+    public int lasku_ID;
     /**
      * Laskun summa
      */
-    public double laskunSumma;
+    public double summa;
     /**
      * Laskun osoite
      */
-    public String laskunOsoite;
+    public String osoite;
     /**
      * Laskun postinumero
      */
-    public String laskunPostinro;
+    public String postinro;
     /**
      * Laskun nimi
      */
-    public String laskunNimi;
+    public String nimi;
     /**
      * Laskun postitoimipaikka
      */
-    public String laskunPostitoimipaikka;
+    public String postitoimipaikka;
     /**
      * Laskun alv
      */
-    public double laskunAlv;
+    public double alv;
 
     /**
      * Palauttaa laskun tunnuksen kokonaislukuna
      * @return laskun asiakas_ID
      */
-    public int getLaskuTunnus() {
+    public int getLasku_ID() {
 
-        return laskuTunnus;
+        return lasku_ID;
     }
 
     /**
      * Palauttaa laskun summan desimaalilukuna
      * @return laskun summa
      */
-    public double getLaskunSumma() {
-        return laskunSumma;
+    public double getSumma() {
+        return summa;
     }
 
     /**
      * Palauttaa laskun osoitteen merkkijonona
      * @return laskun osoite
      */
-    public String getLaskunOsoite() {
-        return laskunOsoite;
+    public String getOsoite() {
+        return osoite;
     }
 
     /**
      * Palauttaa laskun postinumeron merkkijonona
      * @return laskun postinumero
      */
-    public String getLaskunPostinro() {
-        return laskunPostinro;
+    public String getPostinro() {
+        return postinro;
     }
 
     /**
      * Palauttaa laskun nimen merkkijonona
      * @return laskun nimi
      */
-    public String getLaskunNimi() {
-        return laskunNimi;
+    public String getNimi() {
+        return nimi;
     }
 
     /**
      * Palauttaa laskun postitoimipaikan merkkijonona
      * @return laskun postitoimipaikka
      */
-    public String getLaskunPostitoimipaikka() {
-        return laskunPostitoimipaikka;
+    public String getPostitoimipaikka() {
+        return postitoimipaikka;
     }
 
     /**
      * Palauttaa laskun alv:n desimaalilukuna
      * @return laskun alv
      */
-    public double getLaskunAlv() {
-        return laskunAlv;
+    public double getAlv() {
+        return alv;
     }
 
     /**
      * Asettaa laskun tunnuksen
-     * @param laskuTunnus asetettu laskun asiakas_ID
+     * @param lasku_ID asetettu laskun asiakas_ID
      */
-    public void setLaskuTunnus(int laskuTunnus) {
-        this.laskuTunnus = laskuTunnus;
+    public void setLasku_ID(int lasku_ID) {
+        this.lasku_ID = lasku_ID;
     }
 
     /**
      * Asettaa laskun summan
-     * @param laskunSumma asetettu laskun summa
+     * @param summa asetettu laskun summa
      */
-    public void setLaskunSumma(double laskunSumma) {
-        this.laskunSumma = laskunSumma;
+    public void setSumma(double summa) {
+        this.summa = summa;
     }
 
     /**
      * Asettaa laskun osoitteen
-     * @param laskunOsoite asetettu laskun osoite
+     * @param osoite asetettu laskun osoite
      */
-    public void setLaskunOsoite(String laskunOsoite) {
-        this.laskunOsoite = laskunOsoite;
+    public void setOsoite(String osoite) {
+        this.osoite = osoite;
     }
 
     /**
      * Asettaa laskun postinumeron
-     * @param laskunPostinro asetettu laskun postinumero
+     * @param postinro asetettu laskun postinumero
      */
-    public void setLaskunPostinro(String laskunPostinro) {
-        this.laskunPostinro = laskunPostinro;
+    public void setPostinro(String postinro) {
+        this.postinro = postinro;
     }
 
     /**
      * Asettaa laskun nimen
-     * @param laskunNimi asetettu laskun nimi
+     * @param nimi asetettu laskun nimi
      */
-    public void setLaskunNimi(String laskunNimi) {
-        this.laskunNimi = laskunNimi;
+    public void setNimi(String nimi) {
+        this.nimi = nimi;
     }
 
     /**
      * Asettaa laskun postitoimipaikan
-     * @param laskunPostitoimipaikka asetettu laskun postitoimipaikka
+     * @param postitoimipaikka asetettu laskun postitoimipaikka
      */
-    public void setLaskunPostitoimipaikka(String laskunPostitoimipaikka) {
-        this.laskunPostitoimipaikka = laskunPostitoimipaikka;
+    public void setPostitoimipaikka(String postitoimipaikka) {
+        this.postitoimipaikka = postitoimipaikka;
     }
 
     /**
      * Asettaa laskun alv
-     * @param laskunAlv asetettu laskun alv
+     * @param alv asetettu laskun alv
      */
-    public void setLaskunAlv(double laskunAlv) {
-        this.laskunAlv = laskunAlv;
+    public void setAlv(double alv) {
+        this.alv = alv;
     }
 }
