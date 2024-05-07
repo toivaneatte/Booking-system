@@ -61,7 +61,7 @@ public class Toimipiste {
 
     /**
      * Toimipisteen postinumeron palauttaminen merkkijonona
-     * @return toimipisteen postinumero
+     * @return toimipisteen postinumero.
      */
     public String getPostinro() {
         return postinro;
