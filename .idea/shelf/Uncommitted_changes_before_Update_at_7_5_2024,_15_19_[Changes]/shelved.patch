@@ -1,0 +1,520 @@
+Index: src/main/java/module-info.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>module com.example.ohtuprojektiuus {\n    requires javafx.controls;\n    requires javafx.fxml;\n    requires javafx.web;\n\n    requires org.controlsfx.controls;\n    requires com.dlsc.formsfx;\n    requires net.synedra.validatorfx;\n    requires org.kordamp.ikonli.javafx;\n    requires org.kordamp.bootstrapfx.core;\n    requires eu.hansolo.tilesfx;\n    requires com.almasb.fxgl.all;\n\n    opens com.example.ohtuprojektiuus to javafx.fxml;\n    exports com.example.ohtuprojektiuus;\n}
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/main/java/module-info.java b/src/main/java/module-info.java
+--- a/src/main/java/module-info.java	(revision e528a19898acefdf3df6f1dead3eaaabcb2cbced)
++++ b/src/main/java/module-info.java	(date 1715083875613)
+@@ -10,6 +10,7 @@
+     requires org.kordamp.bootstrapfx.core;
+     requires eu.hansolo.tilesfx;
+     requires com.almasb.fxgl.all;
++    requires java.sql;
+ 
+     opens com.example.ohtuprojektiuus to javafx.fxml;
+     exports com.example.ohtuprojektiuus;
+Index: src/main/java/com/example/ohtuprojektiuus/Ohjain.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>package com.example.ohtuprojektiuus;\n\npublic class Ohjain {\n}\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/main/java/com/example/ohtuprojektiuus/Ohjain.java b/src/main/java/com/example/ohtuprojektiuus/Ohjain.java
+--- a/src/main/java/com/example/ohtuprojektiuus/Ohjain.java	(revision e528a19898acefdf3df6f1dead3eaaabcb2cbced)
++++ b/src/main/java/com/example/ohtuprojektiuus/Ohjain.java	(date 1715083875612)
+@@ -1,4 +1,10 @@
+ package com.example.ohtuprojektiuus;
++import java.sql.*;
+ 
+ public class Ohjain {
++    public static void main(String[] args) {
++        Connection connection = null;
++        String url = "jdbc:mariadb://localhost:";
++    }
++
+ }
+Index: src/main/java/com/example/ohtuprojektiuus/Lasku.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>package com.example.ohtuprojektiuus;\n\n/**\n * Lasku luokka laskun tiedoille\n */\npublic class Lasku {\n    /**\n     * Laskun tunnus\n     */\n    public int laskuTunnus;\n    /**\n     * Laskun summa\n     */\n    public double laskunSumma;\n    /**\n     * Laskun osoite\n     */\n    public String laskunOsoite;\n    /**\n     * Laskun postinumero\n     */\n    public String laskunPostinro;\n    /**\n     * Laskun nimi\n     */\n    public String laskunNimi;\n    /**\n     * Laskun postitoimipaikka\n     */\n    public String laskunPostitoimipaikka;\n    /**\n     * Laskun alv\n     */\n    public double laskunAlv;\n\n    /**\n     * Palauttaa laskun tunnuksen kokonaislukuna\n     * @return laskun tunnus\n     */\n    public int getLaskuTunnus() {\n\n        return laskuTunnus;\n    }\n\n    /**\n     * Palauttaa laskun summan desimaalilukuna\n     * @return laskun summa\n     */\n    public double getLaskunSumma() {\n        return laskunSumma;\n    }\n\n    /**\n     * Palauttaa laskun osoitteen merkkijonona\n     * @return laskun osoite\n     */\n    public String getLaskunOsoite() {\n        return laskunOsoite;\n    }\n\n    /**\n     * Palauttaa laskun postinumeron merkkijonona\n     * @return laskun postinumero\n     */\n    public String getLaskunPostinro() {\n        return laskunPostinro;\n    }\n\n    /**\n     * Palauttaa laskun nimen merkkijonona\n     * @return laskun nimi\n     */\n    public String getLaskunNimi() {\n        return laskunNimi;\n    }\n\n    /**\n     * Palauttaa laskun postitoimipaikan merkkijonona\n     * @return laskun postitoimipaikka\n     */\n    public String getLaskunPostitoimipaikka() {\n        return laskunPostitoimipaikka;\n    }\n\n    /**\n     * Palauttaa laskun alv:n desimaalilukuna\n     * @return laskun alv\n     */\n    public double getLaskunAlv() {\n        return laskunAlv;\n    }\n\n    /**\n     * Asettaa laskun tunnuksen\n     * @param laskuTunnus asetettu laskun tunnus\n     */\n    public void setLaskuTunnus(int laskuTunnus) {\n        this.laskuTunnus = laskuTunnus;\n    }\n\n    /**\n     * Asettaa laskun summan\n     * @param laskunSumma asetettu laskun summa\n     */\n    public void setLaskunSumma(double laskunSumma) {\n        this.laskunSumma = laskunSumma;\n    }\n\n    /**\n     * Asettaa laskun osoitteen\n     * @param laskunOsoite asetettu laskun osoite\n     */\n    public void setLaskunOsoite(String laskunOsoite) {\n        this.laskunOsoite = laskunOsoite;\n    }\n\n    /**\n     * Asettaa laskun postinumeron\n     * @param laskunPostinro asetettu laskun postinumero\n     */\n    public void setLaskunPostinro(String laskunPostinro) {\n        this.laskunPostinro = laskunPostinro;\n    }\n\n    /**\n     * Asettaa laskun nimen\n     * @param laskunNimi asetettu laskun nimi\n     */\n    public void setLaskunNimi(String laskunNimi) {\n        this.laskunNimi = laskunNimi;\n    }\n\n    /**\n     * Asettaa laskun postitoimipaikan\n     * @param laskunPostitoimipaikka asetettu laskun postitoimipaikka\n     */\n    public void setLaskunPostitoimipaikka(String laskunPostitoimipaikka) {\n        this.laskunPostitoimipaikka = laskunPostitoimipaikka;\n    }\n\n    /**\n     * Asettaa laskun alv\n     * @param laskunAlv asetettu laskun alv\n     */\n    public void setLaskunAlv(double laskunAlv) {\n        this.laskunAlv = laskunAlv;\n    }\n}\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/main/java/com/example/ohtuprojektiuus/Lasku.java b/src/main/java/com/example/ohtuprojektiuus/Lasku.java
+--- a/src/main/java/com/example/ohtuprojektiuus/Lasku.java	(revision e528a19898acefdf3df6f1dead3eaaabcb2cbced)
++++ b/src/main/java/com/example/ohtuprojektiuus/Lasku.java	(date 1715083875612)
+@@ -5,144 +5,144 @@
+  */
+ public class Lasku {
+     /**
+-     * Laskun tunnus
++     * Laskun asiakas_ID
+      */
+-    public int laskuTunnus;
++    public int lasku_ID;
+     /**
+      * Laskun summa
+      */
+-    public double laskunSumma;
++    public double summa;
+     /**
+      * Laskun osoite
+      */
+-    public String laskunOsoite;
++    public String osoite;
+     /**
+      * Laskun postinumero
+      */
+-    public String laskunPostinro;
++    public String postinro;
+     /**
+      * Laskun nimi
+      */
+-    public String laskunNimi;
++    public String nimi;
+     /**
+      * Laskun postitoimipaikka
+      */
+-    public String laskunPostitoimipaikka;
++    public String postitoimipaikka;
+     /**
+      * Laskun alv
+      */
+-    public double laskunAlv;
++    public double alv;
+ 
+     /**
+      * Palauttaa laskun tunnuksen kokonaislukuna
+-     * @return laskun tunnus
++     * @return laskun asiakas_ID
+      */
+-    public int getLaskuTunnus() {
++    public int getLasku_ID() {
+ 
+-        return laskuTunnus;
++        return lasku_ID;
+     }
+ 
+     /**
+      * Palauttaa laskun summan desimaalilukuna
+      * @return laskun summa
+      */
+-    public double getLaskunSumma() {
+-        return laskunSumma;
++    public double getSumma() {
++        return summa;
+     }
+ 
+     /**
+      * Palauttaa laskun osoitteen merkkijonona
+      * @return laskun osoite
+      */
+-    public String getLaskunOsoite() {
+-        return laskunOsoite;
++    public String getOsoite() {
++        return osoite;
+     }
+ 
+     /**
+      * Palauttaa laskun postinumeron merkkijonona
+      * @return laskun postinumero
+      */
+-    public String getLaskunPostinro() {
+-        return laskunPostinro;
++    public String getPostinro() {
++        return postinro;
+     }
+ 
+     /**
+      * Palauttaa laskun nimen merkkijonona
+      * @return laskun nimi
+      */
+-    public String getLaskunNimi() {
+-        return laskunNimi;
++    public String getNimi() {
++        return nimi;
+     }
+ 
+     /**
+      * Palauttaa laskun postitoimipaikan merkkijonona
+      * @return laskun postitoimipaikka
+      */
+-    public String getLaskunPostitoimipaikka() {
+-        return laskunPostitoimipaikka;
++    public String getPostitoimipaikka() {
++        return postitoimipaikka;
+     }
+ 
+     /**
+      * Palauttaa laskun alv:n desimaalilukuna
+      * @return laskun alv
+      */
+-    public double getLaskunAlv() {
+-        return laskunAlv;
++    public double getAlv() {
++        return alv;
+     }
+ 
+     /**
+      * Asettaa laskun tunnuksen
+-     * @param laskuTunnus asetettu laskun tunnus
++     * @param lasku_ID asetettu laskun asiakas_ID
+      */
+-    public void setLaskuTunnus(int laskuTunnus) {
+-        this.laskuTunnus = laskuTunnus;
++    public void setLasku_ID(int lasku_ID) {
++        this.lasku_ID = lasku_ID;
+     }
+ 
+     /**
+      * Asettaa laskun summan
+-     * @param laskunSumma asetettu laskun summa
++     * @param summa asetettu laskun summa
+      */
+-    public void setLaskunSumma(double laskunSumma) {
+-        this.laskunSumma = laskunSumma;
++    public void setSumma(double summa) {
++        this.summa = summa;
+     }
+ 
+     /**
+      * Asettaa laskun osoitteen
+-     * @param laskunOsoite asetettu laskun osoite
++     * @param osoite asetettu laskun osoite
+      */
+-    public void setLaskunOsoite(String laskunOsoite) {
+-        this.laskunOsoite = laskunOsoite;
++    public void setOsoite(String osoite) {
++        this.osoite = osoite;
+     }
+ 
+     /**
+      * Asettaa laskun postinumeron
+-     * @param laskunPostinro asetettu laskun postinumero
++     * @param postinro asetettu laskun postinumero
+      */
+-    public void setLaskunPostinro(String laskunPostinro) {
+-        this.laskunPostinro = laskunPostinro;
++    public void setPostinro(String postinro) {
++        this.postinro = postinro;
+     }
+ 
+     /**
+      * Asettaa laskun nimen
+-     * @param laskunNimi asetettu laskun nimi
++     * @param nimi asetettu laskun nimi
+      */
+-    public void setLaskunNimi(String laskunNimi) {
+-        this.laskunNimi = laskunNimi;
++    public void setNimi(String nimi) {
++        this.nimi = nimi;
+     }
+ 
+     /**
+      * Asettaa laskun postitoimipaikan
+-     * @param laskunPostitoimipaikka asetettu laskun postitoimipaikka
++     * @param postitoimipaikka asetettu laskun postitoimipaikka
+      */
+-    public void setLaskunPostitoimipaikka(String laskunPostitoimipaikka) {
+-        this.laskunPostitoimipaikka = laskunPostitoimipaikka;
++    public void setPostitoimipaikka(String postitoimipaikka) {
++        this.postitoimipaikka = postitoimipaikka;
+     }
+ 
+     /**
+      * Asettaa laskun alv
+-     * @param laskunAlv asetettu laskun alv
++     * @param alv asetettu laskun alv
+      */
+-    public void setLaskunAlv(double laskunAlv) {
+-        this.laskunAlv = laskunAlv;
++    public void setAlv(double alv) {
++        this.alv = alv;
+     }
+ }
+Index: src/main/java/com/example/ohtuprojektiuus/Varaus.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>package com.example.ohtuprojektiuus;\n\nimport java.util.Date;\n\n/**\n * Tämä luokka sisältää varauksen tiedot\n */\npublic class Varaus {\n\n    /**\n     * Varauksen tunnus\n     */\n    public int varausTunnus;\n    /**\n     * Päivämäärä, jolloin varaus alkaa\n     */\n    public Date varausAlkuPvm;\n\n    /**\n     * Päivämäärä, jolloin varaus loppuu\n     */\n    public Date varausLoppuPvm;\n    /**\n     * Asiakkaan tunnus\n     */\n    public int asiakasTunnus;\n\n    /**\n     * Laskun tunnus\n     */\n    public int laskuTunnus;\n    /**\n     * Toimipisteen tunnus\n     */\n    public int toimiPisteTunnus;\n\n    /**\n     * Haetaan varauksen tunnus\n     * @return varauksen tunnus\n     */\n    public int getVarausTunnus() {\n        return varausTunnus;\n    }\n\n    /**\n     * Asetetaan varauksen tunnus\n     * @param varausTunnus varauksen tunnus\n     */\n    public void setVarausTunnus(int varausTunnus) {\n        this.varausTunnus = varausTunnus;\n    }\n\n    /**\n     * Haetaan varauksen alkupäivämäärä\n     * @return varauksen alkupäivämäärä\n     */\n    public Date getVarausAlkuPvm() {\n        return varausAlkuPvm;\n    }\n\n    /**\n     * Asetetaan varauksen alkupäivämäärä\n     * @param varausAlkuPvm Varauksen alkupäivämäärä\n     */\n    public void setVarausAlkuPvm(Date varausAlkuPvm) {\n        this.varausAlkuPvm = varausAlkuPvm;\n    }\n\n    /**\n     * Haetaan varauksen loppumispäivämäärä\n     * @return varauksen loppumispäivämäärä\n     */\n    public Date getVarausLoppuPvm() {\n        return varausLoppuPvm;\n    }\n\n    /**\n     * Asetetaan varauksen loppumispäivämäärä\n     * @param varausLoppuPvm Varauksen loppupäivämäärä\n     */\n    public void setVarausLoppuPvm(Date varausLoppuPvm) {\n        this.varausLoppuPvm = varausLoppuPvm;\n    }\n\n    /**\n     * Haetaan asiakkaan tunnus\n     * @return asiakkaan tunnus\n     */\n    public int getAsiakasTunnus() {\n        return asiakasTunnus;\n    }\n\n    /**\n     * Asetetaan asiakkaan tunnus\n     * @param asiakasTunnus Asiakkaan tunnus\n     */\n    public void setAsiakasTunnus(int asiakasTunnus) {\n        this.asiakasTunnus = asiakasTunnus;\n    }\n\n    /**\n     * Haetaan laskun tunnus\n     * @return laskun tunnus\n     */\n    public int getLaskuTunnus() {\n        return laskuTunnus;\n    }\n\n    /**\n     * Asetetaan laskun tunnus\n     * @param laskuTunnus laskun tunnus\n     */\n    public void setLaskuTunnus(int laskuTunnus) {\n        this.laskuTunnus = laskuTunnus;\n    }\n\n    /**\n     * Haetaan toimipisteen tunnus\n     * @return toimipisteen tunnus\n     */\n    public int getToimiPisteTunnus() {\n        return toimiPisteTunnus;\n    }\n\n    /**\n     * Asetetaan toimipisteen tunnus\n     * @param toimiPisteTunnus toimipisteen tunnus\n     */\n    public void setToimiPisteTunnus(int toimiPisteTunnus) {\n        this.toimiPisteTunnus = toimiPisteTunnus;\n    }\n}\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/main/java/com/example/ohtuprojektiuus/Varaus.java b/src/main/java/com/example/ohtuprojektiuus/Varaus.java
+--- a/src/main/java/com/example/ohtuprojektiuus/Varaus.java	(revision e528a19898acefdf3df6f1dead3eaaabcb2cbced)
++++ b/src/main/java/com/example/ohtuprojektiuus/Varaus.java	(date 1715083875613)
+@@ -8,7 +8,7 @@
+ public class Varaus {
+ 
+     /**
+-     * Varauksen tunnus
++     * Varauksen asiakas_ID
+      */
+     public int varausTunnus;
+     /**
+@@ -21,30 +21,30 @@
+      */
+     public Date varausLoppuPvm;
+     /**
+-     * Asiakkaan tunnus
++     * Asiakkaan asiakas_ID
+      */
+     public int asiakasTunnus;
+ 
+     /**
+-     * Laskun tunnus
++     * Laskun asiakas_ID
+      */
+     public int laskuTunnus;
+     /**
+-     * Toimipisteen tunnus
++     * Toimipisteen asiakas_ID
+      */
+     public int toimiPisteTunnus;
+ 
+     /**
+-     * Haetaan varauksen tunnus
+-     * @return varauksen tunnus
++     * Haetaan varauksen asiakas_ID
++     * @return varauksen asiakas_ID
+      */
+     public int getVarausTunnus() {
+         return varausTunnus;
+     }
+ 
+     /**
+-     * Asetetaan varauksen tunnus
+-     * @param varausTunnus varauksen tunnus
++     * Asetetaan varauksen asiakas_ID
++     * @param varausTunnus varauksen asiakas_ID
+      */
+     public void setVarausTunnus(int varausTunnus) {
+         this.varausTunnus = varausTunnus;
+@@ -83,48 +83,48 @@
+     }
+ 
+     /**
+-     * Haetaan asiakkaan tunnus
+-     * @return asiakkaan tunnus
++     * Haetaan asiakkaan asiakas_ID
++     * @return asiakkaan asiakas_ID
+      */
+     public int getAsiakasTunnus() {
+         return asiakasTunnus;
+     }
+ 
+     /**
+-     * Asetetaan asiakkaan tunnus
+-     * @param asiakasTunnus Asiakkaan tunnus
++     * Asetetaan asiakkaan asiakas_ID
++     * @param asiakasTunnus Asiakkaan asiakas_ID
+      */
+     public void setAsiakasTunnus(int asiakasTunnus) {
+         this.asiakasTunnus = asiakasTunnus;
+     }
+ 
+     /**
+-     * Haetaan laskun tunnus
+-     * @return laskun tunnus
++     * Haetaan laskun asiakas_ID
++     * @return laskun asiakas_ID
+      */
+     public int getLaskuTunnus() {
+         return laskuTunnus;
+     }
+ 
+     /**
+-     * Asetetaan laskun tunnus
+-     * @param laskuTunnus laskun tunnus
++     * Asetetaan laskun asiakas_ID
++     * @param laskuTunnus laskun asiakas_ID
+      */
+     public void setLaskuTunnus(int laskuTunnus) {
+         this.laskuTunnus = laskuTunnus;
+     }
+ 
+     /**
+-     * Haetaan toimipisteen tunnus
+-     * @return toimipisteen tunnus
++     * Haetaan toimipisteen asiakas_ID
++     * @return toimipisteen asiakas_ID
+      */
+     public int getToimiPisteTunnus() {
+         return toimiPisteTunnus;
+     }
+ 
+     /**
+-     * Asetetaan toimipisteen tunnus
+-     * @param toimiPisteTunnus toimipisteen tunnus
++     * Asetetaan toimipisteen asiakas_ID
++     * @param toimiPisteTunnus toimipisteen asiakas_ID
+      */
+     public void setToimiPisteTunnus(int toimiPisteTunnus) {
+         this.toimiPisteTunnus = toimiPisteTunnus;
+Index: src/main/java/com/example/ohtuprojektiuus/Asiakas.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>package com.example.ohtuprojektiuus;\n\n/**\n * Asiakas luokka, mikä kertoo asiakkaan tiedot ja ominaisuudet.\n */\npublic class Asiakas {\n    /**\n     * Asiakkaan tunnus\n     */\n    public int tunnus;\n    /**\n     * Asiakkaan sahkoposti.\n     */\n    public String sahkoposti;\n    /**\n     * Asiakkaan nimi.\n     */\n    public String nimi;\n    /**\n     * Asiakkaan puhelinNro\n     */\n    public int puhelinNro;\n    /**\n     * Asiakkaan postiNro\n     */\n    public int postiNro;\n    /**\n     * Postitoimipaikka\n     */\n    public String postiTp;\n    /**\n     * Haetaan asiakkaan tunnus.\n     * @return asiakkaan tunnuksen.\n     */\n    public int getTunnus() {\n        return tunnus;\n    }\n    /**\n     * Haetaan asiakkaan sahkoposti.\n     * @return asiakkaan sahkopostin tunnuksen.\n     */\n    public String getSahkoposti() {\n        return sahkoposti;\n    }\n    /**\n     * Haetaan asiakkaan nimi.\n     * @return asiakkaan nimen.\n     */\n    public String getNimi() {\n        return nimi;\n    }\n    /**\n     * Haetaan asiakkaan puhelinNro.\n     * @return asiakkaan puhelinNro.\n     */\n    public int getPuhelinNro() {\n        return puhelinNro;\n    }\n    /**\n     * Haetaan asiakkaan postiNro\n     * @return palauttaaa asiakkaan postiNro\n     */\n    public int getPostiNro() {\n        return postiNro;\n    }\n    /**\n     * Haetaan asiakkaan postitoimipaikkaa.\n     * @return asiakkaan postitoimipaikan.\n     */\n    public String getPostiTp() {\n        return postiTp;\n    }\n\n    /**\n     * Asiakkaalle asetataan tunnus\n     * @param tunnus asiakkaan tunnus.\n     */\n    public void setTunnus(int tunnus) {\n        this.tunnus = tunnus;\n    }\n\n    /**\n     * Asetetaan asiakkaalle sahkoposti.\n     * @param sahkoposti asiakkaan sahkoposti.\n     */\n    public void setSahkoposti(String sahkoposti) {\n        this.sahkoposti = sahkoposti;\n    }\n\n    /**\n     * Asiakkaalle asetetaan nimi.\n     * @param nimi asetettu nimi\n     */\n    public void setNimi(String nimi) {\n        this.nimi = nimi;\n    }\n\n    /**\n     * Asiakkaalle asetetaan puhelinNro\n     * @param puhelinNro asetettu puhelinNro\n     */\n    public void setPuhelinNro(int puhelinNro) {\n        this.puhelinNro = puhelinNro;\n    }\n    /**\n     * Asetetaan postiNro\n     * @param postiNro asetettu postiNro\n     */\n    public void setPostiNro(int postiNro) {\n        this.postiNro = postiNro;\n    }\n    /**\n     * Asetetaan postitoimipaikka.\n     * @param postiTp postitoimipaikka.\n     */\n    public void setPostiTp(String postiTp) {\n        this.postiTp = postiTp;\n    }\n}\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/main/java/com/example/ohtuprojektiuus/Asiakas.java b/src/main/java/com/example/ohtuprojektiuus/Asiakas.java
+--- a/src/main/java/com/example/ohtuprojektiuus/Asiakas.java	(revision e528a19898acefdf3df6f1dead3eaaabcb2cbced)
++++ b/src/main/java/com/example/ohtuprojektiuus/Asiakas.java	(date 1715083875612)
+@@ -5,42 +5,42 @@
+  */
+ public class Asiakas {
+     /**
+-     * Asiakkaan tunnus
++     * Asiakkaan asiakas_ID
+      */
+-    public int tunnus;
++    public int asiakas_ID;
+     /**
+-     * Asiakkaan sahkoposti.
++     * Asiakkaan email.
+      */
+-    public String sahkoposti;
++    public String email;
+     /**
+      * Asiakkaan nimi.
+      */
+     public String nimi;
+     /**
+-     * Asiakkaan puhelinNro
++     * Asiakkaan puhelin_nro
+      */
+-    public int puhelinNro;
++    public int puhelin_nro;
+     /**
+-     * Asiakkaan postiNro
++     * Asiakkaan postinro
+      */
+-    public int postiNro;
++    public int postinro;
+     /**
+      * Postitoimipaikka
+      */
+-    public String postiTp;
++    public String postitoimipaikka;
+     /**
+-     * Haetaan asiakkaan tunnus.
++     * Haetaan asiakkaan asiakas_ID.
+      * @return asiakkaan tunnuksen.
+      */
+-    public int getTunnus() {
+-        return tunnus;
++    public int getAsiakas_ID() {
++        return asiakas_ID;
+     }
+     /**
+-     * Haetaan asiakkaan sahkoposti.
++     * Haetaan asiakkaan email.
+      * @return asiakkaan sahkopostin tunnuksen.
+      */
+-    public String getSahkoposti() {
+-        return sahkoposti;
++    public String getEmail() {
++        return email;
+     }
+     /**
+      * Haetaan asiakkaan nimi.
+@@ -50,41 +50,41 @@
+         return nimi;
+     }
+     /**
+-     * Haetaan asiakkaan puhelinNro.
+-     * @return asiakkaan puhelinNro.
++     * Haetaan asiakkaan puhelin_nro.
++     * @return asiakkaan puhelin_nro.
+      */
+-    public int getPuhelinNro() {
+-        return puhelinNro;
++    public int getPuhelin_nro() {
++        return puhelin_nro;
+     }
+     /**
+-     * Haetaan asiakkaan postiNro
+-     * @return palauttaaa asiakkaan postiNro
++     * Haetaan asiakkaan postinro
++     * @return palauttaaa asiakkaan postinro
+      */
+-    public int getPostiNro() {
+-        return postiNro;
++    public int getPostinro() {
++        return postinro;
+     }
+     /**
+      * Haetaan asiakkaan postitoimipaikkaa.
+      * @return asiakkaan postitoimipaikan.
+      */
+-    public String getPostiTp() {
+-        return postiTp;
++    public String getPostitoimipaikka() {
++        return postitoimipaikka;
+     }
+ 
+     /**
+-     * Asiakkaalle asetataan tunnus
+-     * @param tunnus asiakkaan tunnus.
++     * Asiakkaalle asetataan asiakas_ID
++     * @param asiakas_ID asiakkaan asiakas_ID.
+      */
+-    public void setTunnus(int tunnus) {
+-        this.tunnus = tunnus;
++    public void setAsiakas_ID(int asiakas_ID) {
++        this.asiakas_ID = asiakas_ID;
+     }
+ 
+     /**
+-     * Asetetaan asiakkaalle sahkoposti.
+-     * @param sahkoposti asiakkaan sahkoposti.
++     * Asetetaan asiakkaalle email.
++     * @param email asiakkaan email.
+      */
+-    public void setSahkoposti(String sahkoposti) {
+-        this.sahkoposti = sahkoposti;
++    public void setEmail(String email) {
++        this.email = email;
+     }
+ 
+     /**
+@@ -96,24 +96,24 @@
+     }
+ 
+     /**
+-     * Asiakkaalle asetetaan puhelinNro
+-     * @param puhelinNro asetettu puhelinNro
++     * Asiakkaalle asetetaan puhelin_nro
++     * @param puhelin_nro asetettu puhelin_nro
+      */
+-    public void setPuhelinNro(int puhelinNro) {
+-        this.puhelinNro = puhelinNro;
++    public void setPuhelin_nro(int puhelin_nro) {
++        this.puhelin_nro = puhelin_nro;
+     }
+     /**
+-     * Asetetaan postiNro
+-     * @param postiNro asetettu postiNro
++     * Asetetaan postinro
++     * @param postinro asetettu postinro
+      */
+-    public void setPostiNro(int postiNro) {
+-        this.postiNro = postiNro;
++    public void setPostinro(int postinro) {
++        this.postinro = postinro;
+     }
+     /**
+      * Asetetaan postitoimipaikka.
+-     * @param postiTp postitoimipaikka.
++     * @param postitoimipaikka postitoimipaikka.
+      */
+-    public void setPostiTp(String postiTp) {
+-        this.postiTp = postiTp;
++    public void setPostitoimipaikka(String postitoimipaikka) {
++        this.postitoimipaikka = postitoimipaikka;
+     }
+ }
