@@ -5,42 +5,42 @@ package com.example.ohtuprojektiuus;
  */
 public class Asiakas {
     /**
-     * Asiakkaan tunnus
+     * Asiakkaan asiakas_ID
      */
-    public int tunnus;
+    public int asiakas_ID;
     /**
-     * Asiakkaan sahkoposti.
+     * Asiakkaan email.
      */
-    public String sahkoposti;
+    public String email;
     /**
      * Asiakkaan nimi.
      */
     public String nimi;
     /**
-     * Asiakkaan puhelinNro
+     * Asiakkaan puhelin_nro
      */
-    public int puhelinNro;
+    public int puhelin_nro;
     /**
-     * Asiakkaan postiNro
+     * Asiakkaan postinro
      */
-    public int postiNro;
+    public int postinro;
     /**
      * Postitoimipaikka
      */
-    public String postiTp;
+    public String postitoimipaikka;
     /**
-     * Haetaan asiakkaan tunnus.
+     * Haetaan asiakkaan asiakas_ID.
      * @return asiakkaan tunnuksen.
      */
-    public int getTunnus() {
-        return tunnus;
+    public int getAsiakas_ID() {
+        return asiakas_ID;
     }
     /**
-     * Haetaan asiakkaan sahkoposti.
+     * Haetaan asiakkaan email.
      * @return asiakkaan sahkopostin tunnuksen.
      */
-    public String getSahkoposti() {
-        return sahkoposti;
+    public String getEmail() {
+        return email;
     }
     /**
      * Haetaan asiakkaan nimi.
@@ -50,41 +50,41 @@ public class Asiakas {
         return nimi;
     }
     /**
-     * Haetaan asiakkaan puhelinNro.
-     * @return asiakkaan puhelinNro.
+     * Haetaan asiakkaan puhelin_nro.
+     * @return asiakkaan puhelin_nro.
      */
-    public int getPuhelinNro() {
-        return puhelinNro;
+    public int getPuhelin_nro() {
+        return puhelin_nro;
     }
     /**
-     * Haetaan asiakkaan postiNro
-     * @return palauttaaa asiakkaan postiNro
+     * Haetaan asiakkaan postinro
+     * @return palauttaaa asiakkaan postinro
      */
-    public int getPostiNro() {
-        return postiNro;
+    public int getPostinro() {
+        return postinro;
     }
     /**
      * Haetaan asiakkaan postitoimipaikkaa.
      * @return asiakkaan postitoimipaikan.
      */
-    public String getPostiTp() {
-        return postiTp;
+    public String getPostitoimipaikka() {
+        return postitoimipaikka;
     }
 
     /**
-     * Asiakkaalle asetataan tunnus
-     * @param tunnus asiakkaan tunnus.
+     * Asiakkaalle asetataan asiakas_ID
+     * @param asiakas_ID asiakkaan asiakas_ID.
      */
-    public void setTunnus(int tunnus) {
-        this.tunnus = tunnus;
+    public void setAsiakas_ID(int asiakas_ID) {
+        this.asiakas_ID = asiakas_ID;
     }
 
     /**
-     * Asetetaan asiakkaalle sahkoposti.
-     * @param sahkoposti asiakkaan sahkoposti.
+     * Asetetaan asiakkaalle email.
+     * @param email asiakkaan email.
      */
-    public void setSahkoposti(String sahkoposti) {
-        this.sahkoposti = sahkoposti;
+    public void setEmail(String email) {
+        this.email = email;
     }
 
     /**
@@ -96,24 +96,24 @@ public class Asiakas {
     }
 
     /**
-     * Asiakkaalle asetetaan puhelinNro
-     * @param puhelinNro asetettu puhelinNro
+     * Asiakkaalle asetetaan puhelin_nro
+     * @param puhelin_nro asetettu puhelin_nro
      */
-    public void setPuhelinNro(int puhelinNro) {
-        this.puhelinNro = puhelinNro;
+    public void setPuhelin_nro(int puhelin_nro) {
+        this.puhelin_nro = puhelin_nro;
     }
     /**
-     * Asetetaan postiNro
-     * @param postiNro asetettu postiNro
+     * Asetetaan postinro
+     * @param postinro asetettu postinro
      */
-    public void setPostiNro(int postiNro) {
-        this.postiNro = postiNro;
+    public void setPostinro(int postinro) {
+        this.postinro = postinro;
     }
     /**
      * Asetetaan postitoimipaikka.
-     * @param postiTp postitoimipaikka.
+     * @param postitoimipaikka postitoimipaikka.
      */
-    public void setPostiTp(String postiTp) {
-        this.postiTp = postiTp;
+    public void setPostitoimipaikka(String postitoimipaikka) {
+        this.postitoimipaikka = postitoimipaikka;
     }
 }

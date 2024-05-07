@@ -8,7 +8,7 @@ import java.util.Date;
 public class Varaus {
 
     /**
-     * Varauksen tunnus
+     * Varauksen asiakas_ID
      */
     public int varausTunnus;
     /**
@@ -21,30 +21,30 @@ public class Varaus {
      */
     public Date varausLoppuPvm;
     /**
-     * Asiakkaan tunnus
+     * Asiakkaan asiakas_ID
      */
     public int asiakasTunnus;
 
     /**
-     * Laskun tunnus
+     * Laskun asiakas_ID
      */
     public int laskuTunnus;
     /**
-     * Toimipisteen tunnus
+     * Toimipisteen asiakas_ID
      */
     public int toimiPisteTunnus;
 
     /**
-     * Haetaan varauksen tunnus
-     * @return varauksen tunnus
+     * Haetaan varauksen asiakas_ID
+     * @return varauksen asiakas_ID
      */
     public int getVarausTunnus() {
         return varausTunnus;
     }
 
     /**
-     * Asetetaan varauksen tunnus
-     * @param varausTunnus varauksen tunnus
+     * Asetetaan varauksen asiakas_ID
+     * @param varausTunnus varauksen asiakas_ID
      */
     public void setVarausTunnus(int varausTunnus) {
         this.varausTunnus = varausTunnus;
@@ -83,48 +83,48 @@ public class Varaus {
     }
 
     /**
-     * Haetaan asiakkaan tunnus
-     * @return asiakkaan tunnus
+     * Haetaan asiakkaan asiakas_ID
+     * @return asiakkaan asiakas_ID
      */
     public int getAsiakasTunnus() {
         return asiakasTunnus;
     }
 
     /**
-     * Asetetaan asiakkaan tunnus
-     * @param asiakasTunnus Asiakkaan tunnus
+     * Asetetaan asiakkaan asiakas_ID
+     * @param asiakasTunnus Asiakkaan asiakas_ID
      */
     public void setAsiakasTunnus(int asiakasTunnus) {
         this.asiakasTunnus = asiakasTunnus;
     }
 
     /**
-     * Haetaan laskun tunnus
-     * @return laskun tunnus
+     * Haetaan laskun asiakas_ID
+     * @return laskun asiakas_ID
      */
     public int getLaskuTunnus() {
         return laskuTunnus;
     }
 
     /**
-     * Asetetaan laskun tunnus
-     * @param laskuTunnus laskun tunnus
+     * Asetetaan laskun asiakas_ID
+     * @param laskuTunnus laskun asiakas_ID
      */
     public void setLaskuTunnus(int laskuTunnus) {
         this.laskuTunnus = laskuTunnus;
     }
 
     /**
-     * Haetaan toimipisteen tunnus
-     * @return toimipisteen tunnus
+     * Haetaan toimipisteen asiakas_ID
+     * @return toimipisteen asiakas_ID
      */
     public int getToimiPisteTunnus() {
         return toimiPisteTunnus;
     }
 
     /**
-     * Asetetaan toimipisteen tunnus
-     * @param toimiPisteTunnus toimipisteen tunnus
+     * Asetetaan toimipisteen asiakas_ID
+     * @param toimiPisteTunnus toimipisteen asiakas_ID
      */
     public void setToimiPisteTunnus(int toimiPisteTunnus) {
         this.toimiPisteTunnus = toimiPisteTunnus;
