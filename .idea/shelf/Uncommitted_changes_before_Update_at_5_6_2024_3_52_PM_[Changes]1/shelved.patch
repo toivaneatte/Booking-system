@@ -1,0 +1,70 @@
+Index: src/main/java/com/example/ohtuprojektiuus/Asiakas.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>package com.example.ohtuprojektiuus;\r\n\r\n/**\r\n * Asiakas luokka, mikä kertoo asiakkaan tiedot ja ominaisuudet.\r\n */\r\npublic class Asiakas {\r\n    /**\r\n     * Asiakkaan tunnus\r\n     */\r\n    public int tunnus;\r\n    /**\r\n     * Asiakkaan sahkoposti.\r\n     */\r\n    public String sahkoposti;\r\n    /**\r\n     * Asiakkaan nimi.\r\n     */\r\n    public String nimi;\r\n\r\n    public int moi;\r\n\r\n\r\n}\r\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/main/java/com/example/ohtuprojektiuus/Asiakas.java b/src/main/java/com/example/ohtuprojektiuus/Asiakas.java
+--- a/src/main/java/com/example/ohtuprojektiuus/Asiakas.java	
++++ b/src/main/java/com/example/ohtuprojektiuus/Asiakas.java	
+@@ -16,8 +16,56 @@
+      * Asiakkaan nimi.
+      */
+     public String nimi;
+-
+-    public int moi;
++    /**
++     * Asiakkaan puhelinNro
++     */
++    public int puhelinNro;
++    /**
++     * Asiakkaan postiNro
++     */
++    public int postiNro;
++    /**
++     * Postitoimipaikka
++     */
++    public String postiTp;
++    /**
++     * Haetaan asiakkaan tunnus.
++     * @return asiakkaan tunnuksen.
++     */
++    public int getTunnus() {
++        return tunnus;
++    }
++    /**
++     * Haetaan asiakkaan sahkoposti.
++     * @return asiakkaan sahkopostin tunnuksen.
++     */
++    public String getSahkoposti() {
++        return sahkoposti;
++    }
++    /**
++     * Haetaan asiakkaan nimi.
++     * @return asiakkaan nimen.
++     */
++    public String getNimi() {
++        return nimi;
++    }
++    /**
++     * Haetaan asiakkaan puhelinNro.
++     * @return asiakkaan puhelinNro.
++     */
++    public int getPuhelinNro() {
++        return puhelinNro;
++    }
++    /**
++     * Haetaan asiakkaan postiNro
++     * @return palauttaaa asiakkaan postiNro
++     */
++    public int getPostiNro() {
++        return postiNro;
++    }
++    
++    public String getPostiTp() {
++        return postiTp;
++    }
+ 
+-
+ }
