@@ -6,7 +6,7 @@ package com.example.ohtuprojektiuus;
 public class Toimipiste {
 
     /**
-     * Toimipisteen tunnus
+     * Toimipisteen asiakas_ID
      */
     public int toimipisteTunnus;
 
@@ -37,7 +37,7 @@ public class Toimipiste {
 
     /**
      * Toimipisteen tunnuksen palauttaminen kokonaislukuna
-     * @return toimipisteen tunnus
+     * @return toimipisteen asiakas_ID
      */
     public int getToimipisteTunnus() {
         return toimipisteTunnus;
@@ -85,7 +85,7 @@ public class Toimipiste {
 
     /**
      * Toimipisteen tunnuksen asettaminen
-     * @param toimipisteTunnus asetettu toimipisteen tunnus
+     * @param toimipisteTunnus asetettu toimipisteen asiakas_ID
      */
     public void setToimipisteTunnus(int toimipisteTunnus) {
         this.toimipisteTunnus = toimipisteTunnus;

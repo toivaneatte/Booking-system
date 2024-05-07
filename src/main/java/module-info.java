@@ -10,6 +10,7 @@ module com.example.ohtuprojektiuus {
     requires org.kordamp.bootstrapfx.core;
     requires eu.hansolo.tilesfx;
     requires com.almasb.fxgl.all;
+    requires java.sql;
 
     opens com.example.ohtuprojektiuus to javafx.fxml;
     exports com.example.ohtuprojektiuus;

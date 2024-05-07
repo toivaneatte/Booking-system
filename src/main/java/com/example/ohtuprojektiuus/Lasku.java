@@ -5,7 +5,7 @@ package com.example.ohtuprojektiuus;
  */
 public class Lasku {
     /**
-     * Laskun tunnus
+     * Laskun asiakas_ID
      */
     public int laskuTunnus;
     /**
@@ -35,7 +35,7 @@ public class Lasku {
 
     /**
      * Palauttaa laskun tunnuksen kokonaislukuna
-     * @return laskun tunnus
+     * @return laskun asiakas_ID
      */
     public int getLaskuTunnus() {
 
@@ -92,7 +92,7 @@ public class Lasku {
 
     /**
      * Asettaa laskun tunnuksen
-     * @param laskuTunnus asetettu laskun tunnus
+     * @param laskuTunnus asetettu laskun asiakas_ID
      */
     public void setLaskuTunnus(int laskuTunnus) {
         this.laskuTunnus = laskuTunnus;
