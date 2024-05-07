@@ -281,7 +281,15 @@
       <option name="project" value="LOCAL" />
       <updated>1715106968880</updated>
     </task>
-    <option name="localTasksCounter" value="29" />
+    <task id="LOCAL-00029" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.">
+      <option name="closed" value="true" />
+      <created>1715107320199</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1715107320199</updated>
+    </task>
+    <option name="localTasksCounter" value="30" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
