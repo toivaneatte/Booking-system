@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="705.0" prefWidth="1208.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
+   <children>
+      <Button layoutX="551.0" layoutY="490.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="104.0" text="Kirjaudu">
+         <font>
+            <Font size="18.0" />
+         </font></Button>
+      <Button layoutX="551.0" layoutY="580.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="104.0" text="Luo käyttäjä">
+         <font>
+            <Font size="14.0" />
+         </font></Button>
+      <PasswordField layoutX="529.0" layoutY="448.0" />
+      <Label layoutX="483.0" layoutY="452.0" prefHeight="17.0" prefWidth="46.0" text="Salasana" />
+      <TextField layoutX="506.0" layoutY="404.0" prefHeight="25.0" prefWidth="196.0" />
+      <Label layoutX="460.0" layoutY="408.0" prefHeight="17.0" prefWidth="46.0" text="Käyttäjä" />
+      <Label layoutX="290.0" layoutY="193.0" prefHeight="93.0" prefWidth="626.0" text="Vuokratoimistot Oy">
+         <font>
+            <Font name="Arial" size="64.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
