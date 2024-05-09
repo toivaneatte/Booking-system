@@ -1,12 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
 
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.Varaus">
    <children>
-      <DatePicker layoutX="193.0" layoutY="65.0" />
-      <TextField layoutX="205.0" layoutY="30.0" promptText="Valitse päivämäärä:" />
+      <DatePicker layoutX="380.0" layoutY="55.0" />
       <Button layoutX="255.0" layoutY="336.0" mnemonicParsing="false" text="Tee varaus" />
+      <ChoiceBox fx:id="myChoisebox" accessibleText="Toimistot" layoutX="162.0" layoutY="121.0" prefHeight="25.0" prefWidth="257.0" />
+      <Label layoutX="163.0" layoutY="86.0" prefHeight="48.0" prefWidth="183.0" text="Toimistotilat:">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Label>
    </children>
+   <opaqueInsets>
+      <Insets />
+   </opaqueInsets>
 </AnchorPane>

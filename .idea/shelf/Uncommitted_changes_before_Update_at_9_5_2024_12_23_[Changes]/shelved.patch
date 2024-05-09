@@ -1,0 +1,53 @@
+Index: .idea/workspace.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+><?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<project version=\"4\">\r\n  <component name=\"AutoImportSettings\">\r\n    <option name=\"autoReloadType\" value=\"SELECTIVE\" />\r\n  </component>\r\n  <component name=\"ChangeListManager\">\r\n    <list default=\"true\" id=\"0a90df54-fe71-409e-93ab-4019a988c104\" name=\"Changes\" comment=\"testailua v3\">\r\n      <change beforePath=\"$PROJECT_DIR$/.idea/workspace.xml\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/.idea/workspace.xml\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Varaus.java\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Varaus.java\" afterDir=\"false\" />\r\n    </list>\r\n    <option name=\"SHOW_DIALOG\" value=\"false\" />\r\n    <option name=\"HIGHLIGHT_CONFLICTS\" value=\"true\" />\r\n    <option name=\"HIGHLIGHT_NON_ACTIVE_CHANGELIST\" value=\"false\" />\r\n    <option name=\"LAST_RESOLUTION\" value=\"IGNORE\" />\r\n  </component>\r\n  <component name=\"FileTemplateManagerImpl\">\r\n    <option name=\"RECENT_TEMPLATES\">\r\n      <list>\r\n        <option value=\"JavaFXApplication\" />\r\n        <option value=\"FxmlFile\" />\r\n        <option value=\"Class\" />\r\n      </list>\r\n    </option>\r\n  </component>\r\n  <component name=\"Git.Settings\">\r\n    <option name=\"RECENT_GIT_ROOT_PATH\" value=\"$PROJECT_DIR$\" />\r\n  </component>\r\n  <component name=\"ProjectColorInfo\">{\r\n  &quot;associatedIndex&quot;: 8\r\n}</component>\r\n  <component name=\"ProjectId\" id=\"2g3Ghjx2QeBG0PQFVdjYtsjGsvb\" />\r\n  <component name=\"ProjectLevelVcsManager\" settingsEditedManually=\"true\" />\r\n  <component name=\"ProjectViewState\">\r\n    <option name=\"hideEmptyMiddlePackages\" value=\"true\" />\r\n    <option name=\"showLibraryContents\" value=\"true\" />\r\n  </component>\r\n  <component name=\"PropertiesComponent\"><![CDATA[{\r\n  \"keyToString\": {\r\n    \"RunOnceActivity.OpenProjectViewOnStart\": \"true\",\r\n    \"RunOnceActivity.ShowReadmeOnStart\": \"true\",\r\n    \"git-widget-placeholder\": \"main\",\r\n    \"kotlin-language-version-configured\": \"true\",\r\n    \"node.js.selected.package.tslint\": \"(autodetect)\"\r\n  }\r\n}]]></component>\r\n  <component name=\"SharedIndexes\">\r\n    <attachedChunks>\r\n      <set>\r\n        <option value=\"jdk-21.0.2-openjdk-21.0.2-4caba194b151-4f524021\" />\r\n      </set>\r\n    </attachedChunks>\r\n  </component>\r\n  <component name=\"SpellCheckerSettings\" RuntimeDictionaries=\"0\" Folders=\"0\" CustomDictionaries=\"0\" DefaultDictionary=\"application-level\" UseSingleDictionary=\"true\" transferred=\"true\" />\r\n  <component name=\"TaskManager\">\r\n    <task active=\"true\" id=\"Default\" summary=\"Default task\">\r\n      <changelist id=\"0a90df54-fe71-409e-93ab-4019a988c104\" name=\"Changes\" comment=\"\" />\r\n      <created>1714918975246</created>\r\n      <option name=\"number\" value=\"Default\" />\r\n      <option name=\"presentableId\" value=\"Default\" />\r\n      <updated>1714918975246</updated>\r\n    </task>\r\n    <task id=\"LOCAL−00001\" summary=\"lisätty projekti\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1714919776490</created>\r\n      <option name=\"number\" value=\"LOCAL−00001\" />\r\n      <option name=\"presentableId\" value=\"LOCAL−00001\" />\r\n      <updated>1714919776490</updated>\r\n    </task>\r\n    <task id=\"LOCAL−00002\" summary=\"lisätty projekti\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1714920195929</created>\r\n      <option name=\"number\" value=\"LOCAL−00002\" />\r\n      <option name=\"presentableId\" value=\"LOCAL−00002\" />\r\n      <updated>1714920195929</updated>\r\n    </task>\r\n    <task id=\"LOCAL−00003\" summary=\"testailua\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1714921237396</created>\r\n      <option name=\"number\" value=\"LOCAL−00003\" />\r\n      <option name=\"presentableId\" value=\"LOCAL−00003\" />\r\n      <updated>1714921237396</updated>\r\n    </task>\r\n    <task id=\"LOCAL−00004\" summary=\"testailua v2\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1714922263941</created>\r\n      <option name=\"number\" value=\"LOCAL−00004\" />\r\n      <option name=\"presentableId\" value=\"LOCAL−00004\" />\r\n      <updated>1714922263941</updated>\r\n    </task>\r\n    <task id=\"LOCAL−00005\" summary=\"testailua v3\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1714923170332</created>\r\n      <option name=\"number\" value=\"LOCAL−00005\" />\r\n      <option name=\"presentableId\" value=\"LOCAL−00005\" />\r\n      <updated>1714923170332</updated>\r\n    </task>\r\n    <task id=\"LOCAL−00006\" summary=\"testailua v3\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1714923384176</created>\r\n      <option name=\"number\" value=\"LOCAL−00006\" />\r\n      <option name=\"presentableId\" value=\"LOCAL−00006\" />\r\n      <updated>1714923384176</updated>\r\n    </task>\r\n    <task id=\"LOCAL−00007\" summary=\"testailua v3\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1714924052106</created>\r\n      <option name=\"number\" value=\"LOCAL−00007\" />\r\n      <option name=\"presentableId\" value=\"LOCAL−00007\" />\r\n      <updated>1714924052106</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00008\" summary=\"testailua v2\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1714925346663</created>\r\n      <option name=\"number\" value=\"00008\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00008\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1714925346663</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00009\" summary=\"testailua v2\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1714927081303</created>\r\n      <option name=\"number\" value=\"00009\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00009\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1714927081303</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00010\" summary=\"testailua v2\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1714997482841</created>\r\n      <option name=\"number\" value=\"00010\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00010\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1714997482841</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00011\" summary=\"testailua v2\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1714997963539</created>\r\n      <option name=\"number\" value=\"00011\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00011\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1714997963539</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00012\" summary=\"testailua v3\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1715000691747</created>\r\n      <option name=\"number\" value=\"00012\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00012\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1715000691747</updated>\r\n    </task>\r\n    <option name=\"localTasksCounter\" value=\"13\" />\r\n    <servers />\r\n  </component>\r\n  <component name=\"VcsManagerConfiguration\">\r\n    <MESSAGE value=\"lisätty projekti\" />\r\n    <MESSAGE value=\"testailua\" />\r\n    <MESSAGE value=\"testailua v2\" />\r\n    <MESSAGE value=\"testailua v3\" />\r\n    <option name=\"LAST_COMMIT_MESSAGE\" value=\"testailua v3\" />\r\n  </component>\r\n</project>
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/workspace.xml b/.idea/workspace.xml
+--- a/.idea/workspace.xml	
++++ b/.idea/workspace.xml	
+@@ -4,9 +4,11 @@
+     <option name="autoReloadType" value="SELECTIVE" />
+   </component>
+   <component name="ChangeListManager">
+-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="testailua v3">
++    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="testailua v2">
++      <change afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
+       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Varaus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Varaus.java" afterDir="false" />
++      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Ohjain.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Ohjain.fxml" afterDir="false" />
++      <change beforePath="$PROJECT_DIR$/src/main/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
+     </list>
+     <option name="SHOW_DIALOG" value="false" />
+     <option name="HIGHLIGHT_CONFLICTS" value="true" />
+@@ -36,13 +38,24 @@
+   </component>
+   <component name="PropertiesComponent"><![CDATA[{
+   "keyToString": {
++    "Application.LaskuLisays.executor": "Run",
++    "Application.SovellusUI.executor": "Run",
+     "RunOnceActivity.OpenProjectViewOnStart": "true",
+     "RunOnceActivity.ShowReadmeOnStart": "true",
+     "git-widget-placeholder": "main",
+     "kotlin-language-version-configured": "true",
+-    "node.js.selected.package.tslint": "(autodetect)"
++    "last_opened_file_path": "C:/OhJ2/mysql-connector-j-8.4.0/mysql-connector-j-8.4.0.jar",
++    "node.js.selected.package.tslint": "(autodetect)",
++    "project.structure.last.edited": "Modules",
++    "project.structure.proportion": "0.15",
++    "project.structure.side.proportion": "0.2"
+   }
+ }]]></component>
++  <component name="RecentsManager">
++    <key name="MoveFile.RECENT_KEYS">
++      <recent name="C:\Users\Käyttäjä\IdeaProjects\R07\src\main\resources\com\example\ohtuprojektiuus" />
++    </key>
++  </component>
+   <component name="SharedIndexes">
+     <attachedChunks>
+       <set>
+diff --git a/src/main/java/com/example/ohtuprojektiuus/Ohjain.fxml b/src/main/resources/com/example/ohtuprojektiuus/Ohjain.fxml
+rename from src/main/java/com/example/ohtuprojektiuus/Ohjain.fxml
+rename to src/main/resources/com/example/ohtuprojektiuus/Ohjain.fxml
