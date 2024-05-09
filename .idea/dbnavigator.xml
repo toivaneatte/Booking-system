@@ -16,8 +16,8 @@
     <loaded-nodes />
   </component>
   <component name="DBNavigator.Project.DatabaseConsoleManager">
-    <connection id="e54e5296-7af8-4bf3-a8a0-57a4cf06980c">
-      <console name="OHTU" type="STANDARD" schema="" session="Main" />
+    <connection id="a17cf6ba-f96e-4e13-8028-2892d3482311">
+      <console name="Ohtu" type="STANDARD" schema="" session="Main" />
     </connection>
   </component>
   <component name="DBNavigator.Project.DatabaseEditorStateManager">
@@ -27,7 +27,7 @@
     <open-files />
   </component>
   <component name="DBNavigator.Project.DatabaseSessionManager">
-    <connection id="e54e5296-7af8-4bf3-a8a0-57a4cf06980c" />
+    <connection id="a17cf6ba-f96e-4e13-8028-2892d3482311" />
   </component>
   <component name="DBNavigator.Project.ExecutionManager">
     <retain-sticky-names value="false" />
@@ -49,9 +49,9 @@
   </component>
   <component name="DBNavigator.Project.Settings">
     <connections>
-      <connection id="e54e5296-7af8-4bf3-a8a0-57a4cf06980c" active="true" signed="true">
+      <connection id="a17cf6ba-f96e-4e13-8028-2892d3482311" active="true" signed="true">
         <database>
-          <name value="OHTU" />
+          <name value="Ohtu" />
           <description value="" />
           <database-type value="MYSQL" />
           <config-type value="BASIC" />
@@ -62,7 +62,7 @@
           <url-type value="DATABASE" />
           <host value="localhost" />
           <port value="3306" />
-          <database value="mysql" />
+          <database value="ohtu" />
           <tns-folder value="" />
           <tns-profile value="" />
           <type value="USER_PASSWORD" />
