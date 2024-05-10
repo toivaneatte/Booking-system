@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="testailua v2&#10;&#10;Varausta muokattu vähän to iltapäivällä">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Palvelut.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Palvelut.fxml" afterDir="false" />
-    </list>
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="testailua v2&#10;&#10;Palvelut kohtaa aloitetu pe aamuna" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -341,7 +338,14 @@
       <option name="presentableId" value="LOCAL−00035" />
       <updated>1715256430087</updated>
     </task>
-    <option name="localTasksCounter" value="36" />
+    <task id="LOCAL−00036" summary="testailua v2&#10;&#10;Palvelut kohtaa aloitetu pe aamuna">
+      <option name="closed" value="true" />
+      <created>1715329896807</created>
+      <option name="number" value="LOCAL−00036" />
+      <option name="presentableId" value="LOCAL−00036" />
+      <updated>1715329896807</updated>
+    </task>
+    <option name="localTasksCounter" value="37" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -364,6 +368,7 @@
     <MESSAGE value="testailua v2&#10;&#10;Varausta muokattu" />
     <MESSAGE value="testailua v2&#10;&#10;Varausta muokattu pt2" />
     <MESSAGE value="testailua v2&#10;&#10;Varausta muokattu vähän to iltapäivällä" />
-    <option name="LAST_COMMIT_MESSAGE" value="testailua v2&#10;&#10;Varausta muokattu vähän to iltapäivällä" />
+    <MESSAGE value="testailua v2&#10;&#10;Palvelut kohtaa aloitetu pe aamuna" />
+    <option name="LAST_COMMIT_MESSAGE" value="testailua v2&#10;&#10;Palvelut kohtaa aloitetu pe aamuna" />
   </component>
 </project>
