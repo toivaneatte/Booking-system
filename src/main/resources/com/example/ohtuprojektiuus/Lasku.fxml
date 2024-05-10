@@ -1,8 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
 
 
 <AnchorPane prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: c3c3c3;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
-
+   <children>
+      <Label layoutX="446.0" layoutY="24.0" text="Vuokratoimistot Oy">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Button layoutX="480.0" layoutY="335.0" mnemonicParsing="false" text="Kirjaudu ulos">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Button>
+      <Button layoutX="473.0" layoutY="286.0" mnemonicParsing="false" text="Luo uusi varaus">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Button>
+      <Label layoutX="29.0" layoutY="266.0" text="Valitse laskutustapa:">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <RadioButton layoutX="21.0" layoutY="303.0" mnemonicParsing="false" text="Sähköpostilasku">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </RadioButton>
+      <RadioButton layoutX="21.0" layoutY="339.0" mnemonicParsing="false" text="Paperilasku">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </RadioButton>
+   </children>
 </AnchorPane>
