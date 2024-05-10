@@ -1,27 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane prefHeight="705.0" prefWidth="1208.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
+<AnchorPane prefHeight="705.0" prefWidth="1208.0" style="-fx-background-color: c3c3c3;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
    <children>
-      <Button layoutX="551.0" layoutY="490.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="104.0" text="Kirjaudu">
-         <font>
-            <Font size="18.0" />
-         </font></Button>
-      <Button layoutX="551.0" layoutY="580.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="104.0" text="Luo käyttäjä">
-         <font>
-            <Font size="14.0" />
-         </font></Button>
-      <PasswordField layoutX="529.0" layoutY="448.0" />
-      <Label layoutX="483.0" layoutY="452.0" prefHeight="17.0" prefWidth="46.0" text="Salasana" />
-      <TextField layoutX="506.0" layoutY="404.0" prefHeight="25.0" prefWidth="196.0" />
-      <Label layoutX="460.0" layoutY="408.0" prefHeight="17.0" prefWidth="46.0" text="Käyttäjä" />
-      <Label layoutX="290.0" layoutY="193.0" prefHeight="93.0" prefWidth="626.0" text="Vuokratoimistot Oy">
+      <Label layoutX="306.0" layoutY="66.0" prefHeight="93.0" prefWidth="626.0" text="Vuokratoimistot Oy">
          <font>
             <Font name="Arial" size="64.0" />
          </font>
       </Label>
+      <ImageView fitHeight="203.0" fitWidth="479.0" layoutX="407.0" layoutY="201.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@Kuvat/talo.png" />
+         </image></ImageView>
+      <TextField layoutX="513.0" layoutY="405.0" prefHeight="25.0" prefWidth="196.0" />
+      <Label layoutX="453.0" layoutY="408.0" prefHeight="20.0" prefWidth="53.0" text="Käyttäjä">
+         <font>
+            <Font size="14.0" />
+         </font></Label>
+      <Label layoutX="475.0" layoutY="452.0" prefHeight="20.0" prefWidth="54.0" text="Salasana">
+         <font>
+            <Font size="14.0" />
+         </font></Label>
+      <PasswordField layoutX="536.0" layoutY="449.0" />
+      <Button layoutX="559.0" layoutY="487.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="104.0" text="Kirjaudu">
+         <font>
+            <Font size="18.0" />
+         </font></Button>
+      <Button layoutX="559.0" layoutY="568.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="104.0" text="Luo käyttäjä">
+         <font>
+            <Font size="14.0" />
+         </font></Button>
    </children>
 </AnchorPane>
