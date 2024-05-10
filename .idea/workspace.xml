@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.&#10;&#10;Lisätty kuva ja väri ohjain fxml osioon.">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Ohjain.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Ohjain.fxml" afterDir="false" />
-    </list>
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.&#10;&#10;Lisätty kuva ja väri ohjain fxml osioon." />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -395,7 +392,15 @@
       <option name="project" value="LOCAL" />
       <updated>1715297645518</updated>
     </task>
-    <option name="localTasksCounter" value="40" />
+    <task id="LOCAL-00040" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.&#10;&#10;Lisätty kuva ja väri ohjain fxml osioon.">
+      <option name="closed" value="true" />
+      <created>1715298215185</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1715298215185</updated>
+    </task>
+    <option name="localTasksCounter" value="41" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
