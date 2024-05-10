@@ -28,7 +28,7 @@ public class SovellusUI extends Application {
         Parent ukScene = uusiKayttajaLoader.load();
         Stage ukStage = new Stage();
         ukStage.setScene(new Scene(ukScene, 1280, 720));
-        ukStage.setTitle("Varaus");
+        ukStage.setTitle("Uusikäyttäjä");
         ukStage.setResizable(false);
         ukStage.show();
 
