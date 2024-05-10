@@ -16,8 +16,8 @@
     <loaded-nodes />
   </component>
   <component name="DBNavigator.Project.DatabaseConsoleManager">
-    <connection id="09c4de93-098e-400f-9758-f4c2a7343e0b">
-      <console name="Connection" type="STANDARD" schema="" session="Main" />
+    <connection id="a17cf6ba-f96e-4e13-8028-2892d3482311">
+      <console name="Ohtu" type="STANDARD" schema="" session="Main" />
     </connection>
   </component>
   <component name="DBNavigator.Project.DatabaseEditorStateManager">
@@ -26,8 +26,8 @@
   <component name="DBNavigator.Project.DatabaseFileManager">
     <open-files />
   </component>
-  <component name="DBNavigator.Project.DatasetFilterManager">
-    <filter-actions connection-id="09c4de93-098e-400f-9758-f4c2a7343e0b" dataset="ohtu.asiakas" active-filter-id="" />
+  <component name="DBNavigator.Project.DatabaseSessionManager">
+    <connection id="a17cf6ba-f96e-4e13-8028-2892d3482311" />
   </component>
   <component name="DBNavigator.Project.ExecutionManager">
     <retain-sticky-names value="false" />
@@ -49,9 +49,9 @@
   </component>
   <component name="DBNavigator.Project.Settings">
     <connections>
-      <connection id="09c4de93-098e-400f-9758-f4c2a7343e0b" active="true" signed="true">
+      <connection id="a17cf6ba-f96e-4e13-8028-2892d3482311" active="true" signed="true">
         <database>
-          <name value="Connection" />
+          <name value="Ohtu" />
           <description value="" />
           <database-type value="MYSQL" />
           <config-type value="BASIC" />

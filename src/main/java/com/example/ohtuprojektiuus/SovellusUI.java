@@ -2,6 +2,7 @@ package com.example.ohtuprojektiuus;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
+import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 
@@ -22,5 +23,37 @@ public class SovellusUI extends Application {
         primaryStage.setScene(scene);
         primaryStage.setResizable(false);
         primaryStage.show();
+
+        FXMLLoader uusiKayttajaLoader = new FXMLLoader(SovellusUI.class.getResource("Uusikayttaja.fxml"));
+        Parent ukScene = uusiKayttajaLoader.load();
+        Stage ukStage = new Stage();
+        ukStage.setScene(new Scene(ukScene, 1280, 720));
+        ukStage.setTitle("Uusikäyttäjä");
+        ukStage.setResizable(false);
+        ukStage.show();
+
+        FXMLLoader varausLoader = new FXMLLoader(SovellusUI.class.getResource("Varaus.fxml"));
+        Parent vScene = varausLoader.load();
+        Stage vStage = new Stage();
+        vStage.setScene(new Scene(vScene, 1280, 720));
+        vStage.setTitle("Varaus");
+        vStage.setResizable(false);
+        vStage.show();
+
+        FXMLLoader palveluLoader = new FXMLLoader(SovellusUI.class.getResource("Palvelut.fxml"));
+        Parent pScene = palveluLoader.load();
+        Stage pStage = new Stage();
+        pStage.setScene(new Scene(pScene, 1280, 720));
+        pStage.setTitle("Palvelut");
+        pStage.setResizable(false);
+        pStage.show();
+
+        FXMLLoader laskuLoader = new FXMLLoader(SovellusUI.class.getResource("Lasku.fxml"));
+        Parent lScene = laskuLoader.load();
+        Stage lStage = new Stage();
+        lStage.setScene(new Scene(lScene, 1280, 720));
+        lStage.setTitle("Lasku");
+        lStage.setResizable(false);
+        lStage.show();
     }
 }
