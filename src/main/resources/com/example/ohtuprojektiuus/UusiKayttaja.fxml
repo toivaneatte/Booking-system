@@ -13,7 +13,7 @@
       <TextField layoutX="93.0" layoutY="121.0" prefHeight="26.0" prefWidth="88.0" />
       <TextField layoutX="326.0" layoutY="121.0" prefHeight="26.0" prefWidth="150.0" />
       <Button layoutX="225.0" layoutY="273.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="150.0" text="Luo käyttäjä" />
-      <Button layoutX="226.0" layoutY="308.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="150.0" text="Peruuta" />
+      <Button layoutX="265.0" layoutY="310.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="70.0" text="Peruuta" />
       <Label layoutX="64.0" layoutY="59.0" prefHeight="18.0" prefWidth="27.0" text="Nimi" />
       <Label layoutX="231.0" layoutY="59.0" prefHeight="18.0" prefWidth="94.0" text="Sähköpostiosoite" />
       <Label layoutX="45.0" layoutY="91.0" prefHeight="18.0" prefWidth="48.0" text="Salasana" />
