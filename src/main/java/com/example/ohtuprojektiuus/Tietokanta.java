@@ -93,12 +93,12 @@ public class Tietokanta {
     }
 
     /**
-     *
-     * @param nimi
-     * @param osoite
-     * @param postinro
-     * @param postitoimipaikka
-     * @param puhelin
+     * Toimipisteen tiedot.
+     * @param nimi Tomipisteen nimi.
+     * @param osoite Toimipisteen osoite.
+     * @param postinro Toimipisteen postinro
+     * @param postitoimipaikka Toimipisteen Postitoimipaikka
+     * @param puhelin Toimipisteen puhelinnro
      */public static void lisaaToimipiste(int toimipiste_ID,String nimi, String osoite, int postinro, String postitoimipaikka, int puhelin) {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
@@ -169,6 +169,15 @@ public class Tietokanta {
         }
     }
 
+    /**
+     * Varauksen tiedot
+     * @param varaus_ID Varauksen ID
+     * @param varattu_pvm Varauksen pvm
+     * @param varattu_loppu_pvm Milloin varaus loppuu.
+     * @param asiakas_ID Asiakkaan ID joka teki varauksen
+     * @param lasku_ID Varauksesta tuleva lasku
+     * @param toimipiste_ID Toimipiste joka varataan.
+     */
     public static void lisaaVaraus(int varaus_ID, Date varattu_pvm, Date varattu_loppu_pvm, int asiakas_ID,
                                    int lasku_ID, int toimipiste_ID) {
         // Tietokannan tiedot
