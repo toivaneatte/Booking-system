@@ -1,5 +1,8 @@
 package com.example.ohtuprojektiuus;
 
+import javafx.fxml.FXML;
+import javafx.scene.control.ChoiceBox;
+
 import java.util.Date;
 
 /**
@@ -36,6 +39,7 @@ public class Varaus {
 
     /**
      * Haetaan varauksen tunnus
+     *
      * @return varauksen tunnus
      */
     public int getVaraus_ID() {
@@ -44,6 +48,7 @@ public class Varaus {
 
     /**
      * Asetetaan varauksen tunnus
+     *
      * @param varaus_ID tunnus
      */
     public void setVaraus_ID(int varaus_ID) {
@@ -52,6 +57,7 @@ public class Varaus {
 
     /**
      * Haetaan varauksen alkupäivämäärä
+     *
      * @return varauksen alkupäivämäärä
      */
     public Date getVarattu_pvm() {
@@ -60,6 +66,7 @@ public class Varaus {
 
     /**
      * Asetetaan varauksen alkupäivämäärä
+     *
      * @param varattu_pvm Varauksen alkupäivämäärä
      */
     public void setVarattu_pvm(Date varattu_pvm) {
@@ -68,6 +75,7 @@ public class Varaus {
 
     /**
      * Haetaan varauksen loppumispäivämäärä
+     *
      * @return varauksen loppumispäivämäärä
      */
     public Date getVarattu_loppu_pvm() {
@@ -76,6 +84,7 @@ public class Varaus {
 
     /**
      * Asetetaan varauksen loppumispäivämäärä
+     *
      * @param varattu_loppu_pvm Varauksen loppupäivämäärä
      */
     public void setVarattu_loppu_pvm(Date varattu_loppu_pvm) {
@@ -84,6 +93,7 @@ public class Varaus {
 
     /**
      * Haetaan asiakkaan tunnus
+     *
      * @return asiakkaan tunnus
      */
     public int getAsiakas_ID() {
@@ -92,6 +102,7 @@ public class Varaus {
 
     /**
      * Asetetaan asiakkaan tunnus
+     *
      * @param asiakas_ID Asiakkaan tunnus
      */
     public void setAsiakas_ID(int asiakas_ID) {
@@ -100,6 +111,7 @@ public class Varaus {
 
     /**
      * Haetaan laskun tunnus
+     *
      * @return laskun tunnus
      */
     public int getLasku_ID() {
@@ -108,6 +120,7 @@ public class Varaus {
 
     /**
      * Asetetaan laskun tunnus
+     *
      * @param lasku_ID laskun tunnus
      */
     public void setLasku_ID(int lasku_ID) {
@@ -116,6 +129,7 @@ public class Varaus {
 
     /**
      * Haetaan toimipisteen tunnus
+     *
      * @return toimipisteen tunnus
      */
     public int getToimipiste_ID() {
@@ -124,9 +138,23 @@ public class Varaus {
 
     /**
      * Asetetaan toimipisteen tunnus
+     *
      * @param toimipiste_ID toimipisteen tunnus
      */
     public void setToimipiste_ID(int toimipiste_ID) {
         this.toimipiste_ID = toimipiste_ID;
     }
+
+
+// Määrittää minkä toimistotilan käyttäjä on valinnut
+// Muutetaan toimistotila ID:ksi??
+
+    @FXML
+    private ChoiceBox<String> toimistoValinta;
+
+    public void valittuToimisto() {
+        String valittu = toimistoValinta.getValue();
+        System.out.println("Valittu arvo" + valittu);
+    }
+
 }
