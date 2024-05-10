@@ -34,5 +34,6 @@
          <font>
             <Font size="14.0" />
          </font></Button>
+      <Button layoutX="1072.0" layoutY="568.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="104.0" text="Poistu" />
    </children>
 </AnchorPane>
