@@ -4,26 +4,32 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: c3c3c3;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
+<AnchorPane prefHeight="698.0" prefWidth="847.0" style="-fx-background-color: c3c3c3;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
    <children>
-      <TextField layoutX="93.0" layoutY="55.0" prefHeight="26.0" prefWidth="88.0" />
-      <TextField layoutX="327.0" layoutY="55.0" />
-      <PasswordField layoutX="93.0" layoutY="87.0" prefHeight="26.0" prefWidth="88.0" />
-      <TextField layoutX="327.0" layoutY="88.0" />
-      <TextField layoutX="93.0" layoutY="121.0" prefHeight="26.0" prefWidth="88.0" />
-      <TextField layoutX="326.0" layoutY="121.0" prefHeight="26.0" prefWidth="150.0" />
-      <Button layoutX="225.0" layoutY="273.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="150.0" text="Luo käyttäjä" />
-      <Button layoutX="265.0" layoutY="310.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="70.0" text="Peruuta" />
-      <Label layoutX="64.0" layoutY="59.0" prefHeight="18.0" prefWidth="27.0" text="Nimi" />
-      <Label layoutX="231.0" layoutY="59.0" prefHeight="18.0" prefWidth="94.0" text="Sähköpostiosoite" />
-      <Label layoutX="45.0" layoutY="91.0" prefHeight="18.0" prefWidth="48.0" text="Salasana" />
-      <Label layoutX="457.0" layoutY="14.0" prefHeight="18.0" prefWidth="131.0" text="Vuokratoimistot Oy">
+      <TextField layoutX="256.0" layoutY="55.0" prefHeight="26.0" prefWidth="88.0" />
+      <TextField layoutX="518.0" layoutY="55.0" />
+      <PasswordField layoutX="256.0" layoutY="86.0" prefHeight="26.0" prefWidth="88.0" />
+      <TextField layoutX="518.0" layoutY="87.0" />
+      <TextField layoutX="256.0" layoutY="121.0" prefHeight="26.0" prefWidth="88.0" />
+      <TextField layoutX="517.0" layoutY="121.0" prefHeight="26.0" prefWidth="150.0" />
+      <Button layoutX="361.0" layoutY="255.0" mnemonicParsing="false" prefHeight="81.0" prefWidth="150.0" text="Luo käyttäjä">
+         <font>
+            <Font size="18.0" />
+         </font></Button>
+      <Button layoutX="401.0" layoutY="369.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="70.0" text="Peruuta">
+         <font>
+            <Font size="14.0" />
+         </font></Button>
+      <Label layoutX="225.0" layoutY="59.0" prefHeight="18.0" prefWidth="27.0" text="Nimi" />
+      <Label layoutX="424.0" layoutY="59.0" prefHeight="18.0" prefWidth="94.0" text="Sähköpostiosoite" />
+      <Label layoutX="201.0" layoutY="90.0" prefHeight="18.0" prefWidth="48.0" text="Salasana" />
+      <Label layoutX="668.0" layoutY="14.0" prefHeight="18.0" prefWidth="131.0" text="Vuokratoimistot Oy">
          <font>
             <Font size="14.0" />
          </font>
       </Label>
-      <Label layoutX="283.0" layoutY="91.0" prefHeight="18.0" prefWidth="36.0" text="Osoite" />
-      <Label layoutX="242.0" layoutY="125.0" prefHeight="18.0" prefWidth="81.0" text="Puhelinnumero" />
-      <Label layoutX="21.0" layoutY="125.0" prefHeight="18.0" prefWidth="69.0" text="Postinumero" />
+      <Label layoutX="471.0" layoutY="91.0" prefHeight="18.0" prefWidth="36.0" text="Osoite" />
+      <Label layoutX="436.0" layoutY="125.0" prefHeight="18.0" prefWidth="81.0" text="Puhelinnumero" />
+      <Label layoutX="179.0" layoutY="125.0" prefHeight="18.0" prefWidth="69.0" text="Postinumero" />
    </children>
 </AnchorPane>
