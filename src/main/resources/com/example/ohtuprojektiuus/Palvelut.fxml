@@ -26,7 +26,7 @@
             <Font size="14.0" />
          </font>
       </CheckBox>
-      <CheckBox layoutX="14.0" layoutY="192.0" mnemonicParsing="false" text="Suihkutilat saaatavilla">
+      <CheckBox layoutX="14.0" layoutY="192.0" mnemonicParsing="false" text="Suihkutilat saatavilla">
          <font>
             <Font size="14.0" />
          </font>
