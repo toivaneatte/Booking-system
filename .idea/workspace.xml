@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.&#10;&#10;Lisätty kuva ja väri ohjain fxml osioon." />
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="testailua v2&#10;&#10;Palvelut kohtaa aloitetu pe aamuna">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -36,7 +38,6 @@
   </component>
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
-    &quot;Application.LaskuLisays.executor&quot;: &quot;Run&quot;,
     &quot;Application.SovellusUI.executor&quot;: &quot;Run&quot;,
     &quot;Application.Tietokanta.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
@@ -44,8 +45,11 @@
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/jonat/IdeaProjects/ohj2&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/jonat/Downloads/mysql-connector-j-8.4.0/mysql-connector-j-8.4.0/mysql-connector-j-8.4.0.jar&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
     &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
   }
 }</component>
@@ -54,30 +58,10 @@
       <recent name="C:\Users\jonat\IdeaProjects\R07\src\main\resources\com\example\ohtuprojektiuus" />
     </key>
   </component>
-  <component name="RunManager">
-    <configuration name="Tietokanta" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.example.ohtuprojektiuus.Tietokanta" />
-      <module name="ohtuprojektiuus" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.example.ohtuprojektiuus.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <recent_temporary>
-      <list>
-        <item itemvalue="Application.Tietokanta" />
-      </list>
-    </recent_temporary>
-  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="jdk-21.0.2-corretto-21.0.2-4caba194b151-51586f01" />
+        <option value="jdk-21.0.2-openjdk-21.0.2-4caba194b151-4f524021" />
       </set>
     </attachedChunks>
   </component>
@@ -320,87 +304,64 @@
       <option name="project" value="LOCAL" />
       <updated>1715108743348</updated>
     </task>
-    <task id="LOCAL-00031" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu.">
+    <task id="LOCAL-00031" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.">
       <option name="closed" value="true" />
-      <created>1715248776091</created>
+      <created>1715211514307</created>
       <option name="number" value="00031" />
       <option name="presentableId" value="LOCAL-00031" />
       <option name="project" value="LOCAL" />
-      <updated>1715248776091</updated>
+      <updated>1715211514307</updated>
     </task>
-    <task id="LOCAL-00032" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.">
+    <task id="LOCAL−00032" summary="testailua v2&#10;&#10;Varausta muokattu">
       <option name="closed" value="true" />
-      <created>1715254201449</created>
-      <option name="number" value="00032" />
-      <option name="presentableId" value="LOCAL-00032" />
-      <option name="project" value="LOCAL" />
-      <updated>1715254201449</updated>
+      <created>1715247142349</created>
+      <option name="number" value="LOCAL−00032" />
+      <option name="presentableId" value="LOCAL−00032" />
+      <updated>1715247142349</updated>
     </task>
-    <task id="LOCAL-00033" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.">
+    <task id="LOCAL−00033" summary="testailua v2&#10;&#10;Varausta muokattu pt2">
       <option name="closed" value="true" />
-      <created>1715255864986</created>
-      <option name="number" value="00033" />
-      <option name="presentableId" value="LOCAL-00033" />
-      <option name="project" value="LOCAL" />
-      <updated>1715255864986</updated>
+      <created>1715247694691</created>
+      <option name="number" value="LOCAL−00033" />
+      <option name="presentableId" value="LOCAL−00033" />
+      <updated>1715247694691</updated>
     </task>
-    <task id="LOCAL-00034" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;&#10;Érilainen tietokannan yhdistäminen kokeilkaa saattekko sen näkyviin.">
+    <task id="LOCAL−00034" summary="testailua v2&#10;&#10;Varausta muokattu pt2">
       <option name="closed" value="true" />
-      <created>1715269963122</created>
-      <option name="number" value="00034" />
-      <option name="presentableId" value="LOCAL-00034" />
-      <option name="project" value="LOCAL" />
-      <updated>1715269963122</updated>
+      <created>1715247719395</created>
+      <option name="number" value="LOCAL−00034" />
+      <option name="presentableId" value="LOCAL−00034" />
+      <updated>1715247719395</updated>
     </task>
-    <task id="LOCAL-00035" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;&#10;Érilainen tietokannan yhdistäminen kokeilkaa saattekko sen näkyviin.">
+    <task id="LOCAL−00035" summary="testailua v2&#10;&#10;Varausta muokattu vähän to iltapäivällä">
       <option name="closed" value="true" />
-      <created>1715269976655</created>
-      <option name="number" value="00035" />
-      <option name="presentableId" value="LOCAL-00035" />
-      <option name="project" value="LOCAL" />
-      <updated>1715269976655</updated>
+      <created>1715256430087</created>
+      <option name="number" value="LOCAL−00035" />
+      <option name="presentableId" value="LOCAL−00035" />
+      <updated>1715256430087</updated>
     </task>
-    <task id="LOCAL-00036" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;&#10;Érilainen tietokannan yhdistäminen kokeilkaa saattekko sen näkyviin.">
+    <task id="LOCAL−00036" summary="testailua v2&#10;&#10;Palvelut kohtaa aloitetu pe aamuna">
       <option name="closed" value="true" />
-      <created>1715276153591</created>
-      <option name="number" value="00036" />
-      <option name="presentableId" value="LOCAL-00036" />
-      <option name="project" value="LOCAL" />
-      <updated>1715276153591</updated>
+      <created>1715329896807</created>
+      <option name="number" value="LOCAL−00036" />
+      <option name="presentableId" value="LOCAL−00036" />
+      <updated>1715329896807</updated>
     </task>
-    <task id="LOCAL-00037" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.">
+    <task id="LOCAL−00037" summary="testailua v2&#10;&#10;Palvelut kohtaa aloitetu pe aamuna">
       <option name="closed" value="true" />
-      <created>1715287208562</created>
-      <option name="number" value="00037" />
-      <option name="presentableId" value="LOCAL-00037" />
-      <option name="project" value="LOCAL" />
-      <updated>1715287208562</updated>
+      <created>1715330045735</created>
+      <option name="number" value="LOCAL−00037" />
+      <option name="presentableId" value="LOCAL−00037" />
+      <updated>1715330045735</updated>
     </task>
-    <task id="LOCAL-00038" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.">
+    <task id="LOCAL−00038" summary="testailua v2&#10;&#10;Palvelut kohtaa aloitetu pe aamuna">
       <option name="closed" value="true" />
-      <created>1715289913177</created>
-      <option name="number" value="00038" />
-      <option name="presentableId" value="LOCAL-00038" />
-      <option name="project" value="LOCAL" />
-      <updated>1715289913177</updated>
+      <created>1715330552688</created>
+      <option name="number" value="LOCAL−00038" />
+      <option name="presentableId" value="LOCAL−00038" />
+      <updated>1715330552688</updated>
     </task>
-    <task id="LOCAL-00039" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.&#10;&#10;Lisätty kuva ja väri ohjain fxml osioon.">
-      <option name="closed" value="true" />
-      <created>1715297645518</created>
-      <option name="number" value="00039" />
-      <option name="presentableId" value="LOCAL-00039" />
-      <option name="project" value="LOCAL" />
-      <updated>1715297645518</updated>
-    </task>
-    <task id="LOCAL-00040" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.&#10;&#10;Lisätty kuva ja väri ohjain fxml osioon.">
-      <option name="closed" value="true" />
-      <created>1715298215185</created>
-      <option name="number" value="00040" />
-      <option name="presentableId" value="LOCAL-00040" />
-      <option name="project" value="LOCAL" />
-      <updated>1715298215185</updated>
-    </task>
-    <option name="localTasksCounter" value="41" />
+    <option name="localTasksCounter" value="39" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -420,12 +381,10 @@
     <MESSAGE value="testailua v3" />
     <MESSAGE value="testailua v2" />
     <MESSAGE value="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää." />
-    <MESSAGE value="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu." />
-    <MESSAGE value="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan." />
-    <MESSAGE value="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan." />
-    <MESSAGE value="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;&#10;Érilainen tietokannan yhdistäminen kokeilkaa saattekko sen näkyviin." />
-    <MESSAGE value="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla." />
-    <MESSAGE value="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.&#10;&#10;Lisätty kuva ja väri ohjain fxml osioon." />
-    <option name="LAST_COMMIT_MESSAGE" value="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.&#10;&#10;Lisätty kuva ja väri ohjain fxml osioon." />
+    <MESSAGE value="testailua v2&#10;&#10;Varausta muokattu" />
+    <MESSAGE value="testailua v2&#10;&#10;Varausta muokattu pt2" />
+    <MESSAGE value="testailua v2&#10;&#10;Varausta muokattu vähän to iltapäivällä" />
+    <MESSAGE value="testailua v2&#10;&#10;Palvelut kohtaa aloitetu pe aamuna" />
+    <option name="LAST_COMMIT_MESSAGE" value="testailua v2&#10;&#10;Palvelut kohtaa aloitetu pe aamuna" />
   </component>
 </project>

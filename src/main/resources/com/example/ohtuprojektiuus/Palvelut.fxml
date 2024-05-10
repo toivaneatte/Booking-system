@@ -51,5 +51,10 @@
             <Font size="14.0" />
          </font>
       </CheckBox>
+      <CheckBox layoutX="14.0" layoutY="305.0" mnemonicParsing="false" text="Catering">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </CheckBox>
    </children>
 </AnchorPane>
