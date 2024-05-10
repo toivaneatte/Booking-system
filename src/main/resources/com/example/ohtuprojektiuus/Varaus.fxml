@@ -1,13 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
 
-
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.Varaus">
    <children>
-      <DatePicker layoutX="419.0" layoutY="28.0" />
-      <Label layoutX="451.0" layoutY="6.0" prefHeight="18.0" prefWidth="120.0" text="Valitse päivämäärä" />
-      <ListView layoutY="192.0" prefHeight="208.0" prefWidth="600.0" />
+      <DatePicker layoutX="380.0" layoutY="55.0" />
+      <Button layoutX="255.0" layoutY="336.0" mnemonicParsing="false" text="Tee varaus" />
+      <ChoiceBox fx:id="myChoisebox" accessibleText="Toimistot" layoutX="162.0" layoutY="121.0" prefHeight="25.0" prefWidth="257.0" />
+      <Label layoutX="163.0" layoutY="86.0" prefHeight="48.0" prefWidth="183.0" text="Toimistotilat:">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Label>
+      <Label layoutX="452.0" layoutY="21.0" text="Vuokratoimistot Oy">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
    </children>
+   <opaqueInsets>
+      <Insets />
+   </opaqueInsets>
 </AnchorPane>
