@@ -4,14 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu.">
-      <change beforePath="$PROJECT_DIR$/.idea/dbnavigator.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Tietokanta.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Tietokanta.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Varaus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Varaus.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Varaus.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Varaus.fxml" afterDir="false" />
-    </list>
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu.&#10;&#10;Muokattu Lasku fxml:ää lisätty paluu nappi. JL" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -121,13 +114,6 @@
       <workItem from="1715363562833" duration="273000" />
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
-    </task>
-    <task id="LOCAL−00006" summary="testailua v3">
-      <option name="closed" value="true" />
-      <created>1714923384176</created>
-      <option name="number" value="LOCAL−00006" />
-      <option name="presentableId" value="LOCAL−00006" />
-      <updated>1714923384176</updated>
     </task>
     <task id="LOCAL−00007" summary="testailua v3">
       <option name="closed" value="true" />
@@ -499,7 +485,15 @@
       <option name="project" value="LOCAL" />
       <updated>1715423056151</updated>
     </task>
-    <option name="localTasksCounter" value="55" />
+    <task id="LOCAL-00055" summary="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu.&#10;&#10;Muokattu Lasku fxml:ää lisätty paluu nappi. JL">
+      <option name="closed" value="true" />
+      <created>1715424594583</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1715424594583</updated>
+    </task>
+    <option name="localTasksCounter" value="56" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -535,7 +529,8 @@
     <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot" />
     <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA" />
     <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu." />
-    <option name="LAST_COMMIT_MESSAGE" value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu." />
+    <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu.&#10;&#10;Muokattu Lasku fxml:ää lisätty paluu nappi. JL" />
+    <option name="LAST_COMMIT_MESSAGE" value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu.&#10;&#10;Muokattu Lasku fxml:ää lisätty paluu nappi. JL" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
