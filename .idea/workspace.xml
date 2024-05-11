@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu.&#10;&#10;Muokattu Lasku fxml:ää lisätty paluu nappi. JL" />
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu.&#10;&#10;Muokattu Lasku fxml:ää lisätty paluu nappi. JL">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Ohjain.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Ohjain.fxml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />

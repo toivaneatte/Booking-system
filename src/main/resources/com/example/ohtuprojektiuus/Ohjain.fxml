@@ -26,14 +26,14 @@
             <Font size="14.0" />
          </font></Label>
       <PasswordField layoutX="536.0" layoutY="449.0" />
-      <Button layoutX="559.0" layoutY="487.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="104.0" text="Kirjaudu">
+      <Button fx:id="kirjautumisPainike" layoutX="559.0" layoutY="487.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="104.0" text="Kirjaudu">
          <font>
             <Font size="18.0" />
          </font></Button>
-      <Button layoutX="559.0" layoutY="568.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="104.0" text="Luo käyttäjä">
+      <Button fx:id="uusiKayttajaPainike" layoutX="559.0" layoutY="568.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="104.0" text="Luo käyttäjä">
          <font>
             <Font size="14.0" />
          </font></Button>
-      <Button layoutX="1072.0" layoutY="568.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="104.0" text="Poistu" />
+      <Button fx:id="poistumisPainike" layoutX="1072.0" layoutY="568.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="104.0" text="Poistu" />
    </children>
 </AnchorPane>
