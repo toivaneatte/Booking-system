@@ -1,0 +1,46 @@
+Index: src/main/java/com/example/ohtuprojektiuus/SovellusUI.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>package com.example.ohtuprojektiuus;\n\nimport javafx.application.Application;\nimport javafx.fxml.FXML;\nimport javafx.fxml.FXMLLoader;\nimport javafx.scene.Parent;\nimport javafx.scene.Scene;\nimport javafx.scene.control.ChoiceBox;\nimport javafx.stage.Stage;\n\nimport java.io.IOException;\n\n\npublic class SovellusUI extends Application {\n\n    public static void main(String[] args) {\n        launch(args);\n    }\n\n    @Override\n    public void start(Stage primaryStage) throws IOException {\n        FXMLLoader fxmlLoader = new FXMLLoader(SovellusUI.class.getResource(\"Ohjain.fxml\"));\n        Scene scene = new Scene(fxmlLoader.load(), 1280, 720);\n        primaryStage.setTitle(\"Vuokratoimistot Oy\");\n        primaryStage.setScene(scene);\n        primaryStage.setResizable(false);\n        primaryStage.show();\n\n        FXMLLoader uusiKayttajaLoader = new FXMLLoader(SovellusUI.class.getResource(\"Uusikayttaja.fxml\"));\n        Parent ukScene = uusiKayttajaLoader.load();\n        Stage ukStage = new Stage();\n        ukStage.setScene(new Scene(ukScene, 1280, 720));\n        ukStage.setTitle(\"Uusikäyttäjä\");\n        ukStage.setResizable(false);\n        ukStage.show();\n\n        FXMLLoader varausLoader = new FXMLLoader(SovellusUI.class.getResource(\"Varaus.fxml\"));\n        Parent vScene = varausLoader.load();\n        Stage vStage = new Stage();\n        vStage.setScene(new Scene(vScene, 1280, 720));\n        vStage.setTitle(\"Varaus\");\n        vStage.setResizable(false);\n        vStage.show();\n\n\n        FXMLLoader palveluLoader = new FXMLLoader(SovellusUI.class.getResource(\"Palvelut.fxml\"));\n        Parent pScene = palveluLoader.load();\n        Stage pStage = new Stage();\n        pStage.setScene(new Scene(pScene, 1280, 720));\n        pStage.setTitle(\"Palvelut\");\n        pStage.setResizable(false);\n        pStage.show();\n\n        FXMLLoader laskuLoader = new FXMLLoader(SovellusUI.class.getResource(\"Lasku.fxml\"));\n        Parent lScene = laskuLoader.load();\n        Stage lStage = new Stage();\n        lStage.setScene(new Scene(lScene, 1280, 720));\n        lStage.setTitle(\"Lasku\");\n        lStage.setResizable(false);\n        lStage.show();\n    }\n    // Määrittää minkä toimistotilan käyttäjä on valinnut\n// Muutetaan toimistotila ID:ksi??\n    @FXML\n    private ChoiceBox<String> toimistoValinta;\n\n    public void valittuToimisto() {\n        String valittu = toimistoValinta.getValue();\n\n\n    }\n}\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java b/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java
+--- a/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java	
++++ b/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java	
+@@ -6,6 +6,7 @@
+ import javafx.scene.Parent;
+ import javafx.scene.Scene;
+ import javafx.scene.control.ChoiceBox;
++import javafx.scene.control.TextField;
+ import javafx.stage.Stage;
+ 
+ import java.io.IOException;
+@@ -59,6 +60,19 @@
+         lStage.setResizable(false);
+         lStage.show();
+     }
++
++
++    // Alkunäytön toiminnallisuus
++
++    // @FXML
++
++  //  private TextField <String>
++
++
++
++
++
++
+     // Määrittää minkä toimistotilan käyttäjä on valinnut
+ // Muutetaan toimistotila ID:ksi??
+     @FXML
+@@ -66,6 +80,7 @@
+ 
+     public void valittuToimisto() {
+         String valittu = toimistoValinta.getValue();
++        System.out.println(valittu);
+ 
+ 
+     }

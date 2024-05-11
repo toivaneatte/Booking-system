@@ -149,12 +149,6 @@ public class Varaus {
 // Määrittää minkä toimistotilan käyttäjä on valinnut
 // Muutetaan toimistotila ID:ksi??
 
-    @FXML
-    private ChoiceBox<String> toimistoValinta;
 
-    public void valittuToimisto() {
-        String valittu = toimistoValinta.getValue();
-        System.out.println("Valittu arvo" + valittu);
     }
 
-}
