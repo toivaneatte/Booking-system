@@ -115,13 +115,6 @@
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
     </task>
-    <task id="LOCAL−00015" summary="testailua v2">
-      <option name="closed" value="true" />
-      <created>1715010694792</created>
-      <option name="number" value="LOCAL−00015" />
-      <option name="presentableId" value="LOCAL−00015" />
-      <updated>1715010694792</updated>
-    </task>
     <task id="LOCAL−00016" summary="testailua v2">
       <option name="closed" value="true" />
       <created>1715010826545</created>
@@ -488,7 +481,14 @@
       <option name="presentableId" value="LOCAL−00063" />
       <updated>1715432336934</updated>
     </task>
-    <option name="localTasksCounter" value="64" />
+    <task id="LOCAL−00064" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike1, toimii?">
+      <option name="closed" value="true" />
+      <created>1715432382746</created>
+      <option name="number" value="LOCAL−00064" />
+      <option name="presentableId" value="LOCAL−00064" />
+      <updated>1715432382746</updated>
+    </task>
+    <option name="localTasksCounter" value="65" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
