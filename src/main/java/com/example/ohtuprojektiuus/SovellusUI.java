@@ -108,7 +108,7 @@ private void sceneVaihto(ActionEvent event1) throws IOException {
 
 
 
-
+// Poistumispainike
     @FXML
 private Button poistumisPainike;
     private void initialize() {
