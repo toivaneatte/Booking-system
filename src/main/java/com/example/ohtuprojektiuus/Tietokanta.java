@@ -21,7 +21,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "Moimoi1212";
+        String salasana = "nukahelmi";
 
         // SQL-kysely asiakkaan lisäämiseksi
         String sql = "INSERT INTO asiakas (asiakas_ID, nimi, osoite, email, puhelin_nro, postinro, postitoimipaikka, password)" +
@@ -67,7 +67,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "Moimoi1212";
+        String salasana = "nukahelmi";
 
         // SQL-kysely laskun lisäämiseksi
         String sql = "INSERT INTO Lasku (lasku_ID, alv, asiakas_ID, nimi, osoite, postinro, postitoimipaikka, summa)" +
@@ -108,7 +108,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "Moimoi1212";
+        String salasana = "nukahelmi";
 
         // SQL-kysely toimipisteen lisäämiseksi
         String sql = "INSERT INTO Toimipiste (toimipiste_ID, nimi, osoite, postinro, postitoimipaikka, puhelin)" +
@@ -149,7 +149,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "Moimoi1212";
+        String salasana = "nukahelmi";
 
         // SQL-kysely palvelun lisäämiseksi
         String sql = "INSERT INTO Palvelu (palvelu_ID, nimi, tyyppi, kuvaus, hinta, alv, toimipiste_ID) VALUES (?, ?, ?, ?, ?, ?, ?)";
@@ -190,7 +190,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "Moimoi1212";
+        String salasana = "nukahelmi";
 
         // SQL-kysely palvelun lisäämiseksi
         String sql = "INSERT INTO Varaus (varaus_ID, varattu_pvm, varattu_loppu_pvm, asiakas_ID, lasku_ID, toimipiste_ID) VALUES (?, ?, ?, ?, ?, ?)";
@@ -216,9 +216,9 @@ public class Tietokanta {
     }
 
     public static void main(String[] args) {
-//        Tietokanta asiakasLisays = new Tietokanta();
-//        Tietokanta.lisaaAsiakas(1, "Janne", "Hämeenkatu 20", "janne@gmail.fi",
-//                404135336, 33100, "Tampere", "jeejeee");
+      //  Tietokanta asiakasLisays = new Tietokanta();
+      //  Tietokanta.lisaaAsiakas(1, "Janne", "Hämeenkatu 20", "janne@gmail.fi",
+     //           404135336, 33100, "Tampere", "jeejeee");
 //
 //        Tietokanta laskuLisays = new Tietokanta();
 //        Tietokanta.lisaaLasku(1, 24, 1, "Janne", "Hämeenkatu 20",
@@ -229,7 +229,7 @@ public class Tietokanta {
 
 //        Tietokanta.lisaaPalvelu(1,"Kahvitarjoilu", "Ruoka/Juoma","Tarjoilu", 100,
 //                24,1);
-        Tietokanta.lisaaVaraus(1, new java.sql.Date(new java.util.Date().getTime()),
-                new java.sql.Date(new java.util.Date().getTime()), 1, 1, 1);
+//        Tietokanta.lisaaVaraus(1, new java.sql.Date(new java.util.Date().getTime()),
+//                new java.sql.Date(new java.util.Date().getTime()), 1, 1, 1);
     }
 }

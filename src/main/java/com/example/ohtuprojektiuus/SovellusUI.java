@@ -1,9 +1,11 @@
 package com.example.ohtuprojektiuus;
 
 import javafx.application.Application;
+import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
+import javafx.scene.control.ChoiceBox;
 import javafx.stage.Stage;
 
 import java.io.IOException;
@@ -40,6 +42,7 @@ public class SovellusUI extends Application {
         vStage.setResizable(false);
         vStage.show();
 
+
         FXMLLoader palveluLoader = new FXMLLoader(SovellusUI.class.getResource("Palvelut.fxml"));
         Parent pScene = palveluLoader.load();
         Stage pStage = new Stage();
@@ -55,5 +58,15 @@ public class SovellusUI extends Application {
         lStage.setTitle("Lasku");
         lStage.setResizable(false);
         lStage.show();
+    }
+    // Määrittää minkä toimistotilan käyttäjä on valinnut
+// Muutetaan toimistotila ID:ksi??
+    @FXML
+    private ChoiceBox<String> toimistoValinta;
+
+    public void valittuToimisto() {
+        String valittu = toimistoValinta.getValue();
+
+
     }
 }
