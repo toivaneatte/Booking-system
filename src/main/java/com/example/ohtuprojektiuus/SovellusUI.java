@@ -115,8 +115,6 @@ private Button poistumisPainike;
         poistumisPainike.setOnAction(this::poistuminen);
     }
 
-
-
 Stage stage;
     public void poistuminen(ActionEvent event1) {
         Platform.exit();
