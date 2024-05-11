@@ -111,7 +111,6 @@ private void sceneVaihto(ActionEvent event1) throws IOException {
 // Poistumispainike
     @FXML
 private Button poistumisPainike;
-Stage stage;
     public void poistuminen(ActionEvent event1) {
         Platform.exit();
 
