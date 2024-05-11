@@ -4,11 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu.&#10;&#10;Muokattu Lasku fxml:ää lisätty paluu nappi. JL">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Ohjain.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Ohjain.fxml" afterDir="false" />
-    </list>
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike1, toimii?" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -101,7 +97,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="jdk-21.0.2-corretto-21.0.2-4caba194b151-51586f01" />
+        <option value="jdk-21.0.1-corretto-21.0.1-f644763e9732-557044da" />
       </set>
     </attachedChunks>
   </component>
@@ -118,69 +114,6 @@
       <workItem from="1715363562833" duration="273000" />
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
-    </task>
-    <task id="LOCAL−00007" summary="testailua v3">
-      <option name="closed" value="true" />
-      <created>1714924052106</created>
-      <option name="number" value="LOCAL−00007" />
-      <option name="presentableId" value="LOCAL−00007" />
-      <updated>1714924052106</updated>
-    </task>
-    <task id="LOCAL-00008" summary="testailua v2">
-      <option name="closed" value="true" />
-      <created>1714925346663</created>
-      <option name="number" value="00008" />
-      <option name="presentableId" value="LOCAL-00008" />
-      <option name="project" value="LOCAL" />
-      <updated>1714925346663</updated>
-    </task>
-    <task id="LOCAL-00009" summary="testailua v2">
-      <option name="closed" value="true" />
-      <created>1714927081303</created>
-      <option name="number" value="00009" />
-      <option name="presentableId" value="LOCAL-00009" />
-      <option name="project" value="LOCAL" />
-      <updated>1714927081303</updated>
-    </task>
-    <task id="LOCAL-00010" summary="testailua v2">
-      <option name="closed" value="true" />
-      <created>1714997482841</created>
-      <option name="number" value="00010" />
-      <option name="presentableId" value="LOCAL-00010" />
-      <option name="project" value="LOCAL" />
-      <updated>1714997482841</updated>
-    </task>
-    <task id="LOCAL-00011" summary="testailua v2">
-      <option name="closed" value="true" />
-      <created>1714997963539</created>
-      <option name="number" value="00011" />
-      <option name="presentableId" value="LOCAL-00011" />
-      <option name="project" value="LOCAL" />
-      <updated>1714997963539</updated>
-    </task>
-    <task id="LOCAL-00012" summary="testailua v3">
-      <option name="closed" value="true" />
-      <created>1715000691747</created>
-      <option name="number" value="00012" />
-      <option name="presentableId" value="LOCAL-00012" />
-      <option name="project" value="LOCAL" />
-      <updated>1715000691747</updated>
-    </task>
-    <task id="LOCAL-00013" summary="testailua v3">
-      <option name="closed" value="true" />
-      <created>1715001398740</created>
-      <option name="number" value="00013" />
-      <option name="presentableId" value="LOCAL-00013" />
-      <option name="project" value="LOCAL" />
-      <updated>1715001398740</updated>
-    </task>
-    <task id="LOCAL-00014" summary="testailua v2">
-      <option name="closed" value="true" />
-      <created>1715003064395</created>
-      <option name="number" value="00014" />
-      <option name="presentableId" value="LOCAL-00014" />
-      <option name="project" value="LOCAL" />
-      <updated>1715003064395</updated>
     </task>
     <task id="LOCAL−00015" summary="testailua v2">
       <option name="closed" value="true" />
@@ -497,7 +430,65 @@
       <option name="project" value="LOCAL" />
       <updated>1715424594583</updated>
     </task>
-    <option name="localTasksCounter" value="56" />
+    <task id="LOCAL-00056" summary="ALkunakyman toiminnallisuutta">
+      <option name="closed" value="true" />
+      <created>1715426722889</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1715426722889</updated>
+    </task>
+    <task id="LOCAL-00057" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta">
+      <option name="closed" value="true" />
+      <created>1715430446438</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1715430446438</updated>
+    </task>
+    <task id="LOCAL−00058" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike">
+      <option name="closed" value="true" />
+      <created>1715431828175</created>
+      <option name="number" value="LOCAL−00058" />
+      <option name="presentableId" value="LOCAL−00058" />
+      <updated>1715431828175</updated>
+    </task>
+    <task id="LOCAL−00059" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike1">
+      <option name="closed" value="true" />
+      <created>1715431865815</created>
+      <option name="number" value="LOCAL−00059" />
+      <option name="presentableId" value="LOCAL−00059" />
+      <updated>1715431865815</updated>
+    </task>
+    <task id="LOCAL−00060" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike1">
+      <option name="closed" value="true" />
+      <created>1715431895540</created>
+      <option name="number" value="LOCAL−00060" />
+      <option name="presentableId" value="LOCAL−00060" />
+      <updated>1715431895540</updated>
+    </task>
+    <task id="LOCAL−00061" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike1">
+      <option name="closed" value="true" />
+      <created>1715432064340</created>
+      <option name="number" value="LOCAL−00061" />
+      <option name="presentableId" value="LOCAL−00061" />
+      <updated>1715432064340</updated>
+    </task>
+    <task id="LOCAL−00062" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike1, toimii ehkä nyt jotenkin">
+      <option name="closed" value="true" />
+      <created>1715432147749</created>
+      <option name="number" value="LOCAL−00062" />
+      <option name="presentableId" value="LOCAL−00062" />
+      <updated>1715432147749</updated>
+    </task>
+    <task id="LOCAL−00063" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike1, toimii?">
+      <option name="closed" value="true" />
+      <created>1715432336934</created>
+      <option name="number" value="LOCAL−00063" />
+      <option name="presentableId" value="LOCAL−00063" />
+      <updated>1715432336934</updated>
+    </task>
+    <option name="localTasksCounter" value="64" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -534,7 +525,13 @@
     <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA" />
     <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu." />
     <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu.&#10;&#10;Muokattu Lasku fxml:ää lisätty paluu nappi. JL" />
-    <option name="LAST_COMMIT_MESSAGE" value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu.&#10;&#10;Muokattu Lasku fxml:ää lisätty paluu nappi. JL" />
+    <MESSAGE value="ALkunakyman toiminnallisuutta" />
+    <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta" />
+    <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike" />
+    <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike1" />
+    <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike1, toimii ehkä nyt jotenkin" />
+    <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike1, toimii?" />
+    <option name="LAST_COMMIT_MESSAGE" value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike1, toimii?" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
