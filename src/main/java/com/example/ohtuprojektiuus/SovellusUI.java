@@ -6,12 +6,14 @@ import javafx.event.ActionEvent;
 import javafx.event.EventHandler;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
 import javafx.scene.control.ChoiceBox;
 import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
+import javafx.scene.layout.AnchorPane;
 import javafx.stage.Stage;
 
 import java.io.IOException;
@@ -83,24 +85,53 @@ public class SovellusUI extends Application {
 // Luo kayttaja painike
 
     @FXML
+    private AnchorPane alkuNakyma;
+    @FXML
+    private Button uusiKayttajaPainike;
+@FXML
+private void sceneVaihto(ActionEvent event1) throws IOException {
+
+    // Tarkistaa mikä luokka käytössä
+    Stage stage = (Stage) ((Node) event1.getSource()).getScene().getWindow();
+
+    // Näkymä, johon vaihdetaan ja asetetaan näkymän koko
+    Scene uusiKayttajaScene = new Scene(FXMLLoader.load(getClass().getResource("UusiKayttaja.fxml")), 1280, 720);
+
+    // Asetetaan scene
+    stage.setScene(uusiKayttajaScene);
+
+    // Asetetaan otsikko ja muita scenen toiminnallisuuksia
+    stage.setTitle("Uusikäyttäjä");
+    stage.setResizable(false);
+    stage.show();
+}
+
+
+
+
+    @FXML
 private Button poistumisPainike;
-
-    private void toiminta(ActionEvent event1) {
-    poistumisPainike.setOnAction(new EventHandler<ActionEvent>() {
-        @Override
-        public void handle(ActionEvent event) {
-            Platform.exit();
-        }
+    private void initialize() {
+        poistumisPainike.setOnAction(this::poistuminen);
+    }
 
 
 
+Stage stage;
+    public void poistuminen(ActionEvent event1) {
+        Platform.exit();
+
+
+
+//        stage = (Stage) alkuNakyma.getScene().getWindow();
+//        System.out.println("sovellus meni kiinni");
+//
 
 
 
 
-
-            // Määrittää minkä toimistotilan käyttäjä on valinnut
-// Muutetaan toimistotila ID:ksi??
+        // Määrittää minkä toimistotilan käyttäjä on valinnut
+/* Muutetaan toimistotila ID:ksi??
             @FXML
             private ChoiceBox<String> toimistoValinta;
 
@@ -110,7 +141,7 @@ private Button poistumisPainike;
 
 
             }
-        })
+*/
     ;}
 
 }
