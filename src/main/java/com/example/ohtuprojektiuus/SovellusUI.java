@@ -9,10 +9,7 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
-import javafx.scene.control.Button;
-import javafx.scene.control.ChoiceBox;
-import javafx.scene.control.PasswordField;
-import javafx.scene.control.TextField;
+import javafx.scene.control.*;
 import javafx.scene.layout.AnchorPane;
 import javafx.stage.Stage;
 
@@ -20,6 +17,7 @@ import java.io.IOException;
 
 
 public class SovellusUI extends Application {
+
 
     public static void main(String[] args) {
         launch(args);
@@ -108,16 +106,26 @@ private void sceneVaihto(ActionEvent event1) throws IOException {
 
 
 
-// Poistumispainike
+    // Poistumispainike
     @FXML
-private Button poistumisPainike;
+    private Button poistumisPainike;
+
      public void poistuminen(ActionEvent event1) {
         Platform.exit();
     }
 
+
+
     // Kirjautumispainike
     @FXML
-private Button kirjautumisPainike;
+    private Button kirjautumisPainike;
+
+    @FXML
+    private Label salasana;
+
+    @FXML
+    private Label kayttaja;
+
      public void kirjautuminen(ActionEvent event2) {
 
     }
