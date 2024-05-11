@@ -229,7 +229,7 @@ public class Tietokanta {
 
 //        Tietokanta.lisaaPalvelu(1,"Kahvitarjoilu", "Ruoka/Juoma","Tarjoilu", 100,
 //                24,1);
-        Tietokanta.lisaaVaraus(1, new java.sql.Date(new java.util.Date().getTime()),
-                new java.sql.Date(new java.util.Date().getTime()), 1, 1, 1);
+//        Tietokanta.lisaaVaraus(1, new java.sql.Date(new java.util.Date().getTime()),
+//                new java.sql.Date(new java.util.Date().getTime()), 1, 1, 1);
     }
 }
