@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;kirjautumispainike" />
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -114,14 +114,6 @@
       <workItem from="1715363562833" duration="273000" />
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
-    </task>
-    <task id="LOCAL-00020" summary="testailua v2">
-      <option name="closed" value="true" />
-      <created>1715091947240</created>
-      <option name="number" value="00020" />
-      <option name="presentableId" value="LOCAL-00020" />
-      <option name="project" value="LOCAL" />
-      <updated>1715091947240</updated>
     </task>
     <task id="LOCAL-00021" summary="testailua v2">
       <option name="closed" value="true" />
@@ -486,7 +478,14 @@
       <option name="presentableId" value="LOCAL−00068" />
       <updated>1715454840430</updated>
     </task>
-    <option name="localTasksCounter" value="69" />
+    <task id="LOCAL−00069" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike">
+      <option name="closed" value="true" />
+      <created>1715455407363</created>
+      <option name="number" value="LOCAL−00069" />
+      <option name="presentableId" value="LOCAL−00069" />
+      <updated>1715455407363</updated>
+    </task>
+    <option name="localTasksCounter" value="70" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -504,7 +503,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="testailua v3" />
     <MESSAGE value="testailua v2" />
     <MESSAGE value="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää." />
     <MESSAGE value="testailua v2&#10;&#10;Varausta muokattu" />
@@ -529,7 +527,8 @@
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike1, toimii" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;kirjautumispainike" />
-    <option name="LAST_COMMIT_MESSAGE" value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;kirjautumispainike" />
+    <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike" />
+    <option name="LAST_COMMIT_MESSAGE" value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
