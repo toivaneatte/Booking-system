@@ -111,9 +111,16 @@ private void sceneVaihto(ActionEvent event1) throws IOException {
 // Poistumispainike
     @FXML
 private Button poistumisPainike;
-    public void poistuminen(ActionEvent event1) {
+     public void poistuminen(ActionEvent event1) {
         Platform.exit();
+    }
 
+    // Kirjautumispainike
+    @FXML
+private Button kirjautumisPainike;
+     public void kirjautuminen(ActionEvent event2) {
+
+    }
 
 
 //        stage = (Stage) alkuNakyma.getScene().getWindow();
@@ -137,4 +144,6 @@ private Button poistumisPainike;
 */
     ;}
 
-}
+
+
+
