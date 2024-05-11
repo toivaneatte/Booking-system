@@ -31,5 +31,7 @@
       <Label layoutX="471.0" layoutY="91.0" prefHeight="18.0" prefWidth="36.0" text="Osoite" />
       <Label layoutX="436.0" layoutY="125.0" prefHeight="18.0" prefWidth="81.0" text="Puhelinnumero" />
       <Label layoutX="179.0" layoutY="125.0" prefHeight="18.0" prefWidth="69.0" text="Postinumero" />
+      <TextField layoutX="518.0" layoutY="155.0" prefHeight="26.0" prefWidth="150.0" />
+      <Label layoutX="422.0" layoutY="160.0" prefHeight="18.0" prefWidth="94.0" text="Postitoimipaikka" />
    </children>
 </AnchorPane>
