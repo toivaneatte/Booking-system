@@ -3,6 +3,7 @@ package com.example.ohtuprojektiuus;
 import javafx.application.Application;
 import javafx.application.Platform;
 import javafx.event.ActionEvent;
+import javafx.event.EventHandler;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
@@ -85,25 +86,31 @@ public class SovellusUI extends Application {
 private Button poistumisPainike;
 
     private void toiminta(ActionEvent event1) {
-
-        Platform.exit();
-    }
-
-
-
-
+    poistumisPainike.setOnAction(new EventHandler<ActionEvent>() {
+        @Override
+        public void handle(ActionEvent event) {
+            Platform.exit();
+        }
 
 
 
-    // Määrittää minkä toimistotilan käyttäjä on valinnut
+
+
+
+
+
+            // Määrittää minkä toimistotilan käyttäjä on valinnut
 // Muutetaan toimistotila ID:ksi??
-    @FXML
-    private ChoiceBox<String> toimistoValinta;
+            @FXML
+            private ChoiceBox<String> toimistoValinta;
 
-    public void valittuToimisto() {
-        String valittu = toimistoValinta.getValue();
-        System.out.println(valittu);
+            public void valittuToimisto() {
+                String valittu = toimistoValinta.getValue();
+                System.out.println(valittu);
 
 
-    }
+            }
+        })
+    ;}
+
 }
