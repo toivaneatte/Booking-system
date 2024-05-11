@@ -56,14 +56,14 @@
             <Font size="14.0" />
          </font>
       </CheckBox>
-      <Button layoutX="728.0" layoutY="617.0" mnemonicParsing="false" text="Siirry">
-         <font>
-            <Font size="13.0" />
-         </font>
-      </Button>
-      <Label layoutX="714.0" layoutY="583.0" text="Näytä lasku:">
+      <Button layoutX="735.0" layoutY="606.0" mnemonicParsing="false" text="Siirry">
          <font>
             <Font size="14.0" />
+         </font>
+      </Button>
+      <Label layoutX="712.0" layoutY="568.0" text="Näytä lasku:">
+         <font>
+            <Font size="18.0" />
          </font>
       </Label>
       <Label layoutX="95.0" layoutY="88.0" text="(45€/h)">
