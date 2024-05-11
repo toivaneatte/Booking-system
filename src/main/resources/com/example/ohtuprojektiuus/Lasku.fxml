@@ -11,7 +11,7 @@
             <Font size="14.0" />
          </font>
       </Label>
-      <Button layoutX="664.0" layoutY="641.0" mnemonicParsing="false" text="Kirjaudu ulos">
+      <Button layoutX="665.0" layoutY="672.0" mnemonicParsing="false" text="Kirjaudu ulos">
          <font>
             <Font size="14.0" />
          </font>
@@ -37,5 +37,6 @@
          </font>
       </RadioButton>
       <TextArea prefHeight="445.0" prefWidth="555.0" />
+      <Button layoutX="657.0" layoutY="632.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="115.0" text="Palaa palveluihin" />
    </children>
 </AnchorPane>
