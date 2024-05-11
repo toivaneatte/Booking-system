@@ -14,16 +14,18 @@ public class Tietokanta {
      * @param puhelin_nro      asiakkaan puhelinnro
      * @param postinro         asiakkaan postinro
      * @param postitoimipaikka asiakkaan posti toimipaikka.
+     * @param password         Asiakkaan salasana
      */
-    public static void lisaaAsiakas(int asiakas_ID, String nimi, String osoite, String email, int puhelin_nro, int postinro, String postitoimipaikka) {
+    public static void lisaaAsiakas(int asiakas_ID, String nimi, String osoite, String email, int puhelin_nro,
+                                    int postinro, String postitoimipaikka, String password) {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
         String salasana = "Moimoi1212";
 
         // SQL-kysely asiakkaan lisäämiseksi
-        String sql = "INSERT INTO asiakas (asiakas_ID, nimi, osoite, email, puhelin_nro, postinro, postitoimipaikka)" +
-                " VALUES (?, ?, ?, ?, ?, ?, ?)";
+        String sql = "INSERT INTO asiakas (asiakas_ID, nimi, osoite, email, puhelin_nro, postinro, postitoimipaikka, password)" +
+                " VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
 
         try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
              PreparedStatement valmisteltuLause = yhteys.prepareStatement(sql)) {
@@ -36,6 +38,7 @@ public class Tietokanta {
             valmisteltuLause.setInt(5, puhelin_nro);
             valmisteltuLause.setInt(6, postinro);
             valmisteltuLause.setString(7, postitoimipaikka);
+            valmisteltuLause.setString(8, password);
 
             // Suoritetaan kysely
             valmisteltuLause.executeUpdate();
@@ -94,12 +97,14 @@ public class Tietokanta {
 
     /**
      * Toimipisteen tiedot.
-     * @param nimi Tomipisteen nimi.
-     * @param osoite Toimipisteen osoite.
-     * @param postinro Toimipisteen postinro
+     *
+     * @param nimi             Tomipisteen nimi.
+     * @param osoite           Toimipisteen osoite.
+     * @param postinro         Toimipisteen postinro
      * @param postitoimipaikka Toimipisteen Postitoimipaikka
-     * @param puhelin Toimipisteen puhelinnro
-     */public static void lisaaToimipiste(int toimipiste_ID,String nimi, String osoite, int postinro, String postitoimipaikka, int puhelin) {
+     * @param puhelin          Toimipisteen puhelinnro
+     */
+    public static void lisaaToimipiste(int toimipiste_ID, String nimi, String osoite, int postinro, String postitoimipaikka, int puhelin) {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
@@ -130,35 +135,36 @@ public class Tietokanta {
     }
 
 
-
     /**
      * Palvelun lisäys
-     * @param nimi palvelun nimi
-     * @param tyyppi palvelun tyyppi
-     * @param kuvaus palvelun kuvaus
-     * @param hinta palvelun hinta
-     * @param alv palvelun alv
+     *
+     * @param nimi          palvelun nimi
+     * @param tyyppi        palvelun tyyppi
+     * @param kuvaus        palvelun kuvaus
+     * @param hinta         palvelun hinta
+     * @param alv           palvelun alv
      * @param toimipiste_ID toimipisteen id jossa palvelu
      */
-    public static void lisaaPalvelu(String nimi, String tyyppi, String kuvaus, double hinta, double alv, int toimipiste_ID) {
+    public static void lisaaPalvelu(int palvelu_ID, String nimi, String tyyppi, String kuvaus, double hinta, double alv, int toimipiste_ID) {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
         String salasana = "Moimoi1212";
 
         // SQL-kysely palvelun lisäämiseksi
-        String sql = "INSERT INTO Palvelu (nimi, tyyppi, kuvaus, hinta, alv, toimipiste_ID) VALUES (?, ?, ?, ?, ?, ?)";
+        String sql = "INSERT INTO Palvelu (palvelu_ID, nimi, tyyppi, kuvaus, hinta, alv, toimipiste_ID) VALUES (?, ?, ?, ?, ?, ?, ?)";
 
         try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
              PreparedStatement valmisteltuLause = yhteys.prepareStatement(sql)) {
 
             // Asetetaan parametrit kyselyyn
-            valmisteltuLause.setString(1, nimi);
-            valmisteltuLause.setString(2, tyyppi);
-            valmisteltuLause.setString(3, kuvaus);
-            valmisteltuLause.setDouble(4, hinta);
-            valmisteltuLause.setDouble(5, alv);
-            valmisteltuLause.setInt(6, toimipiste_ID);
+            valmisteltuLause.setInt(1, palvelu_ID);
+            valmisteltuLause.setString(2, nimi);
+            valmisteltuLause.setString(3, tyyppi);
+            valmisteltuLause.setString(4, kuvaus);
+            valmisteltuLause.setDouble(5, hinta);
+            valmisteltuLause.setDouble(6, alv);
+            valmisteltuLause.setInt(7, toimipiste_ID);
 
             // Suoritetaan kysely
             valmisteltuLause.executeUpdate();
@@ -171,12 +177,13 @@ public class Tietokanta {
 
     /**
      * Varauksen tiedot
-     * @param varaus_ID Varauksen ID
-     * @param varattu_pvm Varauksen pvm
+     *
+     * @param varaus_ID         Varauksen ID
+     * @param varattu_pvm       Varauksen pvm
      * @param varattu_loppu_pvm Milloin varaus loppuu.
-     * @param asiakas_ID Asiakkaan ID joka teki varauksen
-     * @param lasku_ID Varauksesta tuleva lasku
-     * @param toimipiste_ID Toimipiste joka varataan.
+     * @param asiakas_ID        Asiakkaan ID joka teki varauksen
+     * @param lasku_ID          Varauksesta tuleva lasku
+     * @param toimipiste_ID     Toimipiste joka varataan.
      */
     public static void lisaaVaraus(int varaus_ID, Date varattu_pvm, Date varattu_loppu_pvm, int asiakas_ID,
                                    int lasku_ID, int toimipiste_ID) {
@@ -194,10 +201,10 @@ public class Tietokanta {
             // Asetetaan parametrit kyselyyn
             valmisteltuLause.setInt(1, varaus_ID);
             valmisteltuLause.setDate(2, varattu_pvm);
-            valmisteltuLause.setDate(3,varattu_loppu_pvm);
-            valmisteltuLause.setInt(4,asiakas_ID);
-            valmisteltuLause.setInt(5,lasku_ID);
-            valmisteltuLause.setInt(6,toimipiste_ID);
+            valmisteltuLause.setDate(3, varattu_loppu_pvm);
+            valmisteltuLause.setInt(4, asiakas_ID);
+            valmisteltuLause.setInt(5, lasku_ID);
+            valmisteltuLause.setInt(6, toimipiste_ID);
 
             // Suoritetaan kysely
             valmisteltuLause.executeUpdate();
@@ -210,18 +217,20 @@ public class Tietokanta {
 
     public static void main(String[] args) {
 //        Tietokanta asiakasLisays = new Tietokanta();
-//        Tietokanta.lisaaAsiakas(1, "Jonatan", "Koulukatu 39", "jonatanl@uef.fi", 0404144736, 80100, "Joensuu");
+//        Tietokanta.lisaaAsiakas(1, "Janne", "Hämeenkatu 20", "janne@gmail.fi",
+//                404135336, 33100, "Tampere", "jeejeee");
 //
 //        Tietokanta laskuLisays = new Tietokanta();
-//        Tietokanta.lisaaLasku(3, 24, 1, "janne", "Hämeenkatu 20", 33100, "Helsinki", 69696);
+//        Tietokanta.lisaaLasku(1, 24, 1, "Janne", "Hämeenkatu 20",
+//                33100, "Tampere", 69696);
 
-//        Tietokanta.lisaaToimipiste(2,"Tiedepuisto, Neuvotteluhuone TB303", "Länsikatu 15",
+//        Tietokanta.lisaaToimipiste(1,"Sepänkatu B4", "Sepänkatu 4",
 //                80110,"Joensuu",358090900);
 
-//        Tietokanta.lisaaPalvelu("Kahvitarjoilu", "Ruoka/Juoma","Tarjoilu", 100,
-//                24,2);
+//        Tietokanta.lisaaPalvelu(1,"Kahvitarjoilu", "Ruoka/Juoma","Tarjoilu", 100,
+//                24,1);
         Tietokanta.lisaaVaraus(1, new java.sql.Date(new java.util.Date().getTime()),
-                new java.sql.Date(new java.util.Date().getTime()), 1,3,2 );
+                new java.sql.Date(new java.util.Date().getTime()), 1, 1, 1);
     }
 }
 
