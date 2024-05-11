@@ -4,94 +4,94 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane prefHeight="400.0" prefWidth="621.0" style="-fx-background-color: c3c3c3;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
+<AnchorPane prefHeight="739.0" prefWidth="863.0" style="-fx-background-color: c3c3c3;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
    <children>
-      <Label layoutX="14.0" layoutY="14.0" prefHeight="53.0" prefWidth="429.0" text="Valitse palvelut, jotka haluat toimistotilasi kanssa:">
+      <Label layoutX="14.0" layoutY="13.0" prefHeight="53.0" prefWidth="429.0" text="Valitse palvelut, jotka haluat toimistotilasi kanssa:">
          <font>
             <Font size="18.0" />
          </font>
       </Label>
-      <CheckBox layoutX="14.0" layoutY="75.0" mnemonicParsing="false" prefHeight="24.0" prefWidth="119.0" text="Siivous">
+      <CheckBox layoutX="14.0" layoutY="86.0" mnemonicParsing="false" prefHeight="24.0" prefWidth="119.0" text="Siivous">
          <font>
             <Font size="14.0" />
          </font>
       </CheckBox>
-      <CheckBox layoutX="14.0" layoutY="114.0" mnemonicParsing="false" prefHeight="24.0" prefWidth="96.0" text="Kokoustila">
+      <CheckBox layoutX="14.0" layoutY="123.0" mnemonicParsing="false" prefHeight="24.0" prefWidth="96.0" text="Kokoustila">
          <font>
             <Font size="14.0" />
          </font>
       </CheckBox>
-      <CheckBox layoutX="14.0" layoutY="152.0" mnemonicParsing="false" prefHeight="24.0" prefWidth="126.0" text="Taukotila">
+      <CheckBox layoutX="11.0" layoutY="161.0" mnemonicParsing="false" prefHeight="24.0" prefWidth="126.0" text="Taukotila">
          <font>
             <Font size="14.0" />
          </font>
       </CheckBox>
-      <CheckBox layoutX="14.0" layoutY="192.0" mnemonicParsing="false" text="Suihkutilat saatavilla">
+      <CheckBox layoutX="13.0" layoutY="204.0" mnemonicParsing="false" text="Suihkutilat saatavilla">
          <font>
             <Font size="14.0" />
          </font>
       </CheckBox>
-      <Label layoutX="544.0" layoutY="14.0" text="Vuokratoimistot Oy">
+      <Label layoutX="718.0" layoutY="21.0" text="Vuokratoimistot Oy">
          <font>
             <Font size="13.0" />
          </font>
       </Label>
-      <CheckBox layoutX="14.0" layoutY="230.0" mnemonicParsing="false" text="Esteettömät kulku mahdollisuudet">
+      <CheckBox layoutX="13.0" layoutY="248.0" mnemonicParsing="false" text="Esteettömät kulku mahdollisuudet">
          <font>
             <Font size="14.0" />
          </font>
       </CheckBox>
-      <Label layoutX="14.0" layoutY="356.0" prefHeight="20.0" prefWidth="660.0" text="Kaikissa Vuokratoimistot Oy:n omistamissa tiloissa on asiakkaalle tarjolla nopeat ja luotettavat nettiyhteydet. ">
+      <Label layoutX="20.0" layoutY="674.0" prefHeight="20.0" prefWidth="706.0" text="Kaikissa Vuokratoimistot Oy:n omistamissa tiloissa on asiakkaalle tarjolla nopeat ja luotettavat nettiyhteydet. ">
          <font>
-            <Font size="13.0" />
+            <Font size="14.0" />
          </font>
       </Label>
-      <CheckBox layoutX="14.0" layoutY="267.0" mnemonicParsing="false" text="Pysäköinti ">
+      <CheckBox layoutX="16.0" layoutY="295.0" mnemonicParsing="false" text="Pysäköinti ">
          <font>
             <Font size="14.0" />
          </font>
       </CheckBox>
-      <CheckBox layoutX="14.0" layoutY="305.0" mnemonicParsing="false" text="Catering">
+      <CheckBox layoutX="14.0" layoutY="338.0" mnemonicParsing="false" text="Catering">
          <font>
             <Font size="14.0" />
          </font>
       </CheckBox>
-      <Button layoutX="561.0" layoutY="303.0" mnemonicParsing="false" text="Siirry">
+      <Button layoutX="728.0" layoutY="617.0" mnemonicParsing="false" text="Siirry">
          <font>
             <Font size="13.0" />
          </font>
       </Button>
-      <Label layoutX="547.0" layoutY="277.0" text="Näytä lasku:">
+      <Label layoutX="714.0" layoutY="583.0" text="Näytä lasku:">
          <font>
             <Font size="14.0" />
          </font>
       </Label>
-      <Label layoutX="96.0" layoutY="79.0" text="(45€/h)">
+      <Label layoutX="95.0" layoutY="88.0" text="(45€/h)">
          <font>
             <Font size="13.0" />
          </font>
       </Label>
-      <Label layoutX="117.0" layoutY="267.0" text="(20€/ per päivä)">
+      <Label layoutX="119.0" layoutY="295.0" text="(20€/ per päivä)">
          <font>
             <Font size="13.0" />
          </font>
       </Label>
-      <Label layoutX="103.0" layoutY="307.0" text="(Kahvi + kahvileipä 5€/ per henkilö)">
+      <Label layoutX="100.0" layoutY="338.0" text="(Kahvi + kahvileipä 5€/ per henkilö)">
          <font>
             <Font size="13.0" />
          </font>
       </Label>
-      <Label layoutX="111.0" layoutY="116.0" text="(30€/h)">
+      <Label layoutX="116.0" layoutY="125.0" prefHeight="19.0" prefWidth="41.0" text="(30€/h)">
          <font>
             <Font size="13.0" />
          </font>
       </Label>
-      <Label layoutX="103.0" layoutY="154.0" text="( 10€ / per päivä)">
+      <Label layoutX="103.0" layoutY="163.0" text="( 10€ / per päivä)">
          <font>
             <Font size="13.0" />
          </font>
       </Label>
-      <Label layoutX="262.0" layoutY="230.0" text="(Toisen kerroksen toimistoihin mahdollisuus kulkea hissillä)">
+      <Label layoutX="263.0" layoutY="248.0" text="(Toisen kerroksen toimistoihin mahdollisuus kulkea hissillä)">
          <font>
             <Font size="13.0" />
          </font>
