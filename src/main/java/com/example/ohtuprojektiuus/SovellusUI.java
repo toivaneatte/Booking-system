@@ -114,6 +114,11 @@ private void sceneVaihto(ActionEvent event1) throws IOException {
         Platform.exit();
     }
 
+    //Peruuttaminen
+
+    @FXML
+    private Button
+
 
 
     // Kirjautumispainike

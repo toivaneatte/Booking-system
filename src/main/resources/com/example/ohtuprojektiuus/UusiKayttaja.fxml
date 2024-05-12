@@ -16,7 +16,7 @@
          <font>
             <Font size="18.0" />
          </font></Button>
-      <Button layoutX="401.0" layoutY="369.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="70.0" text="Peruuta">
+      <Button fx:id = "peruuta" layoutX="401.0" layoutY="369.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="70.0" text="Peruuta" onAction="#peruuttaminen" >
          <font>
             <Font size="14.0" />
          </font></Button>
