@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Melkein kaikkien nappien toiminnallisuudet tehty sunnuntai aamuna." />
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus">
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -114,13 +116,6 @@
       <workItem from="1715363562833" duration="273000" />
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
-    </task>
-    <task id="LOCAL−00037" summary="testailua v2&#10;&#10;Palvelut kohtaa aloitetu pe aamuna">
-      <option name="closed" value="true" />
-      <created>1715330045735</created>
-      <option name="number" value="LOCAL−00037" />
-      <option name="presentableId" value="LOCAL−00037" />
-      <updated>1715330045735</updated>
     </task>
     <task id="LOCAL−00038" summary="testailua v2&#10;&#10;Palvelut kohtaa aloitetu pe aamuna">
       <option name="closed" value="true" />
@@ -474,7 +469,14 @@
       <option name="presentableId" value="LOCAL−00085" />
       <updated>1715505726776</updated>
     </task>
-    <option name="localTasksCounter" value="86" />
+    <task id="LOCAL−00086" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus">
+      <option name="closed" value="true" />
+      <created>1715507277260</created>
+      <option name="number" value="LOCAL−00086" />
+      <option name="presentableId" value="LOCAL−00086" />
+      <updated>1715507277261</updated>
+    </task>
+    <option name="localTasksCounter" value="87" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -512,12 +514,12 @@
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettuffrd" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettuu" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettu" />
-    <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus1" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus11" />
     <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Julia ja Jenni tehnyt toimintoja su aamu" />
     <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Melkein kaikkien nappien toiminnallisuudet tehty sunnuntai aamuna." />
-    <option name="LAST_COMMIT_MESSAGE" value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Melkein kaikkien nappien toiminnallisuudet tehty sunnuntai aamuna." />
+    <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus" />
+    <option name="LAST_COMMIT_MESSAGE" value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

@@ -26,12 +26,12 @@
             <Font size="16.0" />
          </font>
       </Label>
-      <RadioButton fx:id="sahkoPostiLasku" layoutX="47.0" layoutY="560.0" mnemonicParsing="false" text="Sähköpostilasku" onAction="#handleRadioButtonChange">
+      <RadioButton fx:id="sahkoPostiLasku" layoutX="47.0" layoutY="560.0" mnemonicParsing="false" text="Sähköpostilasku" >
          <font>
             <Font size="14.0" />
          </font>
       </RadioButton>
-      <RadioButton fx:id="paperiLasku" layoutX="47.0" layoutY="599.0" mnemonicParsing="false" text="Paperilasku" onAction="#handleRadioButtonChange">
+      <RadioButton fx:id="paperiLasku" layoutX="47.0" layoutY="599.0" mnemonicParsing="false" text="Paperilasku" >
          <font>
             <Font size="14.0" />
          </font>
