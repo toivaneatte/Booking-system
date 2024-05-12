@@ -115,7 +115,7 @@ public class SovellusUI extends Application {
     }
 
 
-    // Kirjautumispainike
+    // Kirjautumispainike kesken
     @FXML
     private Button kirjautumisPainike;
 
@@ -157,6 +157,7 @@ public class SovellusUI extends Application {
         Stage stage = (Stage) peruuta.getScene().getWindow();
         stage.close();
     }
+
 
 
     @FXML
