@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Uusikayttaja fxml muokattu ja skaalattu. JL">
-      <change afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Varaus.fxml" afterDir="false" />
-    </list>
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaus luokkaa kokeiltu korjata JL." />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -116,22 +114,6 @@
       <workItem from="1715363562833" duration="273000" />
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
-    </task>
-    <task id="LOCAL-00042" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.&#10;&#10;Lisätty kuva ja väri ohjain fxml osioon.&#10;&#10;&#10;JL Uusikayttaja fxml osio tehty prototyyppi.">
-      <option name="closed" value="true" />
-      <created>1715334520589</created>
-      <option name="number" value="00042" />
-      <option name="presentableId" value="LOCAL-00042" />
-      <option name="project" value="LOCAL" />
-      <updated>1715334520589</updated>
-    </task>
-    <task id="LOCAL-00043" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.&#10;&#10;Lisätty kuva ja väri ohjain fxml osioon.&#10;&#10;&#10;JL Uusikayttaja fxml osio tehty prototyyppi.">
-      <option name="closed" value="true" />
-      <created>1715335222535</created>
-      <option name="number" value="00043" />
-      <option name="presentableId" value="LOCAL-00043" />
-      <option name="project" value="LOCAL" />
-      <updated>1715335222535</updated>
     </task>
     <task id="LOCAL-00044" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.&#10;&#10;Lisätty kuva ja väri ohjain fxml osioon.&#10;&#10;&#10;JL Uusikayttaja fxml osio tehty prototyyppi.&#10;&#10;JL muokattu uusikayttajaa.&#10;&#10;Laskuun lisätty textarea JL">
       <option name="closed" value="true" />
@@ -478,7 +460,23 @@
       <option name="project" value="LOCAL" />
       <updated>1715534968170</updated>
     </task>
-    <option name="localTasksCounter" value="91" />
+    <task id="LOCAL-00091" summary="Varaus luokkaa kokeiltu korjata JL.">
+      <option name="closed" value="true" />
+      <created>1715535139871</created>
+      <option name="number" value="00091" />
+      <option name="presentableId" value="LOCAL-00091" />
+      <option name="project" value="LOCAL" />
+      <updated>1715535139871</updated>
+    </task>
+    <task id="LOCAL-00092" summary="Varaus luokkaa kokeiltu korjata JL.">
+      <option name="closed" value="true" />
+      <created>1715535268265</created>
+      <option name="number" value="00092" />
+      <option name="presentableId" value="LOCAL-00092" />
+      <option name="project" value="LOCAL" />
+      <updated>1715535268265</updated>
+    </task>
+    <option name="localTasksCounter" value="93" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -496,7 +494,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot" />
     <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA" />
     <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu." />
     <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu.&#10;&#10;Muokattu Lasku fxml:ää lisätty paluu nappi. JL" />
@@ -521,7 +518,8 @@
     <MESSAGE value="Lasku fxml muokattu ja skaalattu. JL" />
     <MESSAGE value="Muokattu Palvelu fxml. JL" />
     <MESSAGE value="Uusikayttaja fxml muokattu ja skaalattu. JL" />
-    <option name="LAST_COMMIT_MESSAGE" value="Uusikayttaja fxml muokattu ja skaalattu. JL" />
+    <MESSAGE value="Varaus luokkaa kokeiltu korjata JL." />
+    <option name="LAST_COMMIT_MESSAGE" value="Varaus luokkaa kokeiltu korjata JL." />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
