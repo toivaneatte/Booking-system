@@ -90,23 +90,33 @@ public class SovellusUI extends Application {
     @FXML
     private void sceneVaihto(ActionEvent event1) throws IOException {
 
-        // Tarkistaa mikä luokka käytössä
+        /**
+         * Tarkistaa mikä luokka käytössä
+         */
         Stage stage = (Stage) ((Node) event1.getSource()).getScene().getWindow();
 
-        // Näkymä, johon vaihdetaan ja asetetaan näkymän koko
+        /**
+         * Näkymä, johon vaihdetaan ja asetetaan näkymän koko
+         */
         Scene uusiKayttajaScene = new Scene(FXMLLoader.load(getClass().getResource("UusiKayttaja.fxml")), 1280, 720);
 
-        // Asetetaan scene
+        /**
+         * Asetetaan scene
+         */
         stage.setScene(uusiKayttajaScene);
 
-        // Asetetaan otsikko ja muita scenen toiminnallisuuksia
+        /**
+         *  Asetetaan otsikko ja muita scenen toiminnallisuuksia
+         */
         stage.setTitle("Uusikäyttäjä");
         stage.setResizable(false);
         stage.show();
     }
 
 
-    // Poistumispainike
+    /**
+     * Ohjaimen poistumispainikkeen toiminnallisuus
+     */
     @FXML
     private Button poistumisPainike;
 
