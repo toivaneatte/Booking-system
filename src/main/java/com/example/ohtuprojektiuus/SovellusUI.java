@@ -233,8 +233,21 @@ public class SovellusUI extends Application {
         }
 
     }
+// palveluiden nappi
+    @FXML
+    private Button siirryLaskuun;
+    public void siirryLaskuun(ActionEvent event9) throws IOException {
+        Stage stage4 = (Stage) ((Node) event9.getSource()).getScene().getWindow();
+        Scene laskuNakyma = new Scene(FXMLLoader.load(getClass().getResource("Lasku.fxml")), 1280, 720);
+        // Asetetaan scene
+        stage4.setScene(laskuNakyma);
 
-    public void siirryLaskuun(ActionEvent actionEvent) {
+        // Asetetaan otsikko ja muita scenen toiminnallisuuksia
+        stage4.setTitle("Lasku");
+        stage4.setResizable(false);
+        stage4.show();
+        {
+        }
     }
 
     ;}
