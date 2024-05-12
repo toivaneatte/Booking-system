@@ -129,6 +129,9 @@ private void sceneVaihto(ActionEvent event1) throws IOException {
      public void kirjautuminen(ActionEvent event2) {
 
     }
+    // uusikayttaja scenen peruutanappi
+    // public void peruuta (ActionEvent event3) { }
+
 
 
 //        stage = (Stage) alkuNakyma.getScene().getWindow();
