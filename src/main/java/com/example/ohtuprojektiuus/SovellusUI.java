@@ -233,6 +233,10 @@ public class SovellusUI extends Application {
         }
 
     }
+
+    public void siirryLaskuun(ActionEvent actionEvent) {
+    }
+
     ;}
 
 
