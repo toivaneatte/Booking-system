@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Julia ja Jenni tehnyt toimintoja su aamu">
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" afterDir="false" />
-    </list>
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Melkein kaikkien nappien toiminnallisuudet tehty sunnuntai aamuna." />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -116,20 +114,6 @@
       <workItem from="1715363562833" duration="273000" />
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
-    </task>
-    <task id="LOCAL−00035" summary="testailua v2&#10;&#10;Varausta muokattu vähän to iltapäivällä">
-      <option name="closed" value="true" />
-      <created>1715256430087</created>
-      <option name="number" value="LOCAL−00035" />
-      <option name="presentableId" value="LOCAL−00035" />
-      <updated>1715256430087</updated>
-    </task>
-    <task id="LOCAL−00036" summary="testailua v2&#10;&#10;Palvelut kohtaa aloitetu pe aamuna">
-      <option name="closed" value="true" />
-      <created>1715329896807</created>
-      <option name="number" value="LOCAL−00036" />
-      <option name="presentableId" value="LOCAL−00036" />
-      <updated>1715329896807</updated>
     </task>
     <task id="LOCAL−00037" summary="testailua v2&#10;&#10;Palvelut kohtaa aloitetu pe aamuna">
       <option name="closed" value="true" />
@@ -476,7 +460,21 @@
       <option name="presentableId" value="LOCAL−00083" />
       <updated>1715504843597</updated>
     </task>
-    <option name="localTasksCounter" value="84" />
+    <task id="LOCAL−00084" summary="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Melkein kaikkien nappien toiminnallisuudet tehty sunnuntai aamuna.">
+      <option name="closed" value="true" />
+      <created>1715505627261</created>
+      <option name="number" value="LOCAL−00084" />
+      <option name="presentableId" value="LOCAL−00084" />
+      <updated>1715505627261</updated>
+    </task>
+    <task id="LOCAL−00085" summary="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Melkein kaikkien nappien toiminnallisuudet tehty sunnuntai aamuna.">
+      <option name="closed" value="true" />
+      <created>1715505726776</created>
+      <option name="number" value="LOCAL−00085" />
+      <option name="presentableId" value="LOCAL−00085" />
+      <updated>1715505726776</updated>
+    </task>
+    <option name="localTasksCounter" value="86" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -494,7 +492,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.&#10;&#10;Lisätty kuva ja väri ohjain fxml osioon.&#10;&#10;&#10;JL Uusikayttaja fxml osio tehty prototyyppi." />
     <MESSAGE value="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.&#10;&#10;Lisätty kuva ja väri ohjain fxml osioon.&#10;&#10;&#10;JL Uusikayttaja fxml osio tehty prototyyppi.&#10;&#10;JL muokattu uusikayttajaa.&#10;&#10;Laskuun lisätty textarea JL" />
     <MESSAGE value="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.&#10;&#10;Lisätty kuva ja väri ohjain fxml osioon.&#10;&#10;&#10;JL Uusikayttaja fxml osio tehty prototyyppi.&#10;&#10;JL muokattu uusikayttajaa.&#10;&#10;Laskuun lisätty textarea JL&#10;&#10;JL Doccia täytetty tietokanta luokkaan." />
     <MESSAGE value="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.&#10;&#10;Lisätty kuva ja väri ohjain fxml osioon.&#10;&#10;&#10;JL Uusikayttaja fxml osio tehty prototyyppi.&#10;&#10;JL muokattu uusikayttajaa.&#10;&#10;Laskuun lisätty textarea JL&#10;&#10;JL Doccia täytetty tietokanta luokkaan.&#10;&#10;JL kaikki ikkunat näkyviin" />
@@ -519,7 +516,8 @@
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus1" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus11" />
     <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Julia ja Jenni tehnyt toimintoja su aamu" />
-    <option name="LAST_COMMIT_MESSAGE" value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Julia ja Jenni tehnyt toimintoja su aamu" />
+    <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Melkein kaikkien nappien toiminnallisuudet tehty sunnuntai aamuna." />
+    <option name="LAST_COMMIT_MESSAGE" value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Melkein kaikkien nappien toiminnallisuudet tehty sunnuntai aamuna." />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
