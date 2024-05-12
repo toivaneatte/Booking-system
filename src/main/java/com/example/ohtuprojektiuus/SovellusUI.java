@@ -25,6 +25,7 @@ public class SovellusUI extends Application {
 
     @Override
     public void start(Stage primaryStage) throws IOException {
+
         FXMLLoader fxmlLoader = new FXMLLoader(SovellusUI.class.getResource("Ohjain.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 1280, 720);
         primaryStage.setTitle("Vuokratoimistot Oy");
@@ -65,7 +66,6 @@ public class SovellusUI extends Application {
         lStage.setResizable(false);
         lStage.show();
     }
-
 
     // Alkunäytön toiminnallisuus
 
@@ -282,9 +282,6 @@ public class SovellusUI extends Application {
         stage1.setTitle("Vuokratoimistot Oy");
         stage1.setResizable(false);
         stage1.show();
-        {
-        }
-
     }
 
     /**
@@ -310,11 +307,7 @@ public class SovellusUI extends Application {
         stage4.setTitle("Lasku");
         stage4.setResizable(false);
         stage4.show();
-        {
-        }
     }
-
-    ;
 }
 
 

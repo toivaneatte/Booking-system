@@ -14,7 +14,7 @@
       <TextField layoutX="507.0" layoutY="328.0" prefHeight="25.0" prefWidth="267.0" />
       <TextField layoutX="507.0" layoutY="371.0" prefHeight="26.0" prefWidth="267.0" />
       <PasswordField layoutX="507.0" layoutY="419.0" prefHeight="26.0" prefWidth="267.0" />
-      <Button layoutX="555.0" layoutY="473.0" mnemonicParsing="false" prefHeight="49.0" prefWidth="170.0" text="Luo käyttäjä">
+      <Button layoutX="555.0" layoutY="473.0" mnemonicParsing="false" onAction="#LuoKayttaja" prefHeight="49.0" prefWidth="170.0" text="Luo käyttäjä">
          <font>
             <Font size="18.0" />
          </font></Button>
