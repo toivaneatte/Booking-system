@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaus luokkaa kokeiltu korjata JL.">
-      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Varaus.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Varaus.fxml" afterDir="false" />
-    </list>
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaus luokkaa kokeiltu korjata JL." />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -116,22 +114,6 @@
       <workItem from="1715363562833" duration="273000" />
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
-    </task>
-    <task id="LOCAL-00046" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.&#10;&#10;Lisätty kuva ja väri ohjain fxml osioon.&#10;&#10;&#10;JL Uusikayttaja fxml osio tehty prototyyppi.&#10;&#10;JL muokattu uusikayttajaa.&#10;&#10;Laskuun lisätty textarea JL&#10;&#10;JL Doccia täytetty tietokanta luokkaan.&#10;&#10;JL kaikki ikkunat näkyviin">
-      <option name="closed" value="true" />
-      <created>1715344787647</created>
-      <option name="number" value="00046" />
-      <option name="presentableId" value="LOCAL-00046" />
-      <option name="project" value="LOCAL" />
-      <updated>1715344787647</updated>
-    </task>
-    <task id="LOCAL-00047" summary="Varaus-luokkaan choicebox-valintavaihtoehdot">
-      <option name="closed" value="true" />
-      <created>1715368746326</created>
-      <option name="number" value="00047" />
-      <option name="presentableId" value="LOCAL-00047" />
-      <option name="project" value="LOCAL" />
-      <updated>1715368746326</updated>
     </task>
     <task id="LOCAL−00048" summary="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA">
       <option name="closed" value="true" />
@@ -478,7 +460,23 @@
       <option name="project" value="LOCAL" />
       <updated>1715536147383</updated>
     </task>
-    <option name="localTasksCounter" value="95" />
+    <task id="LOCAL-00095" summary="Varaus luokkaa kokeiltu korjata JL.">
+      <option name="closed" value="true" />
+      <created>1715536528732</created>
+      <option name="number" value="00095" />
+      <option name="presentableId" value="LOCAL-00095" />
+      <option name="project" value="LOCAL" />
+      <updated>1715536528732</updated>
+    </task>
+    <task id="LOCAL-00096" summary="Varaus luokkaa kokeiltu korjata JL.">
+      <option name="closed" value="true" />
+      <created>1715536690462</created>
+      <option name="number" value="00096" />
+      <option name="presentableId" value="LOCAL-00096" />
+      <option name="project" value="LOCAL" />
+      <updated>1715536690462</updated>
+    </task>
+    <option name="localTasksCounter" value="97" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
