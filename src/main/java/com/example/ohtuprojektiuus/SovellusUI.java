@@ -153,17 +153,34 @@ public class SovellusUI extends Application {
     // Peruuttaminen uusikayttaja ikkunassa
     @FXML
     private Button peruuta;
-    public void peruuttaminen(ActionEvent event4) {
-        Stage stage = (Stage) peruuta.getScene().getWindow();
-        stage.close();
+    public void peruuttaminen(ActionEvent event4) throws IOException  {
+
+
+        Stage stage1 = (Stage) ((Node) event4.getSource()).getScene().getWindow();
+        Scene ohjainNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
+        // Asetetaan scene
+        stage1.setScene(ohjainNakyma);
+
+        // Asetetaan otsikko ja muita scenen toiminnallisuuksia
+        stage1.setTitle("Vuokratoimistot Oy");
+        stage1.setResizable(false);
+        stage1.show();
     }
 
 
     @FXML
     private Button varausUlos;
-    public void varauksenUlos(ActionEvent event5) {
-        Stage stage = (Stage) varausUlos.getScene().getWindow();
-        stage.close();
+    public void varauksenUlos(ActionEvent event5) throws IOException  {
+        Stage stage1 = (Stage) ((Node) event5.getSource()).getScene().getWindow();
+        Scene ohjainNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
+        // Asetetaan scene
+        stage1.setScene(ohjainNakyma);
+
+        // Asetetaan otsikko ja muita scenen toiminnallisuuksia
+        stage1.setTitle("Vuokratoimistot Oy");
+        stage1.setResizable(false);
+        stage1.show();
+
     }
 
 
