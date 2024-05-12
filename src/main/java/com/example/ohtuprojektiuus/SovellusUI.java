@@ -161,7 +161,11 @@ private void sceneVaihto(ActionEvent event1) throws IOException {
 
     }
 
+// varaus nakyman toiminnallisuudet
 
+    // teevaraus nappula
+
+    /// kirjaudu ulosnappula
     ;}
 
 
