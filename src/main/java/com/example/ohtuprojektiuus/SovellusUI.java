@@ -165,6 +165,7 @@ private void sceneVaihto(ActionEvent event1) throws IOException {
 
     // teevaraus nappula
 
+
     /// kirjaudu ulosnappula
     ;}
 
