@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Julia ja Jenni tehnyt toimintoja su aamu" />
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Julia ja Jenni tehnyt toimintoja su aamu">
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -114,13 +116,6 @@
       <workItem from="1715363562833" duration="273000" />
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
-    </task>
-    <task id="LOCAL−00034" summary="testailua v2&#10;&#10;Varausta muokattu pt2">
-      <option name="closed" value="true" />
-      <created>1715247719395</created>
-      <option name="number" value="LOCAL−00034" />
-      <option name="presentableId" value="LOCAL−00034" />
-      <updated>1715247719395</updated>
     </task>
     <task id="LOCAL−00035" summary="testailua v2&#10;&#10;Varausta muokattu vähän to iltapäivällä">
       <option name="closed" value="true" />
@@ -474,7 +469,14 @@
       <option name="presentableId" value="LOCAL−00082" />
       <updated>1715504543946</updated>
     </task>
-    <option name="localTasksCounter" value="83" />
+    <task id="LOCAL−00083" summary="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Julia ja Jenni tehnyt toimintoja su aamu">
+      <option name="closed" value="true" />
+      <created>1715504843596</created>
+      <option name="number" value="LOCAL−00083" />
+      <option name="presentableId" value="LOCAL−00083" />
+      <updated>1715504843597</updated>
+    </task>
+    <option name="localTasksCounter" value="84" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

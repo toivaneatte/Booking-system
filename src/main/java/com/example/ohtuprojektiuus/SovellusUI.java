@@ -151,6 +151,9 @@ public class SovellusUI extends Application {
 */
 
     // Peruuttaminen uusikayttaja ikkunassa
+    /**
+     * Uusi-käyttäjä ikkunassa olevan peruuta napin toiminnallisuus, joka johtaa ohjain näkymään
+     */
     @FXML
     private Button peruuta;
     public void peruuttaminen(ActionEvent event4) throws IOException  {
@@ -158,74 +161,109 @@ public class SovellusUI extends Application {
 
         Stage stage1 = (Stage) ((Node) event4.getSource()).getScene().getWindow();
         Scene ohjainNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
-        // Asetetaan scene
+        /**
+         * Asetetaan scene
+         */
         stage1.setScene(ohjainNakyma);
 
-        // Asetetaan otsikko ja muita scenen toiminnallisuuksia
+        /**
+         * Otsikon asetus ja muita scenen toiminnallisuuksia
+         */
         stage1.setTitle("Vuokratoimistot Oy");
         stage1.setResizable(false);
         stage1.show();
     }
 
 
-
+    /**
+     * Varaus näkymän kirjaudu-ulos nappi, joka johtaa ohjain näkymään
+     */
     @FXML
     private Button varausUlos;
     public void varauksenUlos(ActionEvent event5) throws IOException  {
         Stage stage1 = (Stage) ((Node) event5.getSource()).getScene().getWindow();
         Scene ohjainNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
-        // Asetetaan scene
+        /**
+         * Asetetaan scene
+         */
         stage1.setScene(ohjainNakyma);
 
-        // Asetetaan otsikko ja muita scenen toiminnallisuuksia
+        /**
+         * Otsikon asetus ja muita scenen toiminnallisuuksia
+         */
         stage1.setTitle("Vuokratoimistot Oy");
         stage1.setResizable(false);
         stage1.show();
 
 
-
-
-
-        // laskun napit
+        /**
+         * Lasku näkymän napit:
+         */
 
 
 
     }
+
+    /**
+     * lasku näkymän Luo uusi varaus napin toiminnallisuudet, joka johtaa takaisin varaus näkymään
+     */
     @FXML
     private Button laskuUusiVaraus;
     public void laskuUusiVaraus(ActionEvent event6) throws IOException { Stage stage2 = (Stage) ((Node) event6.getSource()).getScene().getWindow();
         Scene varausNakyma = new Scene(FXMLLoader.load(getClass().getResource("Varaus.fxml")), 1280, 720);
-        // Asetetaan scene
+        /**
+         * Asetetaan scene
+          */
+
         stage2.setScene(varausNakyma);
 
-        // Asetetaan otsikko ja muita scenen toiminnallisuuksia
+        /**
+         * Asetetaan otsikko ja muita scenen toiminnallisuuksia
+         */
+
         stage2.setTitle("Varaus");
         stage2.setResizable(false);
         stage2.show();
 
     }
+
+    /**
+     * Lasku näkymän palaa palveluihin napin toiminnallisuudet, joka johtaa palvelut näkymään
+     */
     @FXML
     private Button palveluihinPalaaminen;
     public void palveluihinPalaaminen(ActionEvent event7)throws IOException {
         Stage stage3 = (Stage) ((Node) event7.getSource()).getScene().getWindow();
         Scene palvelutNakyma = new Scene(FXMLLoader.load(getClass().getResource("Palvelut.fxml")), 1280, 720);
-        // Asetetaan scene
+        /**
+         * Asetetaan scene
+         */
         stage3.setScene(palvelutNakyma);
 
-        // Asetetaan otsikko ja muita scenen toiminnallisuuksia
+        /**
+         * Otsikon asetus ja muita scenen toiminnallisuuksia
+         */
         stage3.setTitle("Palvelut");
         stage3.setResizable(false);
         stage3.show();
     }
-@FXML
+
+    /**
+     * Lasku näkymän kirjaudu ulos nappula, joka johtaa takaisin Ohjain näkymään
+     */
+    @FXML
     private Button ulosLasku;
     public void ulosLasku(ActionEvent event8) throws IOException {
         Stage stage1 = (Stage) ((Node) event8.getSource()).getScene().getWindow();
         Scene ohjainNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
-        // Asetetaan scene
+        /**
+         * Asetetaan secene
+         */
         stage1.setScene(ohjainNakyma);
 
-        // Asetetaan otsikko ja muita scenen toiminnallisuuksia
+        /**
+         * Otsikon asetus ja muita scenen toiminnallisuuksia
+         */
         stage1.setTitle("Vuokratoimistot Oy");
         stage1.setResizable(false);
         stage1.show();
@@ -233,16 +271,26 @@ public class SovellusUI extends Application {
         }
 
     }
-// palveluiden nappi
+
+    /**
+     * Palveluiden nappi toiminnot
+     */
     @FXML
+    /**
+     * Palvelut näkymän nappi siirry, joka johtaa lasku näkymään
+     */
     private Button siirryLaskuun;
     public void siirryLaskuun(ActionEvent event9) throws IOException {
         Stage stage4 = (Stage) ((Node) event9.getSource()).getScene().getWindow();
         Scene laskuNakyma = new Scene(FXMLLoader.load(getClass().getResource("Lasku.fxml")), 1280, 720);
-        // Asetetaan scene
+        /**
+         * Scenen asetus
+         */
         stage4.setScene(laskuNakyma);
 
-        // Asetetaan otsikko ja muita scenen toiminnallisuuksia
+        /**
+         * Otsikon asetus ja muita scenen toiminnallisuuksia
+         */
         stage4.setTitle("Lasku");
         stage4.setResizable(false);
         stage4.show();
