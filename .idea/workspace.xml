@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaus luokka temppuilee edelleen, koitan korjata. JL" />
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Tietokantaan lisätty kaikille oliot, en tiedä tarvitseeko mutta nyt on. JL">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Varaus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Varaus.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Varaus.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Varaus.fxml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -114,46 +118,6 @@
       <workItem from="1715363562833" duration="273000" />
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
-    </task>
-    <task id="LOCAL-00051" summary="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA">
-      <option name="closed" value="true" />
-      <created>1715419262293</created>
-      <option name="number" value="00051" />
-      <option name="presentableId" value="LOCAL-00051" />
-      <option name="project" value="LOCAL" />
-      <updated>1715419262294</updated>
-    </task>
-    <task id="LOCAL-00052" summary="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu.">
-      <option name="closed" value="true" />
-      <created>1715419447239</created>
-      <option name="number" value="00052" />
-      <option name="presentableId" value="LOCAL-00052" />
-      <option name="project" value="LOCAL" />
-      <updated>1715419447239</updated>
-    </task>
-    <task id="LOCAL-00053" summary="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu.">
-      <option name="closed" value="true" />
-      <created>1715419491571</created>
-      <option name="number" value="00053" />
-      <option name="presentableId" value="LOCAL-00053" />
-      <option name="project" value="LOCAL" />
-      <updated>1715419491571</updated>
-    </task>
-    <task id="LOCAL-00054" summary="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu.">
-      <option name="closed" value="true" />
-      <created>1715423056151</created>
-      <option name="number" value="00054" />
-      <option name="presentableId" value="LOCAL-00054" />
-      <option name="project" value="LOCAL" />
-      <updated>1715423056151</updated>
-    </task>
-    <task id="LOCAL-00055" summary="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu.&#10;&#10;Muokattu Lasku fxml:ää lisätty paluu nappi. JL">
-      <option name="closed" value="true" />
-      <created>1715424594583</created>
-      <option name="number" value="00055" />
-      <option name="presentableId" value="LOCAL-00055" />
-      <option name="project" value="LOCAL" />
-      <updated>1715424594583</updated>
     </task>
     <task id="LOCAL-00056" summary="ALkunakyman toiminnallisuutta">
       <option name="closed" value="true" />
@@ -478,7 +442,47 @@
       <option name="project" value="LOCAL" />
       <updated>1715537582809</updated>
     </task>
-    <option name="localTasksCounter" value="100" />
+    <task id="LOCAL-00100" summary="Varaus luokka temppuilee edelleen, koitan korjata. JL">
+      <option name="closed" value="true" />
+      <created>1715537624819</created>
+      <option name="number" value="00100" />
+      <option name="presentableId" value="LOCAL-00100" />
+      <option name="project" value="LOCAL" />
+      <updated>1715537624820</updated>
+    </task>
+    <task id="LOCAL-00101" summary="Varaus luokka temppuilee edelleen, koitan korjata. JL">
+      <option name="closed" value="true" />
+      <created>1715537934419</created>
+      <option name="number" value="00101" />
+      <option name="presentableId" value="LOCAL-00101" />
+      <option name="project" value="LOCAL" />
+      <updated>1715537934419</updated>
+    </task>
+    <task id="LOCAL-00102" summary="Tietokantaan lisätty kaikille oliot, en tiedä tarvitseeko mutta nyt on. JL">
+      <option name="closed" value="true" />
+      <created>1715538846372</created>
+      <option name="number" value="00102" />
+      <option name="presentableId" value="LOCAL-00102" />
+      <option name="project" value="LOCAL" />
+      <updated>1715538846372</updated>
+    </task>
+    <task id="LOCAL-00103" summary="Tietokantaan lisätty kaikille oliot, en tiedä tarvitseeko mutta nyt on. JL">
+      <option name="closed" value="true" />
+      <created>1715541187325</created>
+      <option name="number" value="00103" />
+      <option name="presentableId" value="LOCAL-00103" />
+      <option name="project" value="LOCAL" />
+      <updated>1715541187325</updated>
+    </task>
+    <task id="LOCAL-00104" summary="Tietokantaan lisätty kaikille oliot, en tiedä tarvitseeko mutta nyt on. JL">
+      <option name="closed" value="true" />
+      <created>1715541230639</created>
+      <option name="number" value="00104" />
+      <option name="presentableId" value="LOCAL-00104" />
+      <option name="project" value="LOCAL" />
+      <updated>1715541230639</updated>
+    </task>
+    <option name="localTasksCounter" value="105" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -496,7 +500,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu.&#10;&#10;Muokattu Lasku fxml:ää lisätty paluu nappi. JL" />
     <MESSAGE value="ALkunakyman toiminnallisuutta" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike1" />
@@ -521,7 +524,8 @@
     <MESSAGE value="Varaus luokkaa kokeiltu korjata JL." />
     <MESSAGE value="Varaus luokka temppuilee koitan korjata. JL" />
     <MESSAGE value="Varaus luokka temppuilee edelleen, koitan korjata. JL" />
-    <option name="LAST_COMMIT_MESSAGE" value="Varaus luokka temppuilee edelleen, koitan korjata. JL" />
+    <MESSAGE value="Tietokantaan lisätty kaikille oliot, en tiedä tarvitseeko mutta nyt on. JL" />
+    <option name="LAST_COMMIT_MESSAGE" value="Tietokantaan lisätty kaikille oliot, en tiedä tarvitseeko mutta nyt on. JL" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
