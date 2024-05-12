@@ -16,7 +16,7 @@
             <Font size="14.0" />
          </font>
       </Button>
-      <Button fx:id = "laskuUusiVaraus" layoutX="657.0" layoutY="580.0" mnemonicParsing="false" text="Luo uusi varaus" onAction="#uusiVaraus">
+      <Button fx:id = "laskuUusiVaraus" layoutX="657.0" layoutY="580.0" mnemonicParsing="false" text="Luo uusi varaus" onAction="#laskuUusiVaraus">
          <font>
             <Font size="14.0" />
          </font>

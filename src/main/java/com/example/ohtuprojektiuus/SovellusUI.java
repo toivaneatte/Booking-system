@@ -182,18 +182,57 @@ public class SovellusUI extends Application {
         stage1.setResizable(false);
         stage1.show();
 
+
+
+
+
+        // laskun napit
+
+
+
     }
+    @FXML
+    private Button laskuUusiVaraus;
+    public void laskuUusiVaraus(ActionEvent event6) throws IOException { Stage stage2 = (Stage) ((Node) event6.getSource()).getScene().getWindow();
+        Scene varausNakyma = new Scene(FXMLLoader.load(getClass().getResource("Varaus.fxml")), 1280, 720);
+        // Asetetaan scene
+        stage2.setScene(varausNakyma);
 
-    public void uusiVaraus(ActionEvent actionEvent) {
+        // Asetetaan otsikko ja muita scenen toiminnallisuuksia
+        stage2.setTitle("Varaus");
+        stage2.setResizable(false);
+        stage2.show();
+
     }
+    @FXML
+    private Button palveluihinPalaaminen;
+    public void palveluihinPalaaminen(ActionEvent event7)throws IOException {
+        Stage stage3 = (Stage) ((Node) event7.getSource()).getScene().getWindow();
+        Scene palvelutNakyma = new Scene(FXMLLoader.load(getClass().getResource("Palvelut.fxml")), 1280, 720);
+        // Asetetaan scene
+        stage3.setScene(palvelutNakyma);
 
-    public void palveluihinPalaaminen(ActionEvent actionEvent) {
+        // Asetetaan otsikko ja muita scenen toiminnallisuuksia
+        stage3.setTitle("Palvelut");
+        stage3.setResizable(false);
+        stage3.show();
     }
+@FXML
+    private Button ulosLasku;
+    public void ulosLasku(ActionEvent event8) throws IOException {
+        Stage stage1 = (Stage) ((Node) event8.getSource()).getScene().getWindow();
+        Scene ohjainNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
+        // Asetetaan scene
+        stage1.setScene(ohjainNakyma);
 
-    public void ulosLasku(ActionEvent actionEvent) {
+        // Asetetaan otsikko ja muita scenen toiminnallisuuksia
+        stage1.setTitle("Vuokratoimistot Oy");
+        stage1.setResizable(false);
+        stage1.show();
+        {
+        }
+
     }
-
-
     ;}
 
 
