@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaus luokka temppuilee koitan korjata. JL" />
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaus luokka temppuilee edelleen, koitan korjata. JL" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -114,21 +114,6 @@
       <workItem from="1715363562833" duration="273000" />
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
-    </task>
-    <task id="LOCAL−00049" summary="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA">
-      <option name="closed" value="true" />
-      <created>1715409823952</created>
-      <option name="number" value="LOCAL−00049" />
-      <option name="presentableId" value="LOCAL−00049" />
-      <updated>1715409823952</updated>
-    </task>
-    <task id="LOCAL-00050" summary="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA">
-      <option name="closed" value="true" />
-      <created>1715417355277</created>
-      <option name="number" value="00050" />
-      <option name="presentableId" value="LOCAL-00050" />
-      <option name="project" value="LOCAL" />
-      <updated>1715417355278</updated>
     </task>
     <task id="LOCAL-00051" summary="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA">
       <option name="closed" value="true" />
@@ -477,7 +462,23 @@
       <option name="project" value="LOCAL" />
       <updated>1715536854573</updated>
     </task>
-    <option name="localTasksCounter" value="98" />
+    <task id="LOCAL-00098" summary="Varaus luokka temppuilee koitan korjata. JL">
+      <option name="closed" value="true" />
+      <created>1715536972545</created>
+      <option name="number" value="00098" />
+      <option name="presentableId" value="LOCAL-00098" />
+      <option name="project" value="LOCAL" />
+      <updated>1715536972545</updated>
+    </task>
+    <task id="LOCAL-00099" summary="Varaus luokka temppuilee edelleen, koitan korjata. JL">
+      <option name="closed" value="true" />
+      <created>1715537582809</created>
+      <option name="number" value="00099" />
+      <option name="presentableId" value="LOCAL-00099" />
+      <option name="project" value="LOCAL" />
+      <updated>1715537582809</updated>
+    </task>
+    <option name="localTasksCounter" value="100" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -495,7 +496,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu." />
     <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Palvelut luokkaan tehty isompi scene JA&#10;&#10;Päivitetty tietokanta luokkaa, käykää korjailemassa omat kun kerkeäätte kysykää ohjeita jos ei onnistu.&#10;&#10;Muokattu Lasku fxml:ää lisätty paluu nappi. JL" />
     <MESSAGE value="ALkunakyman toiminnallisuutta" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta" />
@@ -520,7 +520,8 @@
     <MESSAGE value="Uusikayttaja fxml muokattu ja skaalattu. JL" />
     <MESSAGE value="Varaus luokkaa kokeiltu korjata JL." />
     <MESSAGE value="Varaus luokka temppuilee koitan korjata. JL" />
-    <option name="LAST_COMMIT_MESSAGE" value="Varaus luokka temppuilee koitan korjata. JL" />
+    <MESSAGE value="Varaus luokka temppuilee edelleen, koitan korjata. JL" />
+    <option name="LAST_COMMIT_MESSAGE" value="Varaus luokka temppuilee edelleen, koitan korjata. JL" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
