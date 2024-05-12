@@ -152,7 +152,7 @@ private void sceneVaihto(ActionEvent event1) throws IOException {
 
 */
 
-    // Peruuttaminen
+    // Peruuttaminen uusikayttaja ikkunassa
     @FXML
     private Button peruuta;
     public void peruuttaminen(ActionEvent event4) {
