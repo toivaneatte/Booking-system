@@ -4,19 +4,19 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<AnchorPane fx:id = "viidesNakyma" prefHeight="744.0" prefWidth="834.0" style="-fx-background-color: c3c3c3;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
+<AnchorPane fx:id="viidesNakyma" prefHeight="705.0" prefWidth="1208.0" style="-fx-background-color: c3c3c3;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
    <children>
-      <Label layoutX="680.0" layoutY="14.0" text="Vuokratoimistot Oy">
+      <Label layoutX="1048.0" layoutY="25.0" text="Vuokratoimistot Oy">
          <font>
             <Font size="14.0" />
          </font>
       </Label>
-      <Button fx:id="laskuUlos" layoutX="665.0" layoutY="672.0" mnemonicParsing="false" text="Kirjaudu ulos" onAction="#ulosLasku">
+      <Button fx:id="laskuUlos" layoutX="616.0" layoutY="604.0" mnemonicParsing="false" onAction="#ulosLasku" text="Kirjaudu ulos">
          <font>
             <Font size="14.0" />
          </font>
       </Button>
-      <Button fx:id = "laskuUusiVaraus" layoutX="657.0" layoutY="580.0" mnemonicParsing="false" text="Luo uusi varaus" onAction="#laskuUusiVaraus">
+      <Button fx:id="laskuUusiVaraus" layoutX="608.0" layoutY="514.0" mnemonicParsing="false" onAction="#laskuUusiVaraus" text="Luo uusi varaus">
          <font>
             <Font size="14.0" />
          </font>
@@ -26,17 +26,17 @@
             <Font size="16.0" />
          </font>
       </Label>
-      <RadioButton fx:id="sahkoPostiLasku" layoutX="47.0" layoutY="560.0" mnemonicParsing="false" text="Sähköpostilasku" >
+      <RadioButton fx:id="sahkoPostiLasku" layoutX="47.0" layoutY="560.0" mnemonicParsing="false" text="Sähköpostilasku">
          <font>
             <Font size="14.0" />
          </font>
       </RadioButton>
-      <RadioButton fx:id="paperiLasku" layoutX="47.0" layoutY="599.0" mnemonicParsing="false" text="Paperilasku" >
+      <RadioButton fx:id="paperiLasku" layoutX="47.0" layoutY="599.0" mnemonicParsing="false" text="Paperilasku">
          <font>
             <Font size="14.0" />
          </font>
       </RadioButton>
-      <TextArea prefHeight="445.0" prefWidth="555.0" />
-      <Button fx:id = "palaaPalveluihin" layoutX="657.0" layoutY="632.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="115.0" text="Palaa palveluihin" onAction="#palveluihinPalaaminen" />
+      <TextArea layoutX="10.0" layoutY="14.0" prefHeight="445.0" prefWidth="823.0" />
+      <Button fx:id="palaaPalveluihin" layoutX="608.0" layoutY="557.0" mnemonicParsing="false" onAction="#palveluihinPalaaminen" prefHeight="26.0" prefWidth="115.0" text="Palaa palveluihin" />
    </children>
 </AnchorPane>
