@@ -160,7 +160,9 @@ public class SovellusUI extends Application {
 
 
     private Button varausUlos;
-    public void
+    public void varauksenUlos(ActionEvent event5) {
+
+    }
 
 
 
