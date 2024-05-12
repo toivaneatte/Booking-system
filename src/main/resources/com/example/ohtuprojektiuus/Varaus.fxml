@@ -10,7 +10,6 @@
             xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1"
             fx:controller="com.example.ohtuprojektiuus.Varaus">
     <ChoiceBox>
-        <DatePicker layoutX="879.0" layoutY="74.0" prefHeight="28.0" prefWidth="271.0"/>
         <ChoiceBox layoutX="40.0" layoutY="76.0" prefHeight="25.0" prefWidth="387.0"/>
         <items>
             <FXCollections fx:factory="observableArrayList">
@@ -23,6 +22,7 @@
             </FXCollections>
         </items>
     </ChoiceBox>
+    <DatePicker layoutX="879.0" layoutY="74.0" prefHeight="28.0" prefWidth="271.0"/>
     <Label layoutX="52.0" layoutY="30.0" prefHeight="44.0" prefWidth="178.0" text="Varattavat toimitilat:">
         <font>
             <Font size="18.0"/>
