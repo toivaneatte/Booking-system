@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettu">
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/UusiKayttaja.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/UusiKayttaja.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -118,14 +117,6 @@
       <workItem from="1715363562833" duration="273000" />
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
-    </task>
-    <task id="LOCAL-00029" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.">
-      <option name="closed" value="true" />
-      <created>1715107320199</created>
-      <option name="number" value="00029" />
-      <option name="presentableId" value="LOCAL-00029" />
-      <option name="project" value="LOCAL" />
-      <updated>1715107320199</updated>
     </task>
     <task id="LOCAL-00030" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.">
       <option name="closed" value="true" />
@@ -481,7 +472,14 @@
       <option name="presentableId" value="LOCAL−00077" />
       <updated>1715500583940</updated>
     </task>
-    <option name="localTasksCounter" value="78" />
+    <task id="LOCAL−00078" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus">
+      <option name="closed" value="true" />
+      <created>1715501362886</created>
+      <option name="number" value="LOCAL−00078" />
+      <option name="presentableId" value="LOCAL−00078" />
+      <updated>1715501362886</updated>
+    </task>
+    <option name="localTasksCounter" value="79" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -499,7 +497,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="testailua v2&#10;&#10;Varausta muokattu vähän to iltapäivällä" />
     <MESSAGE value="testailua v2&#10;&#10;Palvelut kohtaa aloitetu pe aamuna" />
     <MESSAGE value="testailua v2&#10;&#10;Palvelut kohtaa aloitetu pe aamulla/ aamupäivällä /J.A" />
     <MESSAGE value="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.&#10;&#10;Tietokanta-luokkaa paivitetty, uusi scene aloitettu. tuotu tietokanta kaikille.&#10;&#10;Tietokanta-luokkaa kokeiltu päivittää, yritän saada kaikille saman tietokannan.&#10;&#10;kokeilkaa täyttää tietokannat tietokanta-luokan koodeilla.&#10;&#10;Lisätty kuva ja väri ohjain fxml osioon." />
@@ -524,7 +521,8 @@
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettuffrd" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettuu" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettu" />
-    <option name="LAST_COMMIT_MESSAGE" value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettu" />
+    <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus" />
+    <option name="LAST_COMMIT_MESSAGE" value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

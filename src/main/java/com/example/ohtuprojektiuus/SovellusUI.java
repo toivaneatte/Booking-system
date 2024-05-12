@@ -86,30 +86,31 @@ public class SovellusUI extends Application {
     private AnchorPane alkuNakyma;
     @FXML
     private Button uusiKayttajaPainike;
-@FXML
-private void sceneVaihto(ActionEvent event1) throws IOException {
 
-    // Tarkistaa mikä luokka käytössä
-    Stage stage = (Stage) ((Node) event1.getSource()).getScene().getWindow();
+    @FXML
+    private void sceneVaihto(ActionEvent event1) throws IOException {
 
-    // Näkymä, johon vaihdetaan ja asetetaan näkymän koko
-    Scene uusiKayttajaScene = new Scene(FXMLLoader.load(getClass().getResource("UusiKayttaja.fxml")), 1280, 720);
+        // Tarkistaa mikä luokka käytössä
+        Stage stage = (Stage) ((Node) event1.getSource()).getScene().getWindow();
 
-    // Asetetaan scene
-    stage.setScene(uusiKayttajaScene);
+        // Näkymä, johon vaihdetaan ja asetetaan näkymän koko
+        Scene uusiKayttajaScene = new Scene(FXMLLoader.load(getClass().getResource("UusiKayttaja.fxml")), 1280, 720);
 
-    // Asetetaan otsikko ja muita scenen toiminnallisuuksia
-    stage.setTitle("Uusikäyttäjä");
-    stage.setResizable(false);
-    stage.show();
-}
+        // Asetetaan scene
+        stage.setScene(uusiKayttajaScene);
+
+        // Asetetaan otsikko ja muita scenen toiminnallisuuksia
+        stage.setTitle("Uusikäyttäjä");
+        stage.setResizable(false);
+        stage.show();
+    }
 
 
     // Poistumispainike
     @FXML
     private Button poistumisPainike;
 
-     public void poistuminen(ActionEvent event1) {
+    public void poistuminen(ActionEvent event1) {
         Platform.exit();
     }
 
@@ -124,7 +125,7 @@ private void sceneVaihto(ActionEvent event1) throws IOException {
     @FXML
     private Label kayttaja;
 
-     public void kirjautuminen(ActionEvent event2) {
+    public void kirjautuminen(ActionEvent event2) {
 
     }
 
@@ -134,9 +135,7 @@ private void sceneVaihto(ActionEvent event1) throws IOException {
 //
 
 
-
-
-        // Määrittää minkä toimistotilan käyttäjä on valinnut
+    // Määrittää minkä toimistotilan käyttäjä on valinnut
 /* Muutetaan toimistotila ID:ksi??
             @FXML
             private ChoiceBox<String> toimistoValinta;
@@ -157,9 +156,13 @@ private void sceneVaihto(ActionEvent event1) throws IOException {
     public void peruuttaminen(ActionEvent event4) {
         Stage stage = (Stage) peruuta.getScene().getWindow();
         stage.close();
-
-
     }
+
+
+    private Button varausUlos;
+    public void
+
+
 
 
     ;}
