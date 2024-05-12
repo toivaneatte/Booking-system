@@ -31,7 +31,7 @@
             <Font size="14.0" />
          </font>
       </CheckBox>
-      <Label layoutX="718.0" layoutY="21.0" text="Vuokratoimistot Oy">
+      <Label layoutX="712.0" layoutY="14.0" text="Vuokratoimistot Oy">
          <font>
             <Font size="13.0" />
          </font>
