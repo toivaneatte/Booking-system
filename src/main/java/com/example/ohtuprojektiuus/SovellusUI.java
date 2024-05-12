@@ -115,7 +115,7 @@ public class SovellusUI extends Application {
     }
 
 
-    // Kirjautumispainike
+    // Kirjautumispainike kesken
     @FXML
     private Button kirjautumisPainike;
 
@@ -166,6 +166,7 @@ public class SovellusUI extends Application {
         stage1.setResizable(false);
         stage1.show();
     }
+
 
 
     @FXML
