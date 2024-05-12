@@ -11,12 +11,12 @@
             <Font size="14.0" />
          </font>
       </Label>
-      <Button layoutX="665.0" layoutY="672.0" mnemonicParsing="false" text="Kirjaudu ulos">
+      <Button fx:id="laskuUlos" layoutX="665.0" layoutY="672.0" mnemonicParsing="false" text="Kirjaudu ulos" onAction="#ulosLasku">
          <font>
             <Font size="14.0" />
          </font>
       </Button>
-      <Button layoutX="657.0" layoutY="580.0" mnemonicParsing="false" text="Luo uusi varaus">
+      <Button fx:id = "laskuUusiVaraus" layoutX="657.0" layoutY="580.0" mnemonicParsing="false" text="Luo uusi varaus" onAction="#uusiVaraus">
          <font>
             <Font size="14.0" />
          </font>
@@ -37,6 +37,6 @@
          </font>
       </RadioButton>
       <TextArea prefHeight="445.0" prefWidth="555.0" />
-      <Button layoutX="657.0" layoutY="632.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="115.0" text="Palaa palveluihin" />
+      <Button fx:id = "palaaPalveluihin" layoutX="657.0" layoutY="632.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="115.0" text="Palaa palveluihin" onAction="#palveluihinPalaaminen" />
    </children>
 </AnchorPane>

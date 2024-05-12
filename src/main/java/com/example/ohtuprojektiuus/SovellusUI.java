@@ -184,7 +184,14 @@ public class SovellusUI extends Application {
 
     }
 
+    public void uusiVaraus(ActionEvent actionEvent) {
+    }
 
+    public void palveluihinPalaaminen(ActionEvent actionEvent) {
+    }
+
+    public void ulosLasku(ActionEvent actionEvent) {
+    }
 
 
     ;}
