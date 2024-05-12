@@ -117,7 +117,11 @@ private void sceneVaihto(ActionEvent event1) throws IOException {
     //Peruuttaminen
 
     @FXML
-    private
+    private Button peruuta;
+
+     public void peruuttaminen(ActionEvent event4) {
+
+     }
 
 
 
