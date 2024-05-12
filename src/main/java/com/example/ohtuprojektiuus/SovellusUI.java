@@ -156,8 +156,8 @@ private void sceneVaihto(ActionEvent event1) throws IOException {
     @FXML
     private Button peruuta;
     public void peruuttaminen(ActionEvent event4) {
-
-
+        Stage stage = (Stage) peruuta.getScene().getWindow();
+        stage.close();
 
 
     }

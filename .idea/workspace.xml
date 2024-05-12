@@ -115,14 +115,6 @@
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
     </task>
-    <task id="LOCAL-00027" summary="testailua v2">
-      <option name="closed" value="true" />
-      <created>1715105850837</created>
-      <option name="number" value="00027" />
-      <option name="presentableId" value="LOCAL-00027" />
-      <option name="project" value="LOCAL" />
-      <updated>1715105850837</updated>
-    </task>
     <task id="LOCAL-00028" summary="testailua v2&#10;Ohjain-luokka poistettu (turha), kokeiltu milta scene näyttää.">
       <option name="closed" value="true" />
       <created>1715106968880</created>
@@ -479,7 +471,14 @@
       <option name="presentableId" value="LOCAL−00075" />
       <updated>1715500153390</updated>
     </task>
-    <option name="localTasksCounter" value="76" />
+    <task id="LOCAL−00076" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettuu">
+      <option name="closed" value="true" />
+      <created>1715500518772</created>
+      <option name="number" value="LOCAL−00076" />
+      <option name="presentableId" value="LOCAL−00076" />
+      <updated>1715500518772</updated>
+    </task>
+    <option name="localTasksCounter" value="77" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
