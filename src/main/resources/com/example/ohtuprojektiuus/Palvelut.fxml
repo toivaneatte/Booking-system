@@ -56,7 +56,7 @@
             <Font size="14.0" />
          </font>
       </CheckBox>
-      <Button fx:id="siirry" layoutX="640.0" layoutY="390.0" mnemonicParsing="false" onAction="#siirryLaskuun" text="Siirry">
+      <Button fx:id="siirry" layoutX="623.0" layoutY="390.0" mnemonicParsing="false" onAction="#siirryLaskuun" prefHeight="30.0" prefWidth="79.0" text="Siirry">
          <font>
             <Font size="14.0" />
          </font>
