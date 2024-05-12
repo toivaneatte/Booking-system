@@ -37,7 +37,7 @@
             <Font size="13.0" />
          </font>
       </Label>
-      <Button fx:id ="varausUlos" layoutX="472.0" layoutY="335.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="92.0" text="Kirjaudu ulos" onAction="varauksenUlos" />
+      <Button fx:id ="varausUlos" layoutX="472.0" layoutY="335.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="92.0" text="Kirjaudu ulos" onAction="#varauksenUlos" />
    </AnchorPane>
 
 

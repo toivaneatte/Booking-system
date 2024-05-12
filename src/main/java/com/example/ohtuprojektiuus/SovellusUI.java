@@ -159,6 +159,7 @@ public class SovellusUI extends Application {
     }
 
 
+    @FXML
     private Button varausUlos;
     public void varauksenUlos(ActionEvent event5) {
 
