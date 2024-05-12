@@ -10,7 +10,7 @@
             xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1"
             fx:controller="com.example.ohtuprojektiuus.Varaus">
     <ChoiceBox>
-        <ChoiceBox layoutX="40.0" layoutY="76.0" prefHeight="25.0" prefWidth="387.0"/>
+        <ChoiceBox layoutX="50.0" layoutY="76.0" prefHeight="25.0" prefWidth="387.0"/>
         <items>
             <FXCollections fx:factory="observableArrayList">
                 <String fx:value="Tiedepuisto 1A3 osoite Länsikatu 15 80110 Joensuu"/>
