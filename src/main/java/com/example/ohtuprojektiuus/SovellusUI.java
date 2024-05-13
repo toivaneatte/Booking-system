@@ -9,10 +9,7 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
-import javafx.scene.control.Button;
-import javafx.scene.control.ChoiceBox;
-import javafx.scene.control.PasswordField;
-import javafx.scene.control.TextField;
+import javafx.scene.control.*;
 import javafx.scene.layout.AnchorPane;
 import javafx.stage.Stage;
 
@@ -21,12 +18,14 @@ import java.io.IOException;
 
 public class SovellusUI extends Application {
 
+
     public static void main(String[] args) {
         launch(args);
     }
 
     @Override
     public void start(Stage primaryStage) throws IOException {
+
         FXMLLoader fxmlLoader = new FXMLLoader(SovellusUI.class.getResource("Ohjain.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 1280, 720);
         primaryStage.setTitle("Vuokratoimistot Oy");
@@ -68,7 +67,6 @@ public class SovellusUI extends Application {
         lStage.show();
     }
 
-
     // Alkunäytön toiminnallisuus
 
 //     @FXML
@@ -88,37 +86,58 @@ public class SovellusUI extends Application {
     private AnchorPane alkuNakyma;
     @FXML
     private Button uusiKayttajaPainike;
-@FXML
-private void sceneVaihto(ActionEvent event1) throws IOException {
 
-    // Tarkistaa mikä luokka käytössä
-    Stage stage = (Stage) ((Node) event1.getSource()).getScene().getWindow();
-
-    // Näkymä, johon vaihdetaan ja asetetaan näkymän koko
-    Scene uusiKayttajaScene = new Scene(FXMLLoader.load(getClass().getResource("UusiKayttaja.fxml")), 1280, 720);
-
-    // Asetetaan scene
-    stage.setScene(uusiKayttajaScene);
-
-    // Asetetaan otsikko ja muita scenen toiminnallisuuksia
-    stage.setTitle("Uusikäyttäjä");
-    stage.setResizable(false);
-    stage.show();
-}
-
-
-
-// Poistumispainike
     @FXML
-private Button poistumisPainike;
-    private void initialize() {
-        poistumisPainike.setOnAction(this::poistuminen);
+    private void sceneVaihto(ActionEvent event1) throws IOException {
+
+        /**
+         * Tarkistaa mikä luokka käytössä
+         */
+        Stage stage = (Stage) ((Node) event1.getSource()).getScene().getWindow();
+
+        /**
+         * Näkymä, johon vaihdetaan ja asetetaan näkymän koko
+         */
+        Scene uusiKayttajaScene = new Scene(FXMLLoader.load(getClass().getResource("UusiKayttaja.fxml")), 1280, 720);
+
+        /**
+         * Asetetaan scene
+         */
+        stage.setScene(uusiKayttajaScene);
+
+        /**
+         *  Asetetaan otsikko ja muita scenen toiminnallisuuksia
+         */
+        stage.setTitle("Uusikäyttäjä");
+        stage.setResizable(false);
+        stage.show();
     }
 
-Stage stage;
+
+    /**
+     * Ohjaimen poistumispainikkeen toiminnallisuus
+     */
+    @FXML
+    private Button poistumisPainike;
+
     public void poistuminen(ActionEvent event1) {
         Platform.exit();
+    }
 
+
+    // Kirjautumispainike kesken
+    @FXML
+    private Button kirjautumisPainike;
+
+    @FXML
+    private Label salasana;
+
+    @FXML
+    private Label kayttaja;
+
+    public void kirjautuminen(ActionEvent event2) {
+
+    }
 
 
 //        stage = (Stage) alkuNakyma.getScene().getWindow();
@@ -126,9 +145,7 @@ Stage stage;
 //
 
 
-
-
-        // Määrittää minkä toimistotilan käyttäjä on valinnut
+    // Määrittää minkä toimistotilan käyttäjä on valinnut
 /* Muutetaan toimistotila ID:ksi??
             @FXML
             private ChoiceBox<String> toimistoValinta;
@@ -139,7 +156,160 @@ Stage stage;
 
 
             }
-*/
-    ;}
 
+
+*/
+
+    // Peruuttaminen uusikayttaja ikkunassa
+    /**
+     * Uusi-käyttäjä ikkunassa olevan peruuta napin toiminnallisuus, joka johtaa ohjain näkymään
+     */
+    @FXML
+    private Button peruuta;
+
+    public void peruuttaminen(ActionEvent event4) throws IOException {
+
+
+        Stage stage1 = (Stage) ((Node) event4.getSource()).getScene().getWindow();
+        Scene ohjainNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
+        /**
+         * Asetetaan scene
+         */
+        stage1.setScene(ohjainNakyma);
+
+        /**
+         * Otsikon asetus ja muita scenen toiminnallisuuksia
+         */
+        stage1.setTitle("Vuokratoimistot Oy");
+        stage1.setResizable(false);
+        stage1.show();
+    }
+
+
+    /**
+     * Varaus näkymän kirjaudu-ulos nappi, joka johtaa ohjain näkymään
+     */
+    @FXML
+    private Button varausUlos;
+
+    public void varauksenUlos(ActionEvent event5) throws IOException {
+        Stage stage1 = (Stage) ((Node) event5.getSource()).getScene().getWindow();
+        Scene ohjainNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
+        /**
+         * Asetetaan scene
+         */
+        stage1.setScene(ohjainNakyma);
+
+        /**
+         * Otsikon asetus ja muita scenen toiminnallisuuksia
+         */
+        stage1.setTitle("Vuokratoimistot Oy");
+        stage1.setResizable(false);
+        stage1.show();
+
+
+        /**
+         * Lasku näkymän napit:
+         */
+
+
+    }
+
+    /**
+     * lasku näkymän Luo uusi varaus napin toiminnallisuudet, joka johtaa takaisin varaus näkymään
+     */
+    @FXML
+    private Button laskuUusiVaraus;
+
+    public void laskuUusiVaraus(ActionEvent event6) throws IOException {
+        Stage stage2 = (Stage) ((Node) event6.getSource()).getScene().getWindow();
+        Scene varausNakyma = new Scene(FXMLLoader.load(getClass().getResource("Varaus.fxml")), 1280, 720);
+        /**
+         * Asetetaan scene
+         */
+
+        stage2.setScene(varausNakyma);
+
+        /**
+         * Asetetaan otsikko ja muita scenen toiminnallisuuksia
+         */
+
+        stage2.setTitle("Varaus");
+        stage2.setResizable(false);
+        stage2.show();
+
+    }
+
+    /**
+     * Lasku näkymän palaa palveluihin napin toiminnallisuudet, joka johtaa palvelut näkymään
+     */
+    @FXML
+    private Button palveluihinPalaaminen;
+
+    public void palveluihinPalaaminen(ActionEvent event7) throws IOException {
+        Stage stage3 = (Stage) ((Node) event7.getSource()).getScene().getWindow();
+        Scene palvelutNakyma = new Scene(FXMLLoader.load(getClass().getResource("Palvelut.fxml")), 1280, 720);
+        /**
+         * Asetetaan scene
+         */
+        stage3.setScene(palvelutNakyma);
+
+        /**
+         * Otsikon asetus ja muita scenen toiminnallisuuksia
+         */
+        stage3.setTitle("Palvelut");
+        stage3.setResizable(false);
+        stage3.show();
+    }
+
+    /**
+     * Lasku näkymän kirjaudu ulos nappula, joka johtaa takaisin Ohjain näkymään
+     */
+    @FXML
+    private Button ulosLasku;
+
+    public void ulosLasku(ActionEvent event8) throws IOException {
+        Stage stage1 = (Stage) ((Node) event8.getSource()).getScene().getWindow();
+        Scene ohjainNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
+        /**
+         * Asetetaan secene
+         */
+        stage1.setScene(ohjainNakyma);
+
+        /**
+         * Otsikon asetus ja muita scenen toiminnallisuuksia
+         */
+        stage1.setTitle("Vuokratoimistot Oy");
+        stage1.setResizable(false);
+        stage1.show();
+    }
+
+    /**
+     * Palveluiden nappi toiminnot
+     */
+    @FXML
+    /**
+     * Palvelut näkymän nappi siirry, joka johtaa lasku näkymään
+     */
+    private Button siirryLaskuun;
+
+    public void siirryLaskuun(ActionEvent event9) throws IOException {
+        Stage stage4 = (Stage) ((Node) event9.getSource()).getScene().getWindow();
+        Scene laskuNakyma = new Scene(FXMLLoader.load(getClass().getResource("Lasku.fxml")), 1280, 720);
+        /**
+         * Scenen asetus
+         */
+        stage4.setScene(laskuNakyma);
+
+        /**
+         * Otsikon asetus ja muita scenen toiminnallisuuksia
+         */
+        stage4.setTitle("Lasku");
+        stage4.setResizable(false);
+        stage4.show();
+    }
 }
+
+
+
+

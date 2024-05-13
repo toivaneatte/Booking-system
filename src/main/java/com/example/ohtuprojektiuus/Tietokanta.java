@@ -216,20 +216,24 @@ public class Tietokanta {
     }
 
     public static void main(String[] args) {
-      //  Tietokanta asiakasLisays = new Tietokanta();
-      //  Tietokanta.lisaaAsiakas(1, "Janne", "Hämeenkatu 20", "janne@gmail.fi",
-     //           404135336, 33100, "Tampere", "jeejeee");
-//
-//        Tietokanta laskuLisays = new Tietokanta();
-//        Tietokanta.lisaaLasku(1, 24, 1, "Janne", "Hämeenkatu 20",
-//                33100, "Tampere", 69696);
+        Tietokanta asiakasLisays = new Tietokanta();
+        Tietokanta.lisaaAsiakas(1, "Janne", "Hämeenkatu 20", "janne@gmail.fi",
+                404135336, 33100, "Tampere", "jeejeee");
 
-//        Tietokanta.lisaaToimipiste(1,"Sepänkatu B4", "Sepänkatu 4",
-//                80110,"Joensuu",358090900);
+        Tietokanta laskuLisays = new Tietokanta();
+        Tietokanta.lisaaLasku(1, 24, 1, "Janne", "Hämeenkatu 20",
+                33100, "Tampere", 69696);
 
-//        Tietokanta.lisaaPalvelu(1,"Kahvitarjoilu", "Ruoka/Juoma","Tarjoilu", 100,
-//                24,1);
-//        Tietokanta.lisaaVaraus(1, new java.sql.Date(new java.util.Date().getTime()),
-//                new java.sql.Date(new java.util.Date().getTime()), 1, 1, 1);
+        Tietokanta toimipisteLisays = new Tietokanta();
+        Tietokanta.lisaaToimipiste(1,"Sepänkatu B4", "Sepänkatu 4",
+                80110,"Joensuu",358090900);
+
+        Tietokanta palveluLisays = new Tietokanta();
+        Tietokanta.lisaaPalvelu(1,"Kahvitarjoilu", "Ruoka/Juoma","Tarjoilu", 100,
+                24,1);
+
+        Tietokanta varausLisays = new Tietokanta();
+        Tietokanta.lisaaVaraus(1, new java.sql.Date(new java.util.Date().getTime()),
+                new java.sql.Date(new java.util.Date().getTime()), 1, 1, 1);
     }
 }

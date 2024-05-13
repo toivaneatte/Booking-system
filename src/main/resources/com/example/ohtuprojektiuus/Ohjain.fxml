@@ -17,16 +17,16 @@
             <Image url="@Kuvat/talo.png" />
          </image></ImageView>
       <TextField layoutX="513.0" layoutY="405.0" prefHeight="25.0" prefWidth="196.0" />
-      <Label layoutX="453.0" layoutY="408.0" prefHeight="20.0" prefWidth="53.0" text="Käyttäjä">
+      <Label fx:id="kayttaja" layoutX="453.0" layoutY="408.0" prefHeight="20.0" prefWidth="53.0" text="Käyttäjä">
          <font>
             <Font size="14.0" />
          </font></Label>
-      <Label layoutX="475.0" layoutY="452.0" prefHeight="20.0" prefWidth="54.0" text="Salasana">
+      <Label fx:id="salasana" layoutX="475.0" layoutY="452.0" prefHeight="20.0" prefWidth="54.0" text="Salasana">
          <font>
             <Font size="14.0" />
          </font></Label>
       <PasswordField layoutX="536.0" layoutY="449.0" />
-      <Button fx:id="kirjautumisPainike" layoutX="559.0" layoutY="487.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="104.0" text="Kirjaudu">
+      <Button fx:id="kirjautumisPainike" layoutX="559.0" layoutY="487.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="104.0" text="Kirjaudu" onAction="#kirjautuminen">
          <font>
             <Font size="18.0" />
          </font></Button>
