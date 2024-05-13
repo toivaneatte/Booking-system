@@ -124,19 +124,47 @@ public class SovellusUI extends Application {
         Platform.exit();
     }
 
+    //virhe ikkuna
+    public static void virheIkkuna(String otsikko, String viesti) {
+        Alert alert = new Alert(Alert.AlertType.ERROR);
+        alert.setTitle("Virhe: " + otsikko);
+        alert.setHeaderText(null);
+        alert.setContentText(viesti);
+        alert.showAndWait();
+    }
 
     // Kirjautumispainike kesken
     @FXML
     private Button kirjautumisPainike;
 
     @FXML
-    private Label salasana;
+    private PasswordField pfSalasana;
 
     @FXML
-    private Label kayttaja;
+    private TextField tfKayttaja;
 
-    public void kirjautuminen(ActionEvent event2) {
 
+
+    public void kirjautuminen(ActionEvent event2) throws IOException {
+        String kayttaja = tfKayttaja.getText();
+        String salasana = pfSalasana.getText();
+
+        // Tarkista kirjautumistulos
+        boolean kirjautuminenOnnistui = Tietokanta.kirjauduSisaan(kayttaja, salasana);
+
+        if (kirjautuminenOnnistui) {
+            // Siirry varausnäkymään
+            Stage stageVaraus = (Stage) ((Node) event2.getSource()).getScene().getWindow();
+            Scene varausNakyma = new Scene(FXMLLoader.load(getClass().getResource("Varaus.fxml")), 1280, 720);
+
+            stageVaraus.setScene(varausNakyma);
+            stageVaraus.setTitle("Varaus");
+            stageVaraus.setResizable(false);
+            stageVaraus.show();
+        } else {
+            // Ilmoita käyttäjälle epäonnistuneesta kirjautumisesta esimerkiksi tekstikentän kautta
+            SovellusUI.virheIkkuna("Virhe","Kirjautuminen epäonnistui. Tarkista käyttäjänimi ja salasana.");
+        }
     }
 
 
@@ -223,8 +251,6 @@ public class SovellusUI extends Application {
         stage1.setResizable(false);
         stage1.show();
     }
-
-
 
 
     /**

@@ -16,7 +16,7 @@
     <loaded-nodes />
   </component>
   <component name="DBNavigator.Project.DatabaseConsoleManager">
-    <connection id="c20b92b3-1617-42f9-9a1f-85e07634c941">
+    <connection id="743fe1cc-3f9a-4e58-abdc-0b1984d6f38d">
       <console name="Ohtu" type="STANDARD" schema="" session="Main" />
     </connection>
   </component>
@@ -49,7 +49,7 @@
   </component>
   <component name="DBNavigator.Project.Settings">
     <connections>
-      <connection id="c20b92b3-1617-42f9-9a1f-85e07634c941" active="true" signed="true">
+      <connection id="743fe1cc-3f9a-4e58-abdc-0b1984d6f38d" active="true" signed="true">
         <database>
           <name value="Ohtu" />
           <description value="" />

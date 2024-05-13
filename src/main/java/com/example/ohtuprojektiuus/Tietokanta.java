@@ -73,9 +73,10 @@ public class Tietokanta {
                 String nimi = tulos.getString("nimi");
                 String osoite = tulos.getString("osoite");
                 String email = tulos.getString("email");
-                String puhelin_nro = tulos.getString("puhelin_nro");
-                String postinro = tulos.getString("postinro");
+                int puhelin_nro = tulos.getInt("puhelin_nro");
+                int postinro = tulos.getInt("postinro");
                 String postitoimipaikka = tulos.getString("postitoimipaikka");
+                String password = tulos.getString("password");
 
                 System.out.println("Asiakas ID: " + asiakasID);
                 System.out.println("Nimi: " + nimi);
@@ -84,12 +85,52 @@ public class Tietokanta {
                 System.out.println("Puhelinnumero: " + puhelin_nro);
                 System.out.println("Postinumero: " + postinro);
                 System.out.println("Postitoimipaikka: " + postitoimipaikka);
+                System.out.println("Salasana: " + password);
             }
 
         } catch (SQLException e) {
             System.out.println("Tietokantavirhe: " + e.getMessage());
         }
     }
+
+    //kirjaudu sisäänmetodi
+
+    public static boolean kirjauduSisaan(String nimi, String password) {
+        String url = "jdbc:mysql://localhost:3306/ohtu";
+        String käyttäjä = "root";
+        String salasana = "Moimoi1212";
+
+
+        String sql = "SELECT * FROM asiakas WHERE nimi = ? AND password = ?";
+
+        try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
+             PreparedStatement lause = yhteys.prepareStatement(sql)) {
+
+            lause.setString(1, nimi);
+            lause.setString(2, password);
+
+            ResultSet result = lause.executeQuery();
+
+            // Jos tulosjoukossa ei ole rivejä, käyttäjää ei löytynyt
+            if (!result.next()) {
+                return false;
+            }
+
+            // Tarkistetaan salasana vastaavalle käyttäjänimelle
+            String dbPassword = result.getString("password");
+            if (!dbPassword.equals(password)) {
+                return false;
+            }
+
+            // Kirjautuminen onnistui
+            return true;
+
+        } catch (SQLException e) {
+            e.printStackTrace();
+            return false; // Kirjautuminen epäonnistui virheen vuoksi
+        }
+    }
+
 
     /**
      * Varauksen tiedot
