@@ -18,7 +18,6 @@ import java.io.IOException;
 
 public class SovellusUI extends Application {
 
-
     public static void main(String[] args) {
         launch(args);
     }
@@ -41,31 +40,32 @@ public class SovellusUI extends Application {
         ukStage.setResizable(false);
         ukStage.show();
 
-        FXMLLoader varausLoader = new FXMLLoader(SovellusUI.class.getResource("Varaus.fxml"));
-        Parent vScene = varausLoader.load();
-        Stage vStage = new Stage();
-        vStage.setScene(new Scene(vScene, 1280, 720));
-        vStage.setTitle("Varaus");
-        vStage.setResizable(false);
-        vStage.show();
-
-
-        FXMLLoader palveluLoader = new FXMLLoader(SovellusUI.class.getResource("Palvelut.fxml"));
-        Parent pScene = palveluLoader.load();
-        Stage pStage = new Stage();
-        pStage.setScene(new Scene(pScene, 1280, 720));
-        pStage.setTitle("Palvelut");
-        pStage.setResizable(false);
-        pStage.show();
-
-        FXMLLoader laskuLoader = new FXMLLoader(SovellusUI.class.getResource("Lasku.fxml"));
-        Parent lScene = laskuLoader.load();
-        Stage lStage = new Stage();
-        lStage.setScene(new Scene(lScene, 1280, 720));
-        lStage.setTitle("Lasku");
-        lStage.setResizable(false);
-        lStage.show();
+//        FXMLLoader varausLoader = new FXMLLoader(SovellusUI.class.getResource("Varaus.fxml"));
+//        Parent vScene = varausLoader.load();
+//        Stage vStage = new Stage();
+//        vStage.setScene(new Scene(vScene, 1280, 720));
+//        vStage.setTitle("Varaus");
+//        vStage.setResizable(false);
+//        vStage.show();
+//
+//
+//        FXMLLoader palveluLoader = new FXMLLoader(SovellusUI.class.getResource("Palvelut.fxml"));
+//        Parent pScene = palveluLoader.load();
+//        Stage pStage = new Stage();
+//        pStage.setScene(new Scene(pScene, 1280, 720));
+//        pStage.setTitle("Palvelut");
+//        pStage.setResizable(false);
+//        pStage.show();
+//
+//        FXMLLoader laskuLoader = new FXMLLoader(SovellusUI.class.getResource("Lasku.fxml"));
+//        Parent lScene = laskuLoader.load();
+//        Stage lStage = new Stage();
+//        lStage.setScene(new Scene(lScene, 1280, 720));
+//        lStage.setTitle("Lasku");
+//        lStage.setResizable(false);
+//        lStage.show();
     }
+
 
     // Alkunäytön toiminnallisuus
 
@@ -159,7 +159,43 @@ public class SovellusUI extends Application {
 
 
 */
+    @FXML
+    private TextField tfNimi;
+    @FXML
+    private TextField tfOsoite;
+    @FXML
+    private TextField tfEmail;
+    @FXML
+    private TextField tfPuhelin;
+    @FXML
+    private TextField tfPostiNro;
+    @FXML
+    private TextField tfPostitoimipaikka;
+    @FXML
+    private PasswordField pfPassword;
 
+
+    @FXML
+    public void luoKayttajaButton(ActionEvent eventJoo) throws IOException {
+        String nimi = tfNimi.getText();
+        String osoite = tfOsoite.getText();
+        String email = tfEmail.getText();
+        String puhelin_nro = tfPuhelin.getText();
+        String postinro = tfPostiNro.getText();
+        String postitoimipaikka = tfPostitoimipaikka.getText();
+        String password = pfPassword.getText();
+        // kutsutaan tietokannan metodia asiakkaan lisäämiseksi
+        Tietokanta.lisaaAsiakas(nimi, osoite, email, puhelin_nro, postinro, postitoimipaikka, password);
+        Stage stage = (Stage) ((Node) eventJoo.getSource()).getScene().getWindow();
+        Scene ohjainNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
+
+        stage.setScene(ohjainNakyma);
+
+        stage.setTitle("Vuokratoimistot Oy");
+        stage.setResizable(false);
+        stage.show();
+
+    }
     // Peruuttaminen uusikayttaja ikkunassa
     /**
      * Uusi-käyttäjä ikkunassa olevan peruuta napin toiminnallisuus, joka johtaa ohjain näkymään

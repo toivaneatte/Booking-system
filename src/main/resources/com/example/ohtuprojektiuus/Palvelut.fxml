@@ -16,12 +16,12 @@
             <Font size="14.0" />
          </font>
       </CheckBox>
-      <CheckBox layoutX="14.0" layoutY="126.0" mnemonicParsing="false" prefHeight="24.0" prefWidth="236.0" text="Kokoustila (30€/h)">
+      <CheckBox layoutX="14.0" layoutY="126.0" mnemonicParsing="false" prefHeight="24.0" prefWidth="236.0" text="Kokoustila (100€/h)">
          <font>
             <Font size="14.0" />
          </font>
       </CheckBox>
-      <CheckBox layoutX="14.0" layoutY="166.0" mnemonicParsing="false" prefHeight="24.0" prefWidth="236.0" text="Taukotila (10€/per päivä)">
+      <CheckBox layoutX="14.0" layoutY="166.0" mnemonicParsing="false" prefHeight="24.0" prefWidth="236.0" text="Taukotila (30€/per päivä)">
          <font>
             <Font size="14.0" />
          </font>
@@ -46,7 +46,7 @@
             <Font size="14.0" />
          </font>
       </Label>
-      <CheckBox layoutX="14.0" layoutY="286.0" mnemonicParsing="false" prefHeight="20.0" prefWidth="236.0" text="Pysäköinti 20€/päivä">
+      <CheckBox layoutX="14.0" layoutY="286.0" mnemonicParsing="false" prefHeight="20.0" prefWidth="236.0" text="Pysäköinti 10€/päivä">
          <font>
             <Font size="14.0" />
          </font>
