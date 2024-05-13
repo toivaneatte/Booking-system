@@ -32,13 +32,13 @@ public class SovellusUI extends Application {
         primaryStage.setResizable(false);
         primaryStage.show();
 
-        FXMLLoader uusiKayttajaLoader = new FXMLLoader(SovellusUI.class.getResource("Uusikayttaja.fxml"));
-        Parent ukScene = uusiKayttajaLoader.load();
-        Stage ukStage = new Stage();
-        ukStage.setScene(new Scene(ukScene, 1280, 720));
-        ukStage.setTitle("Uusikäyttäjä");
-        ukStage.setResizable(false);
-        ukStage.show();
+//        FXMLLoader uusiKayttajaLoader = new FXMLLoader(SovellusUI.class.getResource("Uusikayttaja.fxml"));
+//        Parent ukScene = uusiKayttajaLoader.load();
+//        Stage ukStage = new Stage();
+//        ukStage.setScene(new Scene(ukScene, 1280, 720));
+//        ukStage.setTitle("Uusikäyttäjä");
+//        ukStage.setResizable(false);
+//        ukStage.show();
 
 //        FXMLLoader varausLoader = new FXMLLoader(SovellusUI.class.getResource("Varaus.fxml"));
 //        Parent vScene = varausLoader.load();
@@ -159,6 +159,7 @@ public class SovellusUI extends Application {
 
 
 */
+    //luokayttaja painike ja sen toiminnallisuus
     @FXML
     private TextField tfNimi;
     @FXML
@@ -196,6 +197,8 @@ public class SovellusUI extends Application {
         stage.show();
 
     }
+
+
     // Peruuttaminen uusikayttaja ikkunassa
     /**
      * Uusi-käyttäjä ikkunassa olevan peruuta napin toiminnallisuus, joka johtaa ohjain näkymään
@@ -220,6 +223,8 @@ public class SovellusUI extends Application {
         stage1.setResizable(false);
         stage1.show();
     }
+
+
 
 
     /**
