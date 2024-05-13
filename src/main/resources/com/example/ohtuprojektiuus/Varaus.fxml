@@ -1,43 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<?import java.lang.String?>
 <?import javafx.collections.FXCollections?>
-<AnchorPane fx:id = "kolmasNakyma" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: c3c3c3;" xmlns="http://javafx.com/javafx/17.0.2-ea"
-            xmlns:fx="http://javafx.com/fxml/1"
+<?import java.lang.String?>
+<AnchorPane prefHeight="705.0" prefWidth="1280.0" style="-fx-background-color: c3c3c3;"
+            xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1"
             fx:controller="com.example.ohtuprojektiuus.SovellusUI">
-   <ChoiceBox>
+    <ChoiceBox layoutX="50.0" layoutY="76.0" prefHeight="25.0" prefWidth="387.0">
+        <items>
+            <FXCollections fx:factory="observableArrayList">
+                <String fx:value="Tiedepuisto 1A3 osoite Länsikatu 15 80110 Joensuu"/>
+                <String fx:value="Tiedepuisto 1A4 osoite Länsikatu 15 80110 Joensuu"/>
+                <String fx:value="Tiedepuisto 2A6 osoite Länsikatu 15 80110 Joensuu"/>
+                <String fx:value="Tiedepuisto 2A8 osoite Länsikatu 15 80110 Joensuu"/>
+                <String fx:value="Merimiehenkatu A6 osoite Merimiehenkatu 6 80110 Joensuu"/>
+                <String fx:value="Sepänkatu B4 osoite Sepänkatu 4 80110 Joensuu"/>
+            </FXCollections>
+        </items>
+    </ChoiceBox>
 
-      <ChoiceBox accessibleText="Toimistot" layoutX="162.0" layoutY="121.0" prefHeight="25.0" prefWidth="257.0" />
-      <items>
-         <FXCollections fx:factory="observableArrayList">
-            <String fx:value="Tiedepuisto 1A3 osoite Länsikatu 15 80110 Joensuu"/>
-            <String fx:value="Tiedepuisto 1A4 osoite Länsikatu 15 80110 Joensuu"/>
-            <String fx:value="Tiedepuisto 2A6 osoite Länsikatu 15 80110 Joensuu"/>
-            <String fx:value="Tiedepuisto 2A8 osoite Länsikatu 15 80110 Joensuu"/>
-            <String fx:value="Merimiehenkatu A6 osoite Merimiehenkatu 6 80110 Joensuu"/>
-            <String fx:value="Sepänkatu B4 osoite Sepänkatu 4 80110 Joensuu"/>
-         </FXCollections>
-      </items>
-   </ChoiceBox>
-
-   <Button layoutX="255.0" layoutY="336.0" mnemonicParsing="false" text="Tee varaus" />
-   <DatePicker layoutX="410.0" layoutY="51.0" />
-      <Label layoutX="163.0" layoutY="86.0" prefHeight="48.0" prefWidth="183.0" text="Toimistotilat:">
-         <font>
-            <Font size="17.0" />
-         </font>
-      </Label>
-      <Label layoutX="452.0" layoutY="21.0" text="Vuokratoimistot Oy">
-         <font>
-            <Font size="13.0" />
-         </font>
-      </Label>
-      <Button fx:id ="varausUlos" layoutX="472.0" layoutY="335.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="92.0" text="Kirjaudu ulos" onAction="#varauksenUlos" />
-   </AnchorPane>
-
-
+    <DatePicker layoutX="879.0" layoutY="74.0" prefHeight="28.0" prefWidth="271.0"/>
+    <Label layoutX="52.0" layoutY="30.0" prefHeight="44.0" prefWidth="178.0" text="Varattavat toimitilat:">
+        <font>
+            <Font size="18.0"/>
+        </font>
+    </Label>
+    <Label layoutX="879.0" layoutY="25.0" prefHeight="44.0" prefWidth="170.0" text="Valitse päivämäärä:">
+        <font>
+            <Font size="18.0"/>
+        </font>
+    </Label>
+    <Button layoutX="592.0" layoutY="395.0" mnemonicParsing="false" prefHeight="44.0" prefWidth="107.0" text="Varaa">
+        <font>
+            <Font size="14.0"/>
+        </font>
+    </Button>
+    <Label layoutX="479.0" layoutY="409.0" prefHeight="17.0" prefWidth="100.0" text="Vahvista varaus">
+        <font>
+            <Font size="14.0"/>
+        </font>
+    </Label>
+    <Button fx:id="varausUlos" layoutX="592.0" layoutY="453.0" mnemonicParsing="false" prefHeight="44.0" prefWidth="107.0" onAction="#varauksenUlos"
+            text="Kirjaudu ulos">
+        <font>
+            <Font size="14.0"/>
+        </font>
+    </Button>
+</AnchorPane>
