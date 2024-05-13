@@ -5,8 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Palvelu skaalattu uusiksi JL.">
+      <change beforePath="$PROJECT_DIR$/.idea/dbnavigator.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Tietokanta.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Tietokanta.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Ohjain.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Ohjain.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Palvelut.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Palvelut.fxml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/UusiKayttaja.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/UusiKayttaja.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -47,7 +51,7 @@
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/jonat/IdeaProjects/matopeli/src/main/java/com/example/matopeli",
+    "last_opened_file_path": "C:/Users/jonat/Downloads/mysql-connector-j-8.4.0/mysql-connector-j-8.4.0/mysql-connector-j-8.4.0.jar",
     "node.js.detected.package.eslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
@@ -64,7 +68,7 @@
       <recent name="C:\Users\jonat\IdeaProjects\R07\src\main\resources\com\example\ohtuprojektiuus" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.SovellusUI">
+  <component name="RunManager">
     <configuration name="SovellusUI" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.example.ohtuprojektiuus.SovellusUI" />
       <module name="ohtuprojektiuus" />
@@ -118,13 +122,6 @@
       <workItem from="1715363562833" duration="273000" />
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
-    </task>
-    <task id="LOCAL−00059" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike1">
-      <option name="closed" value="true" />
-      <created>1715431865815</created>
-      <option name="number" value="LOCAL−00059" />
-      <option name="presentableId" value="LOCAL−00059" />
-      <updated>1715431865815</updated>
     </task>
     <task id="LOCAL−00060" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike1">
       <option name="closed" value="true" />
@@ -483,7 +480,15 @@
       <option name="project" value="LOCAL" />
       <updated>1715553425158</updated>
     </task>
-    <option name="localTasksCounter" value="108" />
+    <task id="LOCAL-00108" summary="Palvelu skaalattu uusiksi JL.">
+      <option name="closed" value="true" />
+      <created>1715555695594</created>
+      <option name="number" value="00108" />
+      <option name="presentableId" value="LOCAL-00108" />
+      <option name="project" value="LOCAL" />
+      <updated>1715555695594</updated>
+    </task>
+    <option name="localTasksCounter" value="109" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
