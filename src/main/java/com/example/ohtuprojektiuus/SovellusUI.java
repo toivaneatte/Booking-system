@@ -14,6 +14,7 @@ import javafx.scene.layout.AnchorPane;
 import javafx.stage.Stage;
 
 import java.io.IOException;
+import java.time.LocalDate;
 
 
 public class SovellusUI extends Application {
@@ -237,7 +238,17 @@ public class SovellusUI extends Application {
         stage1.setResizable(false);
         stage1.show();
     }
-     //varaus nappi
+
+    //varaus nappi
+    @FXML
+    public DatePicker kalenteri;
+    @FXML
+    public ChoiceBox choiceBox;
+    @FXML
+    public Button varaa;
+
+    public void varaaToimitilaNappi(ActionEvent eventVaraa) {
+    }
 
 
     /**

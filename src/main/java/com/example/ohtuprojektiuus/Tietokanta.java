@@ -1,5 +1,7 @@
 package com.example.ohtuprojektiuus;
 
+import javafx.scene.control.ChoiceBox;
+
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
@@ -282,6 +284,39 @@ public class Tietokanta {
             System.out.println("Tietokantavirhe: " + e.getMessage());
         }
     }
+    // Lataa toimitilat tietokannasta choice boxiin
+    public void lataaToimitilat(ChoiceBox<String> choiceBox) {
+        // Tietokannan tiedot
+        String url = "jdbc:mysql://localhost:3306/ohtu";
+        String käyttäjä = "root";
+        String salasana = "Moimoi1212";
+
+        // Tehdään SQL-kysely toimitilojen hakemiseksi
+        String sql = "SELECT nimi FROM Toimitila";
+
+        try (Connection connection = DriverManager.getConnection(url, käyttäjä, salasana);
+             Statement statement = connection.createStatement();
+             ResultSet resultSet = statement.executeQuery(sql)) {
+
+            // Tyhjennetään ensin choice box
+            choiceBox.getItems().clear();
+
+            // Lisätään toimitilat choice boxiin
+            while (resultSet.next()) {
+                String toimitilaNimi = resultSet.getString("nimi");
+                choiceBox.getItems().add(toimitilaNimi);
+            }
+        } catch (SQLException e) {
+            e.printStackTrace();
+        }
+    }
+
+    // Käsittele valittu toimitila
+    public void valittuToimitila(String valittuToimitilaNimi) {
+        // Tässä voit käyttää valittua toimitilaa, esimerkiksi hakea lisätietoja tietokannasta tai tehdä varauksen
+        System.out.println("Valittu toimitila: " + valittuToimitilaNimi);
+    }
+
 
     // Metodi palvelun lisäämiseksi tietokantaan
     public static void lisaaPalvelu(String nimi, String tyyppi, String kuvaus, double hinta, double alv, int toimipiste_ID) {
