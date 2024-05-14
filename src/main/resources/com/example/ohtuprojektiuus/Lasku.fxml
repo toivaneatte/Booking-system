@@ -6,21 +6,27 @@
 
 <AnchorPane fx:id="viidesNakyma" prefHeight="705.0" prefWidth="1208.0" style="-fx-background-color: c3c3c3;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
    <children>
+      <Button layoutX="608.0" layoutY="496.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="114.0" text="Hyväksy">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="laskuUusiVaraus" layoutX="608.0" layoutY="541.0" mnemonicParsing="false" onAction="#laskuUusiVaraus" text="Luo uusi varaus">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="palaaPalveluihin" layoutX="608.0" layoutY="580.0" mnemonicParsing="false" onAction="#palveluihinPalaaminen" prefHeight="26.0" prefWidth="115.0" text="Palaa palveluihin" />
+      <Button fx:id="laskuUlos" layoutX="1048.0" layoutY="604.0" mnemonicParsing="false" onAction="#ulosLasku" prefHeight="30.0" prefWidth="114.0" text="Kirjaudu ulos">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
       <Label layoutX="1048.0" layoutY="25.0" text="Vuokratoimistot Oy">
          <font>
             <Font size="14.0" />
          </font>
       </Label>
-      <Button fx:id="laskuUlos" layoutX="616.0" layoutY="604.0" mnemonicParsing="false" onAction="#ulosLasku" text="Kirjaudu ulos">
-         <font>
-            <Font size="14.0" />
-         </font>
-      </Button>
-      <Button fx:id="laskuUusiVaraus" layoutX="608.0" layoutY="514.0" mnemonicParsing="false" onAction="#laskuUusiVaraus" text="Luo uusi varaus">
-         <font>
-            <Font size="14.0" />
-         </font>
-      </Button>
       <Label layoutX="47.0" layoutY="516.0" text="Valitse laskutustapa:">
          <font>
             <Font size="16.0" />
@@ -37,6 +43,5 @@
          </font>
       </RadioButton>
       <TextArea layoutX="10.0" layoutY="14.0" prefHeight="445.0" prefWidth="823.0" />
-      <Button fx:id="palaaPalveluihin" layoutX="608.0" layoutY="557.0" mnemonicParsing="false" onAction="#palveluihinPalaaminen" prefHeight="26.0" prefWidth="115.0" text="Palaa palveluihin" />
    </children>
 </AnchorPane>
