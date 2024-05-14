@@ -14,10 +14,13 @@ import javafx.scene.layout.AnchorPane;
 import javafx.stage.Stage;
 
 import java.io.IOException;
+import java.sql.*;
 import java.time.LocalDate;
 
 
 public class SovellusUI extends Application {
+    @FXML
+    public static ChoiceBox<String> choiceBox;
 
     public static void main(String[] args) {
         launch(args);
@@ -131,6 +134,7 @@ public class SovellusUI extends Application {
     @FXML
     public TextField tfKayttaja;
 
+    int kirjautunutID = 0;
 
     public void kirjautuminen(ActionEvent event2) throws IOException {
         String kayttaja = tfKayttaja.getText();
@@ -140,6 +144,8 @@ public class SovellusUI extends Application {
         boolean kirjautuminenOnnistui = Tietokanta.kirjauduSisaan(kayttaja, salasana);
 
         if (kirjautuminenOnnistui) {
+            kirjautunutID = Tietokanta.haeAsiakkaanID(kayttaja);
+
             // Siirry varausnäkymään
             Stage stageVaraus = (Stage) ((Node) event2.getSource()).getScene().getWindow();
             Scene varausNakyma = new Scene(FXMLLoader.load(getClass().getResource("Varaus.fxml")), 1280, 720);
@@ -152,7 +158,9 @@ public class SovellusUI extends Application {
             // Ilmoita käyttäjälle epäonnistuneesta kirjautumisesta esimerkiksi tekstikentän kautta
             SovellusUI.virheIkkuna("Virhe", "Kirjautuminen epäonnistui. Tarkista käyttäjänimi ja salasana.");
         }
+
     }
+
 
 
 //        stage = (Stage) alkuNakyma.getScene().getWindow();
@@ -242,14 +250,16 @@ public class SovellusUI extends Application {
     //varaus nappi
     @FXML
     public DatePicker kalenteri;
-    @FXML
-    public ChoiceBox choiceBox;
+
     @FXML
     public Button varaa;
 
     public void varaaToimitilaNappi(ActionEvent eventVaraa) {
+        System.out.println(choiceBox.getItems());
+        System.out.println(choiceBox.getValue());
 
     }
+
 
 
     /**
@@ -259,6 +269,7 @@ public class SovellusUI extends Application {
     private Button varausUlos;
 
     public void varauksenUlos(ActionEvent event5) throws IOException {
+        kirjautunutID = 0;
         Stage stage1 = (Stage) ((Node) event5.getSource()).getScene().getWindow();
         Scene ohjainNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
         /**

@@ -1,23 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import javafx.collections.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
 <AnchorPane prefHeight="705.0" prefWidth="1280.0" style="-fx-background-color: c3c3c3;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
     <ChoiceBox fx:id="choiceBox" layoutX="50.0" layoutY="76.0" prefHeight="25.0" prefWidth="387.0">
-        <items>
-            <FXCollections fx:factory="observableArrayList">
-                <String fx:value="Tiedepuisto 1A3 osoite Länsikatu 15 80110 Joensuu" />
-                <String fx:value="Tiedepuisto 1A4 osoite Länsikatu 15 80110 Joensuu" />
-                <String fx:value="Tiedepuisto 2A6 osoite Länsikatu 15 80110 Joensuu" />
-                <String fx:value="Tiedepuisto 2A8 osoite Länsikatu 15 80110 Joensuu" />
-                <String fx:value="Merimiehenkatu A6 osoite Merimiehenkatu 6 80110 Joensuu" />
-                <String fx:value="Sepänkatu B4 osoite Sepänkatu 4 80110 Joensuu" />
-            </FXCollections>
-        </items>
     </ChoiceBox>
 
     <DatePicker fx:id="kalenteri" layoutX="879.0" layoutY="74.0" prefHeight="28.0" prefWidth="271.0" />
@@ -46,4 +34,5 @@
             <Font size="14.0" />
         </font>
     </Button>
+   <ListView layoutX="50.0" layoutY="116.0" prefHeight="200.0" prefWidth="387.0" />
 </AnchorPane>
