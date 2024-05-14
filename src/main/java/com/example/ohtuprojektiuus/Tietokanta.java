@@ -23,7 +23,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "Moimoi1212";
+        String salasana = "Leevi2002";
 
         // SQL-kysely asiakkaan lisäämiseksi
         String sql = "INSERT INTO asiakas (nimi, osoite, email, puhelin_nro, postinro, postitoimipaikka, password)" +
@@ -60,7 +60,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "Moimoi1212";
+        String salasana = "Leevi2002";
 
         // SQL-kysely asiakkaiden hakemiseksi
         String sql = "SELECT * FROM asiakas";
@@ -100,7 +100,7 @@ public class Tietokanta {
     public static boolean kirjauduSisaan(String nimi, String password) {
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "Moimoi1212";
+        String salasana = "Leevi2002";
 
 
         String sql = "SELECT * FROM asiakas WHERE nimi = ? AND password = ?";
@@ -148,7 +148,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "Moimoi1212";
+        String salasana = "Leevi2002";
 
         // SQL-kysely varauksen lisäämiseksi
         String sql = "INSERT INTO Varaus (varattu_pvm, varattu_loppu_pvm, asiakas_ID, lasku_ID, toimipiste_ID) VALUES (?, ?, ?, ?, ?)";
@@ -177,7 +177,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "Moimoi1212";
+        String salasana = "Leevi2002";
 
         // SQL-kysely varauksen hakemiseksi
         String sql = "SELECT * FROM Varaus WHERE varaus_ID = ?";
@@ -219,7 +219,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "Moimoi1212";
+        String salasana = "Leevi2002";
 
         // SQL-kysely toimipisteen lisäämiseksi
         String sql = "INSERT INTO Toimipiste (nimi, osoite, postinro, postitoimipaikka, puhelin) VALUES (?, ?, ?, ?, ?)";
@@ -252,7 +252,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "Moimoi1212";
+        String salasana = "Leevi2002";
 
         // SQL-kysely toimipisteiden hakemiseksi
         String sql = "SELECT * FROM Toimipiste";
@@ -289,7 +289,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "Moimoi1212";
+        String salasana = "Leevi2002";
 
         // Tehdään SQL-kysely toimitilojen hakemiseksi
         String sql = "SELECT nimi FROM Toimitila";
@@ -323,7 +323,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "Moimoi1212";
+        String salasana = "Leevi2002";
 
         // SQL-kysely palvelun lisäämiseksi
         String sql = "INSERT INTO Palvelu (nimi, tyyppi, kuvaus, hinta, alv, toimipiste_ID) VALUES (?, ?, ?, ?, ?, ?)";
@@ -355,7 +355,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "Moimoi1212";
+        String salasana = "Leevi2002";
 
         // SQL-kysely kaikkien palveluiden hakemiseksi
         String sql = "SELECT * FROM Palvelu";
@@ -398,7 +398,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "Moimoi1212";
+        String salasana = "Leevi2002";
 
         // SQL-kysely laskun lisäämiseksi
         String sql = "INSERT INTO Lasku (alv, asiakas_ID, nimi, osoite, postinro, postitoimipaikka, summa)" +
@@ -443,7 +443,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "Moimoi1212";
+        String salasana = "Leevi2002";
 
         // SQL-kysely laskun hakemiseksi
         String sql = "SELECT * FROM Lasku WHERE lasku_ID = ?";
@@ -481,15 +481,15 @@ public class Tietokanta {
 //        Tietokanta asiakasLisays = new Tietokanta();
 //        Tietokanta asiakasHaku = new Tietokanta();
 //        Tietokanta.lisaaAsiakas("Janne", "Hämeenkatu 20", "janne@gmail.fi",
-//                404135336, 33100, "Tampere", "jeejeee");
+//                "404135336", "33100", "Tampere", "jeejeee");
 //        haeAsiakkaat();
 
 
 //        String[] nimet = {"Tiedepuisto 1A3", "Tiedepuisto 1A4", "Tiedepuisto 2A6", "Tiedepuisto 2A8", "Merimiehenkatu A6", "Sepänkatu B4"};
 //        String[] osoitteet = {"Länsikatu 15", "Länsikatu 15", "Länsikatu 15", "Länsikatu 15", "Merimiehenkatu 6", "Sepänkatu 4"};
-//        int[] postinrot = {80110, 80110, 80110, 80110, 80110, 80110};
+//        String[] postinrot = {"80110", "80110", "80110", "80110", "80110", "80110"};
 //        String[] postitoimipaikat = {"Joensuu", "Joensuu", "Joensuu", "Joensuu", "Joensuu", "Joensuu"};
-//        int[] puhelinNumerot = {123456789, 987654321, 456123789, 321654987, 159753246, 654987321};
+//        String[] puhelinNumerot = {"123456789", "987654321", "456123789", "321654987", "159753246", "654987321"};
 //        lisaaToimipiste(nimet, osoitteet, postinrot, postitoimipaikat, puhelinNumerot);
 //        haeToimipisteet();
 
@@ -507,13 +507,13 @@ public class Tietokanta {
 //                System.out.println(tieto);
 //            }
 //            System.out.println();
-
-
+//        }
+//
 //        int asiakas_ID = 1;
 //        int alv = 24;
 //        String nimi = "Toimitilavaraus lasku";
 //        String osoite = "Länsikatu 15";
-//        int postinro = 80110;
+//        String postinro = "80110";
 //        String postitoimipaikka = "Joensuu";
 //        double summa = 150.50;
 //        lisaaLasku(alv,asiakas_ID, nimi, osoite, postinro, postitoimipaikka, summa);
