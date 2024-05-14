@@ -212,7 +212,6 @@ public class Tietokanta {
             System.out.println("Tietokantavirhe: " + e.getMessage());
         }
     }
-
     // Metodi toimipisteen lisäämiseksi
     public static void lisaaToimipiste(String[] nimet, String[] osoitteet, String[] postinrot, String[] postitoimipaikat, String[] puhelinNumerot) {
         // Tietokannan tiedot

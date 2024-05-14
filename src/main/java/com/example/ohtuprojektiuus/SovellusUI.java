@@ -67,19 +67,6 @@ public class SovellusUI extends Application {
     }
 
 
-    // Alkunäytön toiminnallisuus
-
-//     @FXML
-//
-//    private TextField kayttajaNimiKentta;
-//
-//    String kayttaja = kayttajaNimiKentta.getText();
-//
-//    private PasswordField salasanaKentta;
-//
-//    String salasana = salasanaKentta.getText();
-
-
 // Luo kayttaja painike
 
     @FXML
@@ -138,11 +125,10 @@ public class SovellusUI extends Application {
     private Button kirjautumisPainike;
 
     @FXML
-    private PasswordField pfSalasana;
+    public PasswordField pfSalasana;
 
     @FXML
-    private TextField tfKayttaja;
-
+    public TextField tfKayttaja;
 
 
     public void kirjautuminen(ActionEvent event2) throws IOException {
@@ -163,7 +149,7 @@ public class SovellusUI extends Application {
             stageVaraus.show();
         } else {
             // Ilmoita käyttäjälle epäonnistuneesta kirjautumisesta esimerkiksi tekstikentän kautta
-            SovellusUI.virheIkkuna("Virhe","Kirjautuminen epäonnistui. Tarkista käyttäjänimi ja salasana.");
+            SovellusUI.virheIkkuna("Virhe", "Kirjautuminen epäonnistui. Tarkista käyttäjänimi ja salasana.");
         }
     }
 
@@ -189,19 +175,19 @@ public class SovellusUI extends Application {
 */
     //luokayttaja painike ja sen toiminnallisuus
     @FXML
-    private TextField tfNimi;
+    public TextField tfNimi;
     @FXML
-    private TextField tfOsoite;
+    public TextField tfOsoite;
     @FXML
-    private TextField tfEmail;
+    public TextField tfEmail;
     @FXML
-    private TextField tfPuhelin;
+    public TextField tfPuhelin;
     @FXML
-    private TextField tfPostiNro;
+    public TextField tfPostiNro;
     @FXML
-    private TextField tfPostitoimipaikka;
+    public TextField tfPostitoimipaikka;
     @FXML
-    private PasswordField pfPassword;
+    public PasswordField pfPassword;
 
 
     @FXML
@@ -251,6 +237,7 @@ public class SovellusUI extends Application {
         stage1.setResizable(false);
         stage1.show();
     }
+     //varaus nappi
 
 
     /**
