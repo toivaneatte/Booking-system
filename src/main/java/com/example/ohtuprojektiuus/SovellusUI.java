@@ -14,6 +14,7 @@ import javafx.scene.layout.AnchorPane;
 import javafx.stage.Stage;
 
 import java.io.IOException;
+import java.time.LocalDate;
 
 
 public class SovellusUI extends Application {
@@ -32,13 +33,13 @@ public class SovellusUI extends Application {
         primaryStage.setResizable(false);
         primaryStage.show();
 
-        FXMLLoader uusiKayttajaLoader = new FXMLLoader(SovellusUI.class.getResource("Uusikayttaja.fxml"));
-        Parent ukScene = uusiKayttajaLoader.load();
-        Stage ukStage = new Stage();
-        ukStage.setScene(new Scene(ukScene, 1280, 720));
-        ukStage.setTitle("Uusikäyttäjä");
-        ukStage.setResizable(false);
-        ukStage.show();
+//        FXMLLoader uusiKayttajaLoader = new FXMLLoader(SovellusUI.class.getResource("Uusikayttaja.fxml"));
+//        Parent ukScene = uusiKayttajaLoader.load();
+//        Stage ukStage = new Stage();
+//        ukStage.setScene(new Scene(ukScene, 1280, 720));
+//        ukStage.setTitle("Uusikäyttäjä");
+//        ukStage.setResizable(false);
+//        ukStage.show();
 
 //        FXMLLoader varausLoader = new FXMLLoader(SovellusUI.class.getResource("Varaus.fxml"));
 //        Parent vScene = varausLoader.load();
@@ -65,19 +66,6 @@ public class SovellusUI extends Application {
 //        lStage.setResizable(false);
 //        lStage.show();
     }
-
-
-    // Alkunäytön toiminnallisuus
-
-//     @FXML
-//
-//    private TextField kayttajaNimiKentta;
-//
-//    String kayttaja = kayttajaNimiKentta.getText();
-//
-//    private PasswordField salasanaKentta;
-//
-//    String salasana = salasanaKentta.getText();
 
 
 // Luo kayttaja painike
@@ -124,19 +112,46 @@ public class SovellusUI extends Application {
         Platform.exit();
     }
 
+    //virhe ikkuna
+    public static void virheIkkuna(String otsikko, String viesti) {
+        Alert alert = new Alert(Alert.AlertType.ERROR);
+        alert.setTitle("Virhe: " + otsikko);
+        alert.setHeaderText(null);
+        alert.setContentText(viesti);
+        alert.showAndWait();
+    }
 
     // Kirjautumispainike kesken
     @FXML
     private Button kirjautumisPainike;
 
     @FXML
-    private Label salasana;
+    public PasswordField pfSalasana;
 
     @FXML
-    private Label kayttaja;
+    public TextField tfKayttaja;
 
-    public void kirjautuminen(ActionEvent event2) {
 
+    public void kirjautuminen(ActionEvent event2) throws IOException {
+        String kayttaja = tfKayttaja.getText();
+        String salasana = pfSalasana.getText();
+
+        // Tarkista kirjautumistulos
+        boolean kirjautuminenOnnistui = Tietokanta.kirjauduSisaan(kayttaja, salasana);
+
+        if (kirjautuminenOnnistui) {
+            // Siirry varausnäkymään
+            Stage stageVaraus = (Stage) ((Node) event2.getSource()).getScene().getWindow();
+            Scene varausNakyma = new Scene(FXMLLoader.load(getClass().getResource("Varaus.fxml")), 1280, 720);
+
+            stageVaraus.setScene(varausNakyma);
+            stageVaraus.setTitle("Varaus");
+            stageVaraus.setResizable(false);
+            stageVaraus.show();
+        } else {
+            // Ilmoita käyttäjälle epäonnistuneesta kirjautumisesta esimerkiksi tekstikentän kautta
+            SovellusUI.virheIkkuna("Virhe", "Kirjautuminen epäonnistui. Tarkista käyttäjänimi ja salasana.");
+        }
     }
 
 
@@ -159,20 +174,21 @@ public class SovellusUI extends Application {
 
 
 */
+    //luokayttaja painike ja sen toiminnallisuus
     @FXML
-    private TextField tfNimi;
+    public TextField tfNimi;
     @FXML
-    private TextField tfOsoite;
+    public TextField tfOsoite;
     @FXML
-    private TextField tfEmail;
+    public TextField tfEmail;
     @FXML
-    private TextField tfPuhelin;
+    public TextField tfPuhelin;
     @FXML
-    private TextField tfPostiNro;
+    public TextField tfPostiNro;
     @FXML
-    private TextField tfPostitoimipaikka;
+    public TextField tfPostitoimipaikka;
     @FXML
-    private PasswordField pfPassword;
+    public PasswordField pfPassword;
 
 
     @FXML
@@ -196,6 +212,8 @@ public class SovellusUI extends Application {
         stage.show();
 
     }
+
+
     // Peruuttaminen uusikayttaja ikkunassa
     /**
      * Uusi-käyttäjä ikkunassa olevan peruuta napin toiminnallisuus, joka johtaa ohjain näkymään
@@ -219,6 +237,17 @@ public class SovellusUI extends Application {
         stage1.setTitle("Vuokratoimistot Oy");
         stage1.setResizable(false);
         stage1.show();
+    }
+
+    //varaus nappi
+    @FXML
+    public DatePicker kalenteri;
+    @FXML
+    public ChoiceBox choiceBox;
+    @FXML
+    public Button varaa;
+
+    public void varaaToimitilaNappi(ActionEvent eventVaraa) {
     }
 
 
