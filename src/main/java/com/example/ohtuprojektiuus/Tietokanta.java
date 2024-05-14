@@ -214,6 +214,7 @@ public class Tietokanta {
             System.out.println("Tietokantavirhe: " + e.getMessage());
         }
     }
+
     // Metodi toimipisteen lisäämiseksi
     public static void lisaaToimipiste(String[] nimet, String[] osoitteet, String[] postinrot, String[] postitoimipaikat, String[] puhelinNumerot) {
         // Tietokannan tiedot
@@ -284,6 +285,7 @@ public class Tietokanta {
             System.out.println("Tietokantavirhe: " + e.getMessage());
         }
     }
+
     // Lataa toimitilat tietokannasta choice boxiin
     public void lataaToimitilat(ChoiceBox<String> choiceBox) {
         // Tietokannan tiedot
@@ -487,13 +489,13 @@ public class Tietokanta {
 
 //        String[] nimet = {"Tiedepuisto 1A3", "Tiedepuisto 1A4", "Tiedepuisto 2A6", "Tiedepuisto 2A8", "Merimiehenkatu A6", "Sepänkatu B4"};
 //        String[] osoitteet = {"Länsikatu 15", "Länsikatu 15", "Länsikatu 15", "Länsikatu 15", "Merimiehenkatu 6", "Sepänkatu 4"};
-//        int[] postinrot = {80110, 80110, 80110, 80110, 80110, 80110};
+//        String[] postinrot = {"80110", "80110", "80110", "80110", "80110", "80110"};
 //        String[] postitoimipaikat = {"Joensuu", "Joensuu", "Joensuu", "Joensuu", "Joensuu", "Joensuu"};
-//        int[] puhelinNumerot = {123456789, 987654321, 456123789, 321654987, 159753246, 654987321};
+//        String[] puhelinNumerot = {"123456789", "987654321", "456123789", "321654987", "159753246", "654987321"};
 //        lisaaToimipiste(nimet, osoitteet, postinrot, postitoimipaikat, puhelinNumerot);
 //        haeToimipisteet();
 
-
+//
 //        lisaaPalvelu("Siivous", "Siivouspalvelu", "Toimistotilojen siivous", 45.0, 24.0, 6);
 //        lisaaPalvelu("Kokoustila", "Tilavuokraus", "Kokoustila", 100.0, 24.0, 6);
 //        lisaaPalvelu("Taukotila", "Tilavuokraus", "Taukotila", 30.0, 24.0, 6);
@@ -507,6 +509,7 @@ public class Tietokanta {
 //                System.out.println(tieto);
 //            }
 //            System.out.println();
+//        }
 
 
 //        int asiakas_ID = 1;
