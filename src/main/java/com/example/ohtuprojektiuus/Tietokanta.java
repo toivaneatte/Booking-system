@@ -1,5 +1,7 @@
 package com.example.ohtuprojektiuus;
 
+import javafx.scene.control.ChoiceBox;
+
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
@@ -73,9 +75,10 @@ public class Tietokanta {
                 String nimi = tulos.getString("nimi");
                 String osoite = tulos.getString("osoite");
                 String email = tulos.getString("email");
-                String puhelin_nro = tulos.getString("puhelin_nro");
-                String postinro = tulos.getString("postinro");
+                int puhelin_nro = tulos.getInt("puhelin_nro");
+                int postinro = tulos.getInt("postinro");
                 String postitoimipaikka = tulos.getString("postitoimipaikka");
+                String password = tulos.getString("password");
 
                 System.out.println("Asiakas ID: " + asiakasID);
                 System.out.println("Nimi: " + nimi);
@@ -84,12 +87,52 @@ public class Tietokanta {
                 System.out.println("Puhelinnumero: " + puhelin_nro);
                 System.out.println("Postinumero: " + postinro);
                 System.out.println("Postitoimipaikka: " + postitoimipaikka);
+                System.out.println("Salasana: " + password);
             }
 
         } catch (SQLException e) {
             System.out.println("Tietokantavirhe: " + e.getMessage());
         }
     }
+
+    //kirjaudu sisäänmetodi
+
+    public static boolean kirjauduSisaan(String nimi, String password) {
+        String url = "jdbc:mysql://localhost:3306/ohtu";
+        String käyttäjä = "root";
+        String salasana = "Moimoi1212";
+
+
+        String sql = "SELECT * FROM asiakas WHERE nimi = ? AND password = ?";
+
+        try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
+             PreparedStatement lause = yhteys.prepareStatement(sql)) {
+
+            lause.setString(1, nimi);
+            lause.setString(2, password);
+
+            ResultSet result = lause.executeQuery();
+
+            // Jos tulosjoukossa ei ole rivejä, käyttäjää ei löytynyt
+            if (!result.next()) {
+                return false;
+            }
+
+            // Tarkistetaan salasana vastaavalle käyttäjänimelle
+            String dbPassword = result.getString("password");
+            if (!dbPassword.equals(password)) {
+                return false;
+            }
+
+            // Kirjautuminen onnistui
+            return true;
+
+        } catch (SQLException e) {
+            e.printStackTrace();
+            return false; // Kirjautuminen epäonnistui virheen vuoksi
+        }
+    }
+
 
     /**
      * Varauksen tiedot
@@ -171,7 +214,6 @@ public class Tietokanta {
             System.out.println("Tietokantavirhe: " + e.getMessage());
         }
     }
-
     // Metodi toimipisteen lisäämiseksi
     public static void lisaaToimipiste(String[] nimet, String[] osoitteet, String[] postinrot, String[] postitoimipaikat, String[] puhelinNumerot) {
         // Tietokannan tiedot
@@ -242,6 +284,39 @@ public class Tietokanta {
             System.out.println("Tietokantavirhe: " + e.getMessage());
         }
     }
+    // Lataa toimitilat tietokannasta choice boxiin
+    public void lataaToimitilat(ChoiceBox<String> choiceBox) {
+        // Tietokannan tiedot
+        String url = "jdbc:mysql://localhost:3306/ohtu";
+        String käyttäjä = "root";
+        String salasana = "Moimoi1212";
+
+        // Tehdään SQL-kysely toimitilojen hakemiseksi
+        String sql = "SELECT nimi FROM Toimitila";
+
+        try (Connection connection = DriverManager.getConnection(url, käyttäjä, salasana);
+             Statement statement = connection.createStatement();
+             ResultSet resultSet = statement.executeQuery(sql)) {
+
+            // Tyhjennetään ensin choice box
+            choiceBox.getItems().clear();
+
+            // Lisätään toimitilat choice boxiin
+            while (resultSet.next()) {
+                String toimitilaNimi = resultSet.getString("nimi");
+                choiceBox.getItems().add(toimitilaNimi);
+            }
+        } catch (SQLException e) {
+            e.printStackTrace();
+        }
+    }
+
+    // Käsittele valittu toimitila
+    public void valittuToimitila(String valittuToimitilaNimi) {
+        // Tässä voit käyttää valittua toimitilaa, esimerkiksi hakea lisätietoja tietokannasta tai tehdä varauksen
+        System.out.println("Valittu toimitila: " + valittuToimitilaNimi);
+    }
+
 
     // Metodi palvelun lisäämiseksi tietokantaan
     public static void lisaaPalvelu(String nimi, String tyyppi, String kuvaus, double hinta, double alv, int toimipiste_ID) {
