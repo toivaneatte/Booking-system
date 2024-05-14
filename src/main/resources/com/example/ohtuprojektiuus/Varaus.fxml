@@ -34,5 +34,5 @@
             <Font size="14.0" />
         </font>
     </Button>
-   <ListView layoutX="50.0" layoutY="116.0" prefHeight="200.0" prefWidth="387.0" />
+   <ListView fx:id="toimipisteLV" layoutX="50.0" layoutY="116.0" prefHeight="200.0" prefWidth="387.0" />
 </AnchorPane>

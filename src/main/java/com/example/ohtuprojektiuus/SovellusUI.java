@@ -16,11 +16,16 @@ import javafx.stage.Stage;
 import java.io.IOException;
 import java.sql.*;
 import java.time.LocalDate;
+import java.util.ArrayList;
+
+import static com.example.ohtuprojektiuus.Tietokanta.lataaToimipisteet;
 
 
 public class SovellusUI extends Application {
     @FXML
     public static ChoiceBox<String> choiceBox;
+    @FXML
+    public ListView<String> toimipisteLV;
 
     public static void main(String[] args) {
         launch(args);
@@ -158,7 +163,6 @@ public class SovellusUI extends Application {
             // Ilmoita käyttäjälle epäonnistuneesta kirjautumisesta esimerkiksi tekstikentän kautta
             SovellusUI.virheIkkuna("Virhe", "Kirjautuminen epäonnistui. Tarkista käyttäjänimi ja salasana.");
         }
-
     }
 
 
@@ -255,8 +259,8 @@ public class SovellusUI extends Application {
     public Button varaa;
 
     public void varaaToimitilaNappi(ActionEvent eventVaraa) {
-        System.out.println(choiceBox.getItems());
-        System.out.println(choiceBox.getValue());
+//        System.out.println(choiceBox.getItems());
+//        System.out.println(choiceBox.getValue());
 
     }
 
