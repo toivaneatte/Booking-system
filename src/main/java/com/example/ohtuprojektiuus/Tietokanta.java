@@ -317,52 +317,52 @@ public class Tietokanta {
             System.out.println("Tietokantavirhe: " + e.getMessage());
         }
     }
-//    // Lataa toimitilat tietokannasta choice boxiin
-//    public static void lataaToimitilat(ChoiceBox<String> choiceBox) {
-//        // Tietokannan tiedot
-//        String url = "jdbc:mysql://localhost:3306/ohtu";
-//        String käyttäjä = "root";
-//        String salasana = "Moimoi1212";
-//
-//        // Tehdään SQL-kysely toimitilojen hakemiseksi
-//        String sql = "SELECT nimi FROM toimipiste";
-//
-//        try (Connection connection = DriverManager.getConnection(url, käyttäjä, salasana);
-//             Statement statement = connection.createStatement();
-//             ResultSet resultSet = statement.executeQuery(sql)) {
-//
-//            while (resultSet.next()) {
-//                String option = resultSet.getString("nimi");
-//                choiceBox.getItems().add(option);
-//            }
-//        } catch (SQLException e) {
-//            throw new RuntimeException(e);
-//        }
-//    }
-
-    // Metodi lataa kaikki toimipisteet tietokannasta ja lisää ne ListView:iin
-    public static void lataaToimipisteet(ListView<String> listView) {
+    // Lataa toimitilat tietokannasta choice boxiin
+    public static void lataaToimitilat(ChoiceBox<String> choiceBox) {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
         String salasana = "Moimoi1212";
 
         // Tehdään SQL-kysely toimitilojen hakemiseksi
-        String sql = "SELECT nimi FROM Toimipiste";
+        String sql = "SELECT nimi FROM toimipiste";
 
         try (Connection connection = DriverManager.getConnection(url, käyttäjä, salasana);
              Statement statement = connection.createStatement();
              ResultSet resultSet = statement.executeQuery(sql)) {
 
-            // Lisätään toimipisteet ListView:iin
             while (resultSet.next()) {
-                String toimipisteNimi = resultSet.getString("nimi");
-                listView.getItems().add(toimipisteNimi);
+                String option = resultSet.getString("nimi");
+                choiceBox.getItems().add(option);
             }
         } catch (SQLException e) {
-            e.printStackTrace();
+            throw new RuntimeException(e);
         }
     }
+
+    // Metodi lataa kaikki toimipisteet tietokannasta ja lisää ne ListView:iin
+//    public static void lataaToimipisteet(ListView<String> listView) {
+//        // Tietokannan tiedot
+//        String url = "jdbc:mysql://localhost:3306/ohtu";
+//        String käyttäjä = "root";
+//        String salasana = "Moimoi1212";
+//
+//        // Tehdään SQL-kysely toimitilojen hakemiseksi
+//        String sql = "SELECT nimi FROM Toimipiste";
+//
+//        try (Connection connection = DriverManager.getConnection(url, käyttäjä, salasana);
+//             Statement statement = connection.createStatement();
+//             ResultSet resultSet = statement.executeQuery(sql)) {
+//
+//            // Lisätään toimipisteet ListView:iin
+//            while (resultSet.next()) {
+//                String toimipisteNimi = resultSet.getString("nimi");
+//                listView.getItems().add(toimipisteNimi);
+//            }
+//        } catch (SQLException e) {
+//            e.printStackTrace();
+//        }
+//    }
         // Metodi palvelun lisäämiseksi tietokantaan
     public static void lisaaPalvelu(String nimi, String tyyppi, String kuvaus, double hinta, double alv, int toimipiste_ID) {
         // Tietokannan tiedot
@@ -526,7 +526,7 @@ public class Tietokanta {
 //        Tietokanta asiakasLisays = new Tietokanta();
 //        Tietokanta asiakasHaku = new Tietokanta();
 //        Tietokanta.lisaaAsiakas("Janne", "Hämeenkatu 20", "janne@gmail.fi",
-//                404135336, 33100, "Tampere", "jeejeee");
+//                "404135336", "33100", "Tampere", "jeejeee");
 //        haeAsiakkaat();
 
 
@@ -552,13 +552,14 @@ public class Tietokanta {
 //                System.out.println(tieto);
 //            }
 //            System.out.println();
+//        }
 
 
 //        int asiakas_ID = 1;
 //        int alv = 24;
 //        String nimi = "Toimitilavaraus lasku";
 //        String osoite = "Länsikatu 15";
-//        int postinro = 80110;
+//        String postinro = "80110";
 //        String postitoimipaikka = "Joensuu";
 //        double summa = 150.50;
 //        lisaaLasku(alv,asiakas_ID, nimi, osoite, postinro, postitoimipaikka, summa);

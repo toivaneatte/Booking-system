@@ -18,14 +18,16 @@ import java.sql.*;
 import java.time.LocalDate;
 import java.util.ArrayList;
 
-import static com.example.ohtuprojektiuus.Tietokanta.lataaToimipisteet;
+//import static com.example.ohtuprojektiuus.Tietokanta.lataaToimipisteet;
 
 
 public class SovellusUI extends Application {
-    @FXML
-    public static ChoiceBox<String> choiceBox;
+
     @FXML
     public ListView<String> toimipisteLV;
+    @FXML
+    private ChoiceBox<String> choiceBox;
+
 
     public static void main(String[] args) {
         launch(args);
@@ -73,7 +75,19 @@ public class SovellusUI extends Application {
 //        lStage.setTitle("Lasku");
 //        lStage.setResizable(false);
 //        lStage.show();
+
     }
+
+    public void initializeChoiceBox() {
+        Tietokanta.lataaToimitilat(choiceBox);
+        System.out.println("Haetaan tietokannasta toimitiloja...");
+    }
+    @FXML
+    public void initialize() {
+        initializeChoiceBox();
+    }
+
+
 
 
 // Luo kayttaja painike
@@ -82,6 +96,7 @@ public class SovellusUI extends Application {
     private AnchorPane alkuNakyma;
     @FXML
     private Button uusiKayttajaPainike;
+
 
     @FXML
     private void sceneVaihto(ActionEvent event1) throws IOException {
@@ -141,6 +156,7 @@ public class SovellusUI extends Application {
 
     int kirjautunutID = 0;
 
+
     public void kirjautuminen(ActionEvent event2) throws IOException {
         String kayttaja = tfKayttaja.getText();
         String salasana = pfSalasana.getText();
@@ -149,6 +165,7 @@ public class SovellusUI extends Application {
         boolean kirjautuminenOnnistui = Tietokanta.kirjauduSisaan(kayttaja, salasana);
 
         if (kirjautuminenOnnistui) {
+
             kirjautunutID = Tietokanta.haeAsiakkaanID(kayttaja);
 
             // Siirry varausnäkymään
@@ -164,6 +181,7 @@ public class SovellusUI extends Application {
             SovellusUI.virheIkkuna("Virhe", "Kirjautuminen epäonnistui. Tarkista käyttäjänimi ja salasana.");
         }
     }
+
 
 
 
@@ -226,6 +244,7 @@ public class SovellusUI extends Application {
     }
 
 
+
     // Peruuttaminen uusikayttaja ikkunassa
     /**
      * Uusi-käyttäjä ikkunassa olevan peruuta napin toiminnallisuus, joka johtaa ohjain näkymään
@@ -259,8 +278,8 @@ public class SovellusUI extends Application {
     public Button varaa;
 
     public void varaaToimitilaNappi(ActionEvent eventVaraa) {
-//        System.out.println(choiceBox.getItems());
-//        System.out.println(choiceBox.getValue());
+        System.out.println(choiceBox.getItems());
+        System.out.println(choiceBox.getValue());
 
     }
 
