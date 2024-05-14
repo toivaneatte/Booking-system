@@ -248,6 +248,7 @@ public class SovellusUI extends Application {
     public Button varaa;
 
     public void varaaToimitilaNappi(ActionEvent eventVaraa) {
+
     }
 
 

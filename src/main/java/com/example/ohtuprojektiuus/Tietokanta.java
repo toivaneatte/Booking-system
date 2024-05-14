@@ -518,7 +518,7 @@ public class Tietokanta {
 //        double summa = 150.50;
 //        lisaaLasku(alv,asiakas_ID, nimi, osoite, postinro, postitoimipaikka, summa);
 //        haeLasku(1);
-
+//}
 
 //        Date varattu_pvm = new Date(System.currentTimeMillis());
 //        Date varattu_loppu_pvm = new Date(System.currentTimeMillis());
