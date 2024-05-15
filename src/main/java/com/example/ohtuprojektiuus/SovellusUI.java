@@ -86,19 +86,17 @@ public class SovellusUI extends Application {
         Tietokanta.lataaToimitilat(choiceBox);
         System.out.println("Haetaan tietokannasta toimitiloja...");
     }
+
     @FXML
     public void initialize() {
         initializeChoiceBox();
     }
 
 
-
-
 // Luo kayttaja painike
 
     @FXML
     private AnchorPane alkuNakyma;
-
 
 
     @FXML
@@ -158,9 +156,6 @@ public class SovellusUI extends Application {
     public TextField tfKayttaja;
 
 
-
-
-
     public void kirjautuminen(ActionEvent event2) throws IOException {
         String kayttaja = tfKayttaja.getText();
         String salasana = pfSalasana.getText();
@@ -180,8 +175,6 @@ public class SovellusUI extends Application {
             TiedostoonKirjoitus.tiedostoonKirjoitus(String.valueOf(updatedID));
 
 
-
-
             System.out.println("Kirjautunut ID: " + updatedID);
 
             // Siirry varausnäkymään
@@ -197,11 +190,6 @@ public class SovellusUI extends Application {
             SovellusUI.virheIkkuna("Virhe", "Kirjautuminen epäonnistui. Tarkista käyttäjänimi ja salasana.");
         }
     }
-
-
-
-
-
 
 
 //        stage = (Stage) alkuNakyma.getScene().getWindow();
@@ -240,7 +228,6 @@ public class SovellusUI extends Application {
     public PasswordField pfPassword;
 
 
-
     @FXML
     public void luoKayttajaButton(ActionEvent eventJoo) throws IOException {
         String nimi = tfNimi.getText();
@@ -262,8 +249,6 @@ public class SovellusUI extends Application {
         stage.show();
 
     }
-
-
 
 
     // Peruuttaminen uusikayttaja ikkunassa
@@ -300,8 +285,6 @@ public class SovellusUI extends Application {
     public Button varaa;
 
 
-
-
     private void setKirjautunutID(int kirjautunutID) {
         this.kirjautunutID = kirjautunutID;
         System.out.println("testi" + kirjautunutID);
@@ -315,29 +298,29 @@ public class SovellusUI extends Application {
 
 
         Integer toimipisteenId = Tietokanta.haeToimipisteet(String.valueOf(choiceBox.getValue()));
-         Tietokanta.haeToimipisteet(choiceBox.getValue());
+        Tietokanta.haeToimipisteet(choiceBox.getValue());
 
         int haku = Integer.parseInt(TiedostoonKirjoitus.tiedostostaLukeminen());
 
         System.out.println("Varaajan id:" + kirjautunutID);
         //Alla on komento millä lisää laskutukseen, mutta kirjautunutID ei päivity oikeaksi vielä eli korjaa se ensimmäisenä kts. rivi 172
         //UPDATE: tohon kirjautunutID tilalle tarvii saada ilmeisesti se foreign key tai jotain emt oon aika väsyny atm, mutta suorita ja koita tehä varaus ja kato toi mitä tietokantavirhe sanoo konsolissa.
-        Tietokanta.lisaaVaraus(Date.valueOf(kalenteri.getValue()), haku , toimipisteenId);
+        Tietokanta.lisaaVaraus(Date.valueOf(kalenteri.getValue()), haku, toimipisteenId);
 
 
-//        Stage stage4 = (Stage) ((Node) eventVaraa.getSource()).getScene().getWindow();
-//        Scene toimiTilaNakyma = new Scene(FXMLLoader.load(getClass().getResource("Palvelut.fxml")), 1280, 720);
-//
-//
-//        stage4.setScene(toimiTilaNakyma);
-//
-//        /**
-//         * Otsikon asetus ja muita scenen toiminnallisuuksia
-//         */
-//        stage4.setTitle("Vuokratoimistot Oy");
-//        stage4.setResizable(false);
-//        stage4.show();
-//
+        Stage stage4 = (Stage) ((Node) eventVaraa.getSource()).getScene().getWindow();
+        Scene toimiTilaNakyma = new Scene(FXMLLoader.load(getClass().getResource("Palvelut.fxml")), 1280, 720);
+
+
+        stage4.setScene(toimiTilaNakyma);
+
+        /**
+         * Otsikon asetus ja muita scenen toiminnallisuuksia
+         */
+        stage4.setTitle("Vuokratoimistot Oy");
+        stage4.setResizable(false);
+        stage4.show();
+
     }
 
 
