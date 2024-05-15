@@ -32,6 +32,9 @@ public class SovellusUI extends Application {
     private ChoiceBox<String> choiceBox;
 
     @FXML
+    private TextArea laskunTiedot;
+
+    @FXML
     private CheckBox siivous;
     @FXML
     private CheckBox kokoustila;
@@ -103,11 +106,28 @@ public class SovellusUI extends Application {
         System.out.println("Haetaan tietokannasta toimitiloja...");
     }
 
-    @FXML
-    public void initialize() {
-        initializeChoiceBox();
+
+    public void tiedotLaskuun() {
+        laskunTiedot.appendText("Lasku: \n \n");
+
+        System.out.println("moi");
+        for (String item : TiedostoonKirjoitus.tuoListaTiedostosta()) {
+            laskunTiedot.appendText(item + "\n");
+        }
+
+        laskunTiedot.appendText("\n \n \n \n");
+        laskunTiedot.appendText("Yhteensä: " + (TiedostoonKirjoitus.palveluidenHinnatTiedostosta()));
     }
 
+        public void initializeTextArea () {
+            tiedotLaskuun();
+        }
+        @FXML
+        public void initialize () {
+            initializeChoiceBox();
+            initializeTextArea();
+            System.out.println("toimisko");
+        }
 
 // Luo kayttaja painike
 
@@ -449,8 +469,7 @@ public class SovellusUI extends Application {
     @FXML
     private Button siirry;
 
-    @FXML
-    TextArea laskunTiedot;
+
 
     public void siirryLaskuun(ActionEvent event9) throws IOException {
 
@@ -505,7 +524,7 @@ public class SovellusUI extends Application {
         }
         System.out.println(palveluLista);
 
-        TiedostoonKirjoitus.PalveluidenHinnatTiedostoon(String.valueOf(lisahinta));
+        TiedostoonKirjoitus.PalveluidenHinnatTiedostoon(String.valueOf(lisahinta + "€"));
 
         TiedostoonKirjoitus.PalvelutTiedostoon(palveluLista);
 
@@ -526,14 +545,7 @@ public class SovellusUI extends Application {
         stage4.show();
 
 
-        laskunTiedot.appendText("Lasku: \n \n");
 
-        for (String item : TiedostoonKirjoitus.tuoListaTiedostosta()) {
-            laskunTiedot.appendText(item + "\n");
-        }
-
-        laskunTiedot.appendText("\n \n \n \n");
-        laskunTiedot.appendText("Yhteensä: " + (TiedostoonKirjoitus.palveluidenHinnatTiedostosta()));
 
     }
 }

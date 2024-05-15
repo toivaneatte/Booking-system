@@ -12,6 +12,7 @@
             <Font name="Arial" size="64.0" />
          </font>
       </Label>
+      <TextArea fx:id="laskunTiedot" layoutX="10.0" layoutY="14.0" prefHeight="445.0" prefWidth="823.0" editable="false" visible="false" />
       <ChoiceBox fx:id="choiceBox" layoutX="595.0" layoutY="283.0" prefHeight="0.0" prefWidth="0.0" />
       <ImageView fitHeight="203.0" fitWidth="479.0" layoutX="407.0" layoutY="201.0" pickOnBounds="true" preserveRatio="true">
          <image>
