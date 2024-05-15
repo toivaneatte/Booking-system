@@ -15,6 +15,7 @@ import javafx.stage.Stage;
 import java.io.FileWriter;
 import java.io.IOException;
 import java.sql.*;
+import java.text.DecimalFormat;
 import java.time.LocalDate;
 import java.util.ArrayList;
 
@@ -112,11 +113,16 @@ public class SovellusUI extends Application {
 
         System.out.println("moi");
         for (String item : TiedostoonKirjoitus.tuoListaTiedostosta()) {
-            laskunTiedot.appendText(item + "\n");
+            laskunTiedot.appendText(item  + "\n");
         }
-
+        Double alvi = ((Integer.valueOf(TiedostoonKirjoitus.palveluidenHinnatTiedostosta()) * 0.24));
+        DecimalFormat df = new DecimalFormat("#.00");
+        String alvFormatoitu = df.format(alvi);
+        laskunTiedot.appendText("Alv (24%): " +alvFormatoitu + "€");
         laskunTiedot.appendText("\n \n \n \n");
-        laskunTiedot.appendText("Yhteensä: " + (TiedostoonKirjoitus.palveluidenHinnatTiedostosta()));
+        Double loppusumma = (Integer.valueOf(TiedostoonKirjoitus.palveluidenHinnatTiedostosta()) * 1.24);
+        String summaFormatoitu = df.format(loppusumma);
+        laskunTiedot.appendText("Yhteensä: " + summaFormatoitu + "€");
     }
 
         public void initializeTextArea () {
@@ -475,56 +481,58 @@ public class SovellusUI extends Application {
 
         int lisahinta = 0;
         ArrayList<String> palveluLista = new ArrayList<String>();
+
         if (siivous.isSelected()) {
             lisahinta += 45;
+            palveluLista.add("Siivous: 45,00€");
         } else {
 
         }
 
         if (kokoustila.isSelected()) {
             lisahinta += 100;
-            palveluLista.add("Kokoustila 100€");
+            palveluLista.add("Kokoustila: 100,00€");
         } else {
 
         }
 
         if (taukotila.isSelected()) {
             lisahinta += 30;
-            palveluLista.add("Taukotila 30€");
+            palveluLista.add("Taukotila: 30,00€");
         } else {
 
         }
 
         if (suihkutilat.isSelected()) {
             lisahinta += 20;
-            palveluLista.add("Suihkutilat 20€");
+            palveluLista.add("Suihkutilat: 20,00€");
         } else {
 
         }
 
         if (esteeton.isSelected()) {
             lisahinta += 5;
-            palveluLista.add("Esteetön 5€");
+            palveluLista.add("Esteetön: 5,00€");
         } else {
 
         }
 
         if (pysakointi.isSelected()) {
             lisahinta += 10;
-            palveluLista.add("Pysäköinti 10€");
+            palveluLista.add("Pysäköinti: 10,00€");
         } else {
 
         }
 
         if (catering.isSelected()) {
             lisahinta += 150;
-            palveluLista.add("Catering 150€");
+            palveluLista.add("Catering: 150,00€");
         } else {
 
         }
         System.out.println(palveluLista);
 
-        TiedostoonKirjoitus.PalveluidenHinnatTiedostoon(String.valueOf(lisahinta + "€"));
+        TiedostoonKirjoitus.PalveluidenHinnatTiedostoon(String.valueOf(lisahinta));
 
         TiedostoonKirjoitus.PalvelutTiedostoon(palveluLista);
 

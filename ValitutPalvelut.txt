@@ -1,3 +1,2 @@
-Kokoustila 100€
-Taukotila 30€
-Suihkutilat 20€
+Siivous: 45,00€
+Suihkutilat: 20,00€
