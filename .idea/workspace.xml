@@ -4,12 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Korjattu käyttäjän luominen. ps. jos scenen vaihto ei toimi, lisää rakennuksen choicebox. VH">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/KirjautunutToken" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/TiedostoonKirjoitus.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Miks taa antaa vaa -1 ,JH">
+      <change beforePath="$PROJECT_DIR$/KirjautunutToken.txt" beforeDir="false" afterPath="$PROJECT_DIR$/KirjautunutToken.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Tietokanta.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Tietokanta.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -121,20 +118,6 @@
       <workItem from="1715363562833" duration="273000" />
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
-    </task>
-    <task id="LOCAL−00073" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettuffrd">
-      <option name="closed" value="true" />
-      <created>1715499901102</created>
-      <option name="number" value="LOCAL−00073" />
-      <option name="presentableId" value="LOCAL−00073" />
-      <updated>1715499901102</updated>
-    </task>
-    <task id="LOCAL−00074" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettu">
-      <option name="closed" value="true" />
-      <created>1715500056662</created>
-      <option name="number" value="LOCAL−00074" />
-      <option name="presentableId" value="LOCAL−00074" />
-      <updated>1715500056662</updated>
     </task>
     <task id="LOCAL−00075" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettuu">
       <option name="closed" value="true" />
@@ -497,7 +480,23 @@
       <option name="presentableId" value="LOCAL−00121" />
       <updated>1715731974223</updated>
     </task>
-    <option name="localTasksCounter" value="122" />
+    <task id="LOCAL-00122" summary="Miks taa antaa vaa -1 ,JH">
+      <option name="closed" value="true" />
+      <created>1715796377421</created>
+      <option name="number" value="00122" />
+      <option name="presentableId" value="LOCAL-00122" />
+      <option name="project" value="LOCAL" />
+      <updated>1715796377421</updated>
+    </task>
+    <task id="LOCAL-00123" summary="Miks taa antaa vaa -1 ,JH">
+      <option name="closed" value="true" />
+      <created>1715796430704</created>
+      <option name="number" value="00123" />
+      <option name="presentableId" value="LOCAL-00123" />
+      <option name="project" value="LOCAL" />
+      <updated>1715796430704</updated>
+    </task>
+    <option name="localTasksCounter" value="124" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -515,7 +514,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;kirjautumispainike" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettuff" />
@@ -540,7 +538,8 @@
     <MESSAGE value="Pikku muutoksia ja pari metodia:))) JL," />
     <MESSAGE value="Laitettu choiceBox hakemaan tiedot tietokannasta. VH" />
     <MESSAGE value="Korjattu käyttäjän luominen. ps. jos scenen vaihto ei toimi, lisää rakennuksen choicebox. VH" />
-    <option name="LAST_COMMIT_MESSAGE" value="Korjattu käyttäjän luominen. ps. jos scenen vaihto ei toimi, lisää rakennuksen choicebox. VH" />
+    <MESSAGE value="Miks taa antaa vaa -1 ,JH" />
+    <option name="LAST_COMMIT_MESSAGE" value="Miks taa antaa vaa -1 ,JH" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

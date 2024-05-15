@@ -174,10 +174,12 @@ public class SovellusUI extends Application {
             int KirjautunutID = Tietokanta.haeAsiakkaanID(kayttaja);
             setKirjautunutID(kirjautunutID);
 
-            TiedostoonKirjoitus.writeToTextFile(String.valueOf(kirjautunutID));
-
-           int updatedID = Tietokanta.haeAsiakkaanID(kayttaja);
+            int updatedID = Tietokanta.haeAsiakkaanID(kayttaja);
             setKirjautunutID(updatedID);
+
+            TiedostoonKirjoitus.writeToTextFile(String.valueOf(updatedID));
+
+
 
 
             System.out.println("Kirjautunut ID: " + updatedID);
