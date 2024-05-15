@@ -177,7 +177,7 @@ public class SovellusUI extends Application {
             int updatedID = Tietokanta.haeAsiakkaanID(kayttaja);
             setKirjautunutID(updatedID);
 
-            TiedostoonKirjoitus.writeToTextFile(String.valueOf(updatedID));
+            TiedostoonKirjoitus.tiedostoonKirjoitus(String.valueOf(updatedID));
 
 
 
@@ -318,12 +318,12 @@ public class SovellusUI extends Application {
         Integer toimipisteenId = Tietokanta.haeToimipisteet(String.valueOf(choiceBox.getValue()));
          Tietokanta.haeToimipisteet(choiceBox.getValue());
 
-
+        int haku = Integer.parseInt(TiedostoonKirjoitus.tiedostostaLukeminen());
 
         System.out.println("Varaajan id:" + kirjautunutID);
         //Alla on komento millä lisää laskutukseen, mutta kirjautunutID ei päivity oikeaksi vielä eli korjaa se ensimmäisenä kts. rivi 172
         //UPDATE: tohon kirjautunutID tilalle tarvii saada ilmeisesti se foreign key tai jotain emt oon aika väsyny atm, mutta suorita ja koita tehä varaus ja kato toi mitä tietokantavirhe sanoo konsolissa.
-        Tietokanta.lisaaVaraus(Date.valueOf(kalenteri.getValue()), kirjautunutID , toimipisteenId);
+        Tietokanta.lisaaVaraus(Date.valueOf(kalenteri.getValue()), haku , toimipisteenId);
 
     }
 
