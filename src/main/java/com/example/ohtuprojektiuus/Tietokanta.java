@@ -98,7 +98,7 @@ public class Tietokanta {
 
     //hae asiakkaan ID
     public static int haeAsiakkaanID(String nimi) {
-        int asiakasID = -1;
+        int asiakasID = 0;
 
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
@@ -474,7 +474,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelminukahelmi";
+        String salasana = "nukahelmi";
 
         // SQL-kysely laskun hakemiseksi
         String sql = "SELECT * FROM Lasku WHERE lasku_ID = ?";

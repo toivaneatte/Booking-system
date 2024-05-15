@@ -12,7 +12,7 @@ import javafx.scene.Scene;
 import javafx.scene.control.*;
 import javafx.scene.layout.AnchorPane;
 import javafx.stage.Stage;
-
+import java.io.FileWriter;
 import java.io.IOException;
 import java.sql.*;
 import java.time.LocalDate;
@@ -23,7 +23,7 @@ import java.util.ArrayList;
 
 
 public class SovellusUI extends Application {
-    private int kirjautunutID = 0;
+    private int kirjautunutID = -1;
 
 
     @FXML
@@ -38,6 +38,7 @@ public class SovellusUI extends Application {
 
     @Override
     public void start(Stage primaryStage) throws IOException {
+        System.out.println(kirjautunutID + "alku");
 
         FXMLLoader fxmlLoader = new FXMLLoader(SovellusUI.class.getResource("Ohjain.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 1280, 720);
@@ -169,11 +170,17 @@ public class SovellusUI extends Application {
         boolean kirjautuminenOnnistui = Tietokanta.kirjauduSisaan(kayttaja, salasana);
 
         if (kirjautuminenOnnistui) {
-            int updatedID = Tietokanta.haeAsiakkaanID(kayttaja);
+
+            int KirjautunutID = Tietokanta.haeAsiakkaanID(kayttaja);
+            setKirjautunutID(kirjautunutID);
+
+            TiedostoonKirjoitus.writeToTextFile(String.valueOf(kirjautunutID));
+
+           int updatedID = Tietokanta.haeAsiakkaanID(kayttaja);
             setKirjautunutID(updatedID);
 
 
-            System.out.println("Kirjautunut ID: " + kirjautunutID);
+            System.out.println("Kirjautunut ID: " + updatedID);
 
             // Siirry varausnäkymään
             Stage stageVaraus = (Stage) ((Node) event2.getSource()).getScene().getWindow();
@@ -307,12 +314,14 @@ public class SovellusUI extends Application {
 
 
         Integer toimipisteenId = Tietokanta.haeToimipisteet(String.valueOf(choiceBox.getValue()));
-        Tietokanta.haeToimipisteet(choiceBox.getValue());
+         Tietokanta.haeToimipisteet(choiceBox.getValue());
+
+
 
         System.out.println("Varaajan id:" + kirjautunutID);
         //Alla on komento millä lisää laskutukseen, mutta kirjautunutID ei päivity oikeaksi vielä eli korjaa se ensimmäisenä kts. rivi 172
         //UPDATE: tohon kirjautunutID tilalle tarvii saada ilmeisesti se foreign key tai jotain emt oon aika väsyny atm, mutta suorita ja koita tehä varaus ja kato toi mitä tietokantavirhe sanoo konsolissa.
-        Tietokanta.lisaaVaraus(Date.valueOf(kalenteri.getValue()), 1 , toimipisteenId);
+        Tietokanta.lisaaVaraus(Date.valueOf(kalenteri.getValue()), kirjautunutID , toimipisteenId);
 
     }
 
