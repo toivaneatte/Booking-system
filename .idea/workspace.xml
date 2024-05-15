@@ -4,14 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaus-nappula siirtaa seuraavaan nakymaan ,JH">
-      <change afterPath="$PROJECT_DIR$/PalveluidenHinta.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/ValitutPalvelut.txt" afterDir="false" />
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Palvelut-näkymä valmis :) ,JH">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PalveluidenHinta.txt" beforeDir="false" afterPath="$PROJECT_DIR$/PalveluidenHinta.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/TiedostoonKirjoitus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/TiedostoonKirjoitus.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Lasku.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Lasku.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Palvelut.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Palvelut.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -124,14 +122,7 @@
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
       <workItem from="1715801075638" duration="1709000" />
-      <workItem from="1715803107256" duration="3009000" />
-    </task>
-    <task id="LOCAL−00080" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus11">
-      <option name="closed" value="true" />
-      <created>1715502508443</created>
-      <option name="number" value="LOCAL−00080" />
-      <option name="presentableId" value="LOCAL−00080" />
-      <updated>1715502508443</updated>
+      <workItem from="1715803107256" duration="4987000" />
     </task>
     <task id="LOCAL−00081" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus11">
       <option name="closed" value="true" />
@@ -508,7 +499,15 @@
       <option name="project" value="LOCAL" />
       <updated>1715800794805</updated>
     </task>
-    <option name="localTasksCounter" value="129" />
+    <task id="LOCAL-00129" summary="Palvelut-näkymä valmis :) ,JH">
+      <option name="closed" value="true" />
+      <created>1715806326041</created>
+      <option name="number" value="00129" />
+      <option name="presentableId" value="LOCAL-00129" />
+      <option name="project" value="LOCAL" />
+      <updated>1715806326043</updated>
+    </task>
+    <option name="localTasksCounter" value="130" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -526,7 +525,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettuffrd" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettuu" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettu" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus1" />
@@ -551,7 +549,8 @@
     <MESSAGE value="Korjattu asiakasID, menee varaukseen -1 ,JH" />
     <MESSAGE value="Korjattu asiakasID, menee varaukseen ,JH" />
     <MESSAGE value="Varaus-nappula siirtaa seuraavaan nakymaan ,JH" />
-    <option name="LAST_COMMIT_MESSAGE" value="Varaus-nappula siirtaa seuraavaan nakymaan ,JH" />
+    <MESSAGE value="Palvelut-näkymä valmis :) ,JH" />
+    <option name="LAST_COMMIT_MESSAGE" value="Palvelut-näkymä valmis :) ,JH" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

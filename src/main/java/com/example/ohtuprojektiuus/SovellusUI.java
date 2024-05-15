@@ -449,6 +449,9 @@ public class SovellusUI extends Application {
     @FXML
     private Button siirry;
 
+    @FXML
+    TextArea laskunTiedot;
+
     public void siirryLaskuun(ActionEvent event9) throws IOException {
 
         int lisahinta = 0;
@@ -521,6 +524,17 @@ public class SovellusUI extends Application {
         stage4.setTitle("Lasku");
         stage4.setResizable(false);
         stage4.show();
+
+
+        laskunTiedot.appendText("Lasku: \n \n");
+
+        for (String item : TiedostoonKirjoitus.tuoListaTiedostosta()) {
+            laskunTiedot.appendText(item + "\n");
+        }
+
+        laskunTiedot.appendText("\n \n \n \n");
+        laskunTiedot.appendText("Yhteensä: " + (TiedostoonKirjoitus.palveluidenHinnatTiedostosta()));
+
     }
 }
 
