@@ -31,6 +31,21 @@ public class SovellusUI extends Application {
     @FXML
     private ChoiceBox<String> choiceBox;
 
+    @FXML
+    private CheckBox siivous;
+    @FXML
+    private CheckBox kokoustila;
+    @FXML
+    private CheckBox taukotila;
+    @FXML
+    private CheckBox suihkutilat;
+    @FXML
+    private CheckBox esteeton;
+    @FXML
+    private CheckBox pysakointi;
+    @FXML
+    private CheckBox catering;
+
 
     public static void main(String[] args) {
         launch(args);
