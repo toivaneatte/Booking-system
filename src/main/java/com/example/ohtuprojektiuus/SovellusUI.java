@@ -313,8 +313,6 @@ public class SovellusUI extends Application {
 
     public void varaaToimitilaNappi(ActionEvent eventVaraa) throws IOException {
 
-        Stage stage4 = (Stage) ((Node) eventVaraa.getSource()).getScene().getWindow();
-        Scene toimiTilaNakyma = new Scene(FXMLLoader.load(getClass().getResource("Palvelut.fxml")), 1280, 720);
 
         Integer toimipisteenId = Tietokanta.haeToimipisteet(String.valueOf(choiceBox.getValue()));
          Tietokanta.haeToimipisteet(choiceBox.getValue());
@@ -327,15 +325,19 @@ public class SovellusUI extends Application {
         Tietokanta.lisaaVaraus(Date.valueOf(kalenteri.getValue()), haku , toimipisteenId);
 
 
-        stage4.setScene(toimiTilaNakyma);
-
-        /**
-         * Otsikon asetus ja muita scenen toiminnallisuuksia
-         */
-        stage4.setTitle("Vuokratoimistot Oy");
-        stage4.setResizable(false);
-        stage4.show();
-
+//        Stage stage4 = (Stage) ((Node) eventVaraa.getSource()).getScene().getWindow();
+//        Scene toimiTilaNakyma = new Scene(FXMLLoader.load(getClass().getResource("Palvelut.fxml")), 1280, 720);
+//
+//
+//        stage4.setScene(toimiTilaNakyma);
+//
+//        /**
+//         * Otsikon asetus ja muita scenen toiminnallisuuksia
+//         */
+//        stage4.setTitle("Vuokratoimistot Oy");
+//        stage4.setResizable(false);
+//        stage4.show();
+//
     }
 
 
