@@ -4,6 +4,8 @@ import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.FileWriter;
 import java.io.IOException;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Scanner;
 
 public class TiedostoonKirjoitus {
@@ -36,6 +38,73 @@ public class TiedostoonKirjoitus {
             myReader.close();
         } catch (FileNotFoundException e) {
             System.out.println("An error occurred.");
+            e.printStackTrace();
+        }
+        return fileData;
+    }
+
+
+    public static void PalvelutTiedostoon(ArrayList<String> lista) {
+        try {
+            FileWriter myWriter = new FileWriter("ValitutPalvelut.txt");
+            for (String line : lista) {
+                myWriter.write(line + "\n");
+            }
+            myWriter.close();
+            System.out.println("Lista tallennettu onnistuneesti.");
+        } catch (IOException e) {
+            System.out.println("Virhe listaa tallentaessa.");
+            e.printStackTrace();
+        }
+    }
+
+
+
+    public static List<String> PalvelutTiedostosta() {
+        List<String> fileData = new ArrayList<>();
+        try {
+            File myObj = new File("ValitutPalvelut.txt");
+            Scanner myReader = new Scanner(myObj);
+            while (myReader.hasNextLine()) {
+                String data = myReader.nextLine();
+                fileData.add(data);
+            }
+            myReader.close();
+        } catch (FileNotFoundException e) {
+            System.out.println("Tiedostosta lukeminen ei onnistunut.");
+            e.printStackTrace();
+        }
+        return fileData;
+    }
+
+
+
+
+    public static void PalveluidenHinnatTiedostoon(String ID) {
+        try {
+            FileWriter myWriter = new FileWriter("PalveluidenHinta.txt");
+            myWriter.write(ID);
+            myWriter.close();
+            System.out.println("Tiedostoon kirjoitus onnistui.");
+        } catch (IOException e) {
+            System.out.println("Tiedostoon kirjoitus ei onnistunut.");
+            e.printStackTrace();
+        }
+    }
+
+
+
+    public static String palveluidenHinnatTiedostosta() {
+        String fileData = "";
+        try {
+            File myObj = new File("PalveluidenHinta.txt");
+            Scanner myReader = new Scanner(myObj);
+            if (myReader.hasNextLine()) {
+                fileData = myReader.nextLine();
+            }
+            myReader.close();
+        } catch (FileNotFoundException e) {
+            System.out.println("Tiedostosta lukeminen ei onnistunut.");
             e.printStackTrace();
         }
         return fileData;

@@ -47,6 +47,7 @@ public class SovellusUI extends Application {
     private CheckBox catering;
 
 
+
     public static void main(String[] args) {
         launch(args);
     }
@@ -441,13 +442,72 @@ public class SovellusUI extends Application {
     /**
      * Palveluiden nappi toiminnot
      */
-    @FXML
+
     /**
      * Palvelut näkymän nappi siirry, joka johtaa lasku näkymään
      */
-    private Button siirryLaskuun;
+    @FXML
+    private Button siirry;
 
     public void siirryLaskuun(ActionEvent event9) throws IOException {
+
+        int lisahinta = 0;
+        ArrayList<String> palveluLista = new ArrayList<String>();
+        if (siivous.isSelected()) {
+            lisahinta += 45;
+        } else {
+
+        }
+
+        if (kokoustila.isSelected()) {
+            lisahinta += 100;
+            palveluLista.add("Kokoustila 100€");
+        } else {
+
+        }
+
+        if (taukotila.isSelected()) {
+            lisahinta += 30;
+            palveluLista.add("Taukotila 30€");
+        } else {
+
+        }
+
+        if (suihkutilat.isSelected()) {
+            lisahinta += 20;
+            palveluLista.add("Suihkutilat 20€");
+        } else {
+
+        }
+
+        if (esteeton.isSelected()) {
+            lisahinta += 5;
+            palveluLista.add("Esteetön 5€");
+        } else {
+
+        }
+
+        if (pysakointi.isSelected()) {
+            lisahinta += 10;
+            palveluLista.add("Pysäköinti 10€");
+        } else {
+
+        }
+
+        if (catering.isSelected()) {
+            lisahinta += 150;
+            palveluLista.add("Catering 150€");
+        } else {
+
+        }
+        System.out.println(palveluLista);
+
+        TiedostoonKirjoitus.PalveluidenHinnatTiedostoon(String.valueOf(lisahinta));
+
+        TiedostoonKirjoitus.PalvelutTiedostoon(palveluLista);
+
+
+
         Stage stage4 = (Stage) ((Node) event9.getSource()).getScene().getWindow();
         Scene laskuNakyma = new Scene(FXMLLoader.load(getClass().getResource("Lasku.fxml")), 1280, 720);
         /**
