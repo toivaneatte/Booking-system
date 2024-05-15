@@ -4,10 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Textareaan nakyviin valitut tilat seka niiden hinnat  ,JH">
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Textareaan nakyviin valitut tilat seka niiden hinnat (oikein formatoitu)  ,JH">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PalveluidenHinta.txt" beforeDir="false" afterPath="$PROJECT_DIR$/PalveluidenHinta.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ValitutPalvelut.txt" beforeDir="false" afterPath="$PROJECT_DIR$/ValitutPalvelut.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -121,14 +119,7 @@
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
       <workItem from="1715801075638" duration="1709000" />
-      <workItem from="1715803107256" duration="8914000" />
-    </task>
-    <task id="LOCAL−00083" summary="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Julia ja Jenni tehnyt toimintoja su aamu">
-      <option name="closed" value="true" />
-      <created>1715504843596</created>
-      <option name="number" value="LOCAL−00083" />
-      <option name="presentableId" value="LOCAL−00083" />
-      <updated>1715504843597</updated>
+      <workItem from="1715803107256" duration="10449000" />
     </task>
     <task id="LOCAL−00084" summary="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Melkein kaikkien nappien toiminnallisuudet tehty sunnuntai aamuna.">
       <option name="closed" value="true" />
@@ -508,7 +499,15 @@
       <option name="project" value="LOCAL" />
       <updated>1715809338620</updated>
     </task>
-    <option name="localTasksCounter" value="132" />
+    <task id="LOCAL-00132" summary="Textareaan nakyviin valitut tilat seka niiden hinnat (oikein formatoitu)  ,JH">
+      <option name="closed" value="true" />
+      <created>1715812122679</created>
+      <option name="number" value="00132" />
+      <option name="presentableId" value="LOCAL-00132" />
+      <option name="project" value="LOCAL" />
+      <updated>1715812122679</updated>
+    </task>
+    <option name="localTasksCounter" value="133" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -526,7 +525,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus1" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus11" />
     <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Julia ja Jenni tehnyt toimintoja su aamu" />
     <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Melkein kaikkien nappien toiminnallisuudet tehty sunnuntai aamuna." />
@@ -551,7 +549,8 @@
     <MESSAGE value="Palvelut-näkymä valmis :) ,JH" />
     <MESSAGE value="Lasku-näkymän valmistelua ,JH" />
     <MESSAGE value="Textareaan nakyviin valitut tilat seka niiden hinnat  ,JH" />
-    <option name="LAST_COMMIT_MESSAGE" value="Textareaan nakyviin valitut tilat seka niiden hinnat  ,JH" />
+    <MESSAGE value="Textareaan nakyviin valitut tilat seka niiden hinnat (oikein formatoitu)  ,JH" />
+    <option name="LAST_COMMIT_MESSAGE" value="Textareaan nakyviin valitut tilat seka niiden hinnat (oikein formatoitu)  ,JH" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
