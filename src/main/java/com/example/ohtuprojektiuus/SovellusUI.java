@@ -25,6 +25,7 @@ import java.util.ArrayList;
 
 
 public class SovellusUI extends Application {
+
     private int kirjautunutID = -1;
 
 
@@ -64,6 +65,7 @@ public class SovellusUI extends Application {
         FXMLLoader fxmlLoader = new FXMLLoader(SovellusUI.class.getResource("Ohjain.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 1280, 720);
         primaryStage.setTitle("Vuokratoimistot Oy");
+        primaryStage.getIcons().add(new Image("file:src/main/resources/com/example/ohtuprojektiuus/Kuvat/icon.png"));
 
 
         primaryStage.setScene(scene);
