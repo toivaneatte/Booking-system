@@ -4,11 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Korjattu käyttäjän luominen. ps. jos scenen vaihto ei toimi, lisää rakennuksen choicebox. VH">
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_12_5_2024__19_53__Changes_.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_14_5_2024_23_52__Changes_.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_14_5_2024_23_52__Changes_.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_15_5_2024_0_43__Changes_.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_15_5_2024_0_43__Changes_.xml" afterDir="false" />
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="muokkasin asiakas luokkaa. JL">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Asiakas.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Asiakas.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -120,13 +118,6 @@
       <workItem from="1715363562833" duration="273000" />
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
-    </task>
-    <task id="LOCAL−00073" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettuffrd">
-      <option name="closed" value="true" />
-      <created>1715499901102</created>
-      <option name="number" value="LOCAL−00073" />
-      <option name="presentableId" value="LOCAL−00073" />
-      <updated>1715499901102</updated>
     </task>
     <task id="LOCAL−00074" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettu">
       <option name="closed" value="true" />
@@ -496,7 +487,15 @@
       <option name="presentableId" value="LOCAL−00121" />
       <updated>1715731974223</updated>
     </task>
-    <option name="localTasksCounter" value="122" />
+    <task id="LOCAL-00122" summary="muokkasin asiakas luokkaa. JL">
+      <option name="closed" value="true" />
+      <created>1715767834760</created>
+      <option name="number" value="00122" />
+      <option name="presentableId" value="LOCAL-00122" />
+      <option name="project" value="LOCAL" />
+      <updated>1715767834761</updated>
+    </task>
+    <option name="localTasksCounter" value="123" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -514,7 +513,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;kirjautumispainike" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettuff" />
@@ -539,7 +537,8 @@
     <MESSAGE value="Pikku muutoksia ja pari metodia:))) JL," />
     <MESSAGE value="Laitettu choiceBox hakemaan tiedot tietokannasta. VH" />
     <MESSAGE value="Korjattu käyttäjän luominen. ps. jos scenen vaihto ei toimi, lisää rakennuksen choicebox. VH" />
-    <option name="LAST_COMMIT_MESSAGE" value="Korjattu käyttäjän luominen. ps. jos scenen vaihto ei toimi, lisää rakennuksen choicebox. VH" />
+    <MESSAGE value="muokkasin asiakas luokkaa. JL" />
+    <option name="LAST_COMMIT_MESSAGE" value="muokkasin asiakas luokkaa. JL" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
