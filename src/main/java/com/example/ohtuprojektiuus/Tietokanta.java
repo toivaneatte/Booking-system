@@ -1,7 +1,7 @@
 package com.example.ohtuprojektiuus;
 
 import javafx.scene.control.ChoiceBox;
-import javafx.scene.control.ListView;
+import org.controlsfx.control.tableview2.filter.filtereditor.SouthFilter;
 
 import java.sql.*;
 import java.util.ArrayList;
@@ -171,30 +171,25 @@ public class Tietokanta {
      * Varauksen tiedot
      *
      * @param varattu_pvm       Varauksen pvm
-     * @param varattu_loppu_pvm Milloin varaus loppuu.
      * @param asiakas_ID        Asiakkaan ID joka teki varauksen
-     * @param lasku_ID          Varauksesta tuleva lasku
      * @param toimipiste_ID     Toimipiste joka varataan.
      */
-    public static void lisaaVaraus(Date varattu_pvm, Date varattu_loppu_pvm, int asiakas_ID,
-                                   int lasku_ID, int toimipiste_ID) {
+    public static void lisaaVaraus(Date varattu_pvm, int asiakas_ID, int toimipiste_ID) {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
         String salasana = "Moimoi1212";
 
         // SQL-kysely varauksen lisäämiseksi
-        String sql = "INSERT INTO Varaus (varattu_pvm, varattu_loppu_pvm, asiakas_ID, lasku_ID, toimipiste_ID) VALUES (?, ?, ?, ?, ?)";
+        String sql = "INSERT INTO Varaus (varattu_pvm, asiakas_ID, toimipiste_ID) VALUES (?, ?, ?)";
 
         try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
              PreparedStatement valmisteltuLause = yhteys.prepareStatement(sql)) {
 
             // Asetetaan parametrit kyselyyn
             valmisteltuLause.setDate(1, varattu_pvm);
-            valmisteltuLause.setDate(2, varattu_loppu_pvm);
-            valmisteltuLause.setInt(3, asiakas_ID);
-            valmisteltuLause.setInt(4, lasku_ID);
-            valmisteltuLause.setInt(5, toimipiste_ID);
+            valmisteltuLause.setInt(2, asiakas_ID);
+            valmisteltuLause.setInt(3, toimipiste_ID);
 
             // Suoritetaan kysely
             valmisteltuLause.executeUpdate();
@@ -281,42 +276,32 @@ public class Tietokanta {
     }
 
     // Metodi toimipisteiden hakemiseksi
-    public static void haeToimipisteet() {
-        // Tietokannan tiedot
+    public static Integer haeToimipisteet(String nimi) {
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
         String salasana = "Moimoi1212";
 
-        // SQL-kysely toimipisteiden hakemiseksi
-        String sql = "SELECT * FROM Toimipiste";
+        String sql = "SELECT toimipiste_ID FROM toimipiste WHERE nimi = ?";
+        Integer toimipisteenId = null;
 
         try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
-             Statement lause = yhteys.createStatement();
-             ResultSet tulokset = lause.executeQuery(sql)) {
+             PreparedStatement pst = yhteys.prepareStatement(sql)) {
 
-            // Käydään läpi jokainen tulos
-            while (tulokset.next()) {
-                int id = tulokset.getInt("toimipiste_ID");
-                String nimi = tulokset.getString("nimi");
-                String osoite = tulokset.getString("osoite");
-                String postinro = tulokset.getString("postinro");
-                String postitoimipaikka = tulokset.getString("postitoimipaikka");
-                String puhelin = tulokset.getString("puhelin");
+            pst.setString(1, nimi);
 
-                // Voit tehdä haluamasi toimenpiteet tietojen kanssa tässä
-                System.out.println("Toimipiste ID: " + id);
-                System.out.println("Nimi: " + nimi);
-                System.out.println("Osoite: " + osoite);
-                System.out.println("Postinumero: " + postinro);
-                System.out.println("Postitoimipaikka: " + postitoimipaikka);
-                System.out.println("Puhelinnumero: " + puhelin);
-                System.out.println();
+            try (ResultSet tulokset = pst.executeQuery()) {
+                if (tulokset.next()) {
+                    toimipisteenId = tulokset.getInt("toimipiste_ID");
+                }
             }
-
         } catch (SQLException e) {
             System.out.println("Tietokantavirhe: " + e.getMessage());
         }
+
+        return toimipisteenId;
     }
+
+
     // Lataa toimitilat tietokannasta choice boxiin
     public static void lataaToimitilat(ChoiceBox<String> choiceBox) {
         // Tietokannan tiedot
@@ -573,6 +558,7 @@ public class Tietokanta {
 //        int toimipiste_ID = 1; // Toimipisteen ID
 //        lisaaVaraus(varattu_pvm, varattu_loppu_pvm, asiakas_ID, lasku_ID, toimipiste_ID);
 //        haeVaraus(1);
+
 
 
 
