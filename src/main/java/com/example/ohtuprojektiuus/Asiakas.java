@@ -19,11 +19,11 @@ public class Asiakas {
     /**
      * Asiakkaan puhelin_nro
      */
-    public int puhelin_nro;
+    public String puhelin_nro;
     /**
      * Asiakkaan postinro
      */
-    public int postinro;
+    public String postinro;
     /**
      * Postitoimipaikka
      */
@@ -53,14 +53,14 @@ public class Asiakas {
      * Haetaan asiakkaan puhelin_nro.
      * @return asiakkaan puhelin_nro.
      */
-    public int getPuhelin_nro() {
+    public String getPuhelin_nro() {
         return puhelin_nro;
     }
     /**
      * Haetaan asiakkaan postinro
      * @return palauttaaa asiakkaan postinro
      */
-    public int getPostinro() {
+    public String getPostinro() {
         return postinro;
     }
     /**
@@ -99,14 +99,14 @@ public class Asiakas {
      * Asiakkaalle asetetaan puhelin_nro
      * @param puhelin_nro asetettu puhelin_nro
      */
-    public void setPuhelin_nro(int puhelin_nro) {
+    public void setPuhelin_nro(String puhelin_nro) {
         this.puhelin_nro = puhelin_nro;
     }
     /**
      * Asetetaan postinro
      * @param postinro asetettu postinro
      */
-    public void setPostinro(int postinro) {
+    public void setPostinro(String postinro) {
         this.postinro = postinro;
     }
     /**
