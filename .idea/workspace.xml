@@ -4,11 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Miks taa antaa vaa -1 ,JH">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/KirjautunutToken.txt" beforeDir="false" afterPath="$PROJECT_DIR$/KirjautunutToken.txt" afterDir="false" />
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Korjattu asiakasID, menee varaukseen ,JH">
       <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/TiedostoonKirjoitus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/TiedostoonKirjoitus.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -120,13 +117,6 @@
       <workItem from="1715363562833" duration="273000" />
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
-    </task>
-    <task id="LOCAL−00076" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettuu">
-      <option name="closed" value="true" />
-      <created>1715500518772</created>
-      <option name="number" value="LOCAL−00076" />
-      <option name="presentableId" value="LOCAL−00076" />
-      <updated>1715500518772</updated>
     </task>
     <task id="LOCAL−00077" summary="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettu">
       <option name="closed" value="true" />
@@ -499,7 +489,15 @@
       <option name="project" value="LOCAL" />
       <updated>1715796866712</updated>
     </task>
-    <option name="localTasksCounter" value="125" />
+    <task id="LOCAL-00125" summary="Miks taa antaa vaa -1 ,JH">
+      <option name="closed" value="true" />
+      <created>1715798207947</created>
+      <option name="number" value="00125" />
+      <option name="presentableId" value="LOCAL-00125" />
+      <option name="project" value="LOCAL" />
+      <updated>1715798207947</updated>
+    </task>
+    <option name="localTasksCounter" value="126" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -517,8 +515,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;kirjautumispainike" />
-    <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettuff" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettuffrd" />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotettuu" />
@@ -542,7 +538,9 @@
     <MESSAGE value="Laitettu choiceBox hakemaan tiedot tietokannasta. VH" />
     <MESSAGE value="Korjattu käyttäjän luominen. ps. jos scenen vaihto ei toimi, lisää rakennuksen choicebox. VH" />
     <MESSAGE value="Miks taa antaa vaa -1 ,JH" />
-    <option name="LAST_COMMIT_MESSAGE" value="Miks taa antaa vaa -1 ,JH" />
+    <MESSAGE value="Korjattu asiakasID, menee varaukseen -1 ,JH" />
+    <MESSAGE value="Korjattu asiakasID, menee varaukseen ,JH" />
+    <option name="LAST_COMMIT_MESSAGE" value="Korjattu asiakasID, menee varaukseen ,JH" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

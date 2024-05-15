@@ -311,9 +311,10 @@ public class SovellusUI extends Application {
         return kirjautunutID;
     }
 
-    public void varaaToimitilaNappi(ActionEvent eventVaraa) {
+    public void varaaToimitilaNappi(ActionEvent eventVaraa) throws IOException {
 
-
+        Stage stage4 = (Stage) ((Node) eventVaraa.getSource()).getScene().getWindow();
+        Scene toimiTilaNakyma = new Scene(FXMLLoader.load(getClass().getResource("Palvelut.fxml")), 1280, 720);
 
         Integer toimipisteenId = Tietokanta.haeToimipisteet(String.valueOf(choiceBox.getValue()));
          Tietokanta.haeToimipisteet(choiceBox.getValue());
@@ -324,6 +325,16 @@ public class SovellusUI extends Application {
         //Alla on komento millä lisää laskutukseen, mutta kirjautunutID ei päivity oikeaksi vielä eli korjaa se ensimmäisenä kts. rivi 172
         //UPDATE: tohon kirjautunutID tilalle tarvii saada ilmeisesti se foreign key tai jotain emt oon aika väsyny atm, mutta suorita ja koita tehä varaus ja kato toi mitä tietokantavirhe sanoo konsolissa.
         Tietokanta.lisaaVaraus(Date.valueOf(kalenteri.getValue()), haku , toimipisteenId);
+
+
+        stage4.setScene(toimiTilaNakyma);
+
+        /**
+         * Otsikon asetus ja muita scenen toiminnallisuuksia
+         */
+        stage4.setTitle("Vuokratoimistot Oy");
+        stage4.setResizable(false);
+        stage4.show();
 
     }
 
