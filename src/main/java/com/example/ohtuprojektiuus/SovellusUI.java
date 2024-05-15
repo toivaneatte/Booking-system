@@ -24,7 +24,7 @@ import java.util.ArrayList;
 public class SovellusUI extends Application {
 
     @FXML
-    public ListView<String> toimipisteLV;
+    private Button uusiKayttajaPainike;
     @FXML
     private ChoiceBox<String> choiceBox;
 
@@ -94,8 +94,7 @@ public class SovellusUI extends Application {
 
     @FXML
     private AnchorPane alkuNakyma;
-    @FXML
-    private Button uusiKayttajaPainike;
+
 
 
     @FXML
@@ -153,6 +152,7 @@ public class SovellusUI extends Application {
 
     @FXML
     public TextField tfKayttaja;
+
 
     int kirjautunutID = 0;
 
@@ -245,6 +245,7 @@ public class SovellusUI extends Application {
 
 
 
+
     // Peruuttaminen uusikayttaja ikkunassa
     /**
      * Uusi-käyttäjä ikkunassa olevan peruuta napin toiminnallisuus, joka johtaa ohjain näkymään
@@ -276,6 +277,7 @@ public class SovellusUI extends Application {
 
     @FXML
     public Button varaa;
+
 
     public void varaaToimitilaNappi(ActionEvent eventVaraa) {
         System.out.println(choiceBox.getItems());

@@ -55,6 +55,7 @@
          <font>
             <Font size="14.0" />
          </font></Label>
+      <ChoiceBox fx:id="choiceBox" layoutX="618.0" layoutY="77.0" prefHeight="6.0" prefWidth="0.0" />
       <ImageView fitHeight="111.0" fitWidth="280.0" layoutX="520.0" layoutY="34.0" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@Kuvat/talo.png" />
