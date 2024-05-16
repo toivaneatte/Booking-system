@@ -58,7 +58,8 @@ public class SovellusUI extends Application {
     @FXML
     private CheckBox catering;
 
-
+    @FXML
+    private ListView asiakasTiedot;
 
     public static void main(String[] args) {
         launch(args);
@@ -114,6 +115,9 @@ public class SovellusUI extends Application {
 //        lStage.show();
 
     }
+    public void initializeListView() {
+        asiakasTiedot.setItems(Tietokanta.haeAsiakkaat());
+    }
 
     public void initializeChoiceBox() {
         Tietokanta.lataaToimitilat(choiceBox);
@@ -145,6 +149,7 @@ public class SovellusUI extends Application {
         public void initialize () {
             initializeChoiceBox();
             initializeTextArea();
+            initializeListView();
             System.out.println("toimisko");
         }
 
@@ -573,6 +578,7 @@ public class SovellusUI extends Application {
 @FXML
     private Button siirryAsiakasTietoihin;
     public void siirryAsiakas(ActionEvent event9) throws IOException {
+        Tietokanta.haeAsiakkaat();
         Stage stage5 = (Stage) ((Node) event9.getSource()).getScene().getWindow();
         Scene tietoNakyma = new Scene(FXMLLoader.load(getClass().getResource("Asiakastiedot.fxml")), 1280, 720);
         /**
@@ -616,7 +622,7 @@ public class SovellusUI extends Application {
             Stage popupStage = new Stage();
             popupStage.setTitle("Sähköpostilasku");
 
-            Label laskuSahkoPostiin = new Label("Lasku lähetetty Sähköpostiin");
+            Label laskuSahkoPostiin = new Label("Lasku lähetetty sähköpostiin");
             laskuSahkoPostiin.setStyle("-fx-font-size: 14;");
 
 
@@ -685,8 +691,12 @@ public class SovellusUI extends Application {
 
             // Show the popup
             popupStage.showAndWait();
+
+
         }
-    }
+
+
+}
 
 
 

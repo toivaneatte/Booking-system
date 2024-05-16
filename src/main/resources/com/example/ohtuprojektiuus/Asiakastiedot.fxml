@@ -13,7 +13,7 @@
          </font>
       </Button>
        <TextArea fx:id="laskunTiedot" editable="false" layoutX="10.0" layoutY="14.0" prefHeight="445.0" prefWidth="823.0" visible="false" />
-       <ListView layoutX="510.0" layoutY="79.0" prefHeight="402.0" prefWidth="315.0" />
+       <ListView fx:id="asiakasTiedot" layoutX="510.0" layoutY="79.0" prefHeight="402.0" prefWidth="315.0" />
       <Button fx:id="palaaAlkuNayttoon" layoutX="614.0" layoutY="559.0" mnemonicParsing="false" prefHeight="52.0" prefWidth="107.0" text="Palaa" onAction="#palaAlkuun">
          <font>
             <Font size="14.0" />
