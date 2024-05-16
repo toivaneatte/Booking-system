@@ -621,11 +621,11 @@ public class SovellusUI extends Application {
 
             Button suljePopup = new Button("Sulje");
 
-            VBox layout = new VBox(10);
-            layout.getChildren().addAll(laskuSahkoPostiin, suljePopup);
-            layout.setAlignment(Pos.CENTER);
+            VBox spPopup = new VBox(10);
+            spPopup.getChildren().addAll(laskuSahkoPostiin, suljePopup);
+            spPopup.setAlignment(Pos.CENTER);
 
-            Scene scene = new Scene(layout);
+            Scene scene = new Scene(spPopup);
             popupStage.setScene(scene);
 
             // Show the popup
