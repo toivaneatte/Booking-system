@@ -47,6 +47,6 @@
          </font>
       </Button>
       <VBox prefHeight="200.0" prefWidth="100.0" />
-      <VBox fx:id="spPopup" layoutX="444.0" layoutY="187.0" prefHeight="166.0" prefWidth="341.0" />
+      <VBox fx:id="spPopup" layoutX="393.0" layoutY="159.0" prefHeight="300.0" prefWidth="566.0" />
    </children>
 </AnchorPane>

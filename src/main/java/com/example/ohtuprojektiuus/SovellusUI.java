@@ -625,7 +625,7 @@ public class SovellusUI extends Application {
             spPopup.getChildren().addAll(laskuSahkoPostiin, suljePopup);
             spPopup.setAlignment(Pos.CENTER);
 
-            Scene scene = new Scene(spPopup);
+            Scene scene = new Scene(spPopup,400,200);
             popupStage.setScene(scene);
 
             // Show the popup
