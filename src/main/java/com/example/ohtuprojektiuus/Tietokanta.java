@@ -628,6 +628,68 @@ public class Tietokanta extends Asiakas {
 
     // Haetaan asiakasID käyttäjätunnuksen ja salasanan perusteella
 
+    public static ObservableList<String> haeVarausPvm(int tokeni) {
+        ArrayList<String> varausPaivat = new ArrayList<>();
+
+        // Tietokannan tiedot
+        String url = "jdbc:mysql://localhost:3306/ohtu";
+        String käyttäjä = "root";
+        String salasana = "nukahelmi";
+
+        // SQL-kysely asiakkaan tietojen hakemiseksi asiakas_ID:n perusteella
+        String sql = "SELECT * FROM varaus WHERE asiakas_id = ?;";
+
+        try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
+             PreparedStatement valmisteltuLause = yhteys.prepareStatement(sql)) {
+
+            valmisteltuLause.setInt(1, tokeni);
+
+            try (ResultSet tulos = valmisteltuLause.executeQuery()) {
+                while (tulos.next()) {
+                    varausPaivat.add(tulos.getString("varattu_pvm"));
+                }
+            }
+
+        } catch (SQLException e) {
+            System.out.println("Tietokantavirhe: " + e.getMessage());
+        }
+
+        ObservableList<String> observableVarausPaivat = FXCollections.observableArrayList(varausPaivat);
+        return observableVarausPaivat;
+    }
+
+
+
+public static ObservableList<String> haeVarausToimitila(int tokeni) {
+    ArrayList<String> varausTilat = new ArrayList<>();
+
+    // Tietokannan tiedot
+    String url = "jdbc:mysql://localhost:3306/ohtu";
+    String käyttäjä = "root";
+    String salasana = "nukahelmi";
+
+    // SQL-kysely asiakkaan tietojen hakemiseksi asiakas_ID:n perusteella
+    String sql = "SELECT * FROM varaus WHERE asiakas_id = ?;";
+
+    try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
+         PreparedStatement valmisteltuLause = yhteys.prepareStatement(sql)) {
+
+        valmisteltuLause.setInt(1, tokeni);
+
+        try (ResultSet tulos = valmisteltuLause.executeQuery()) {
+            while (tulos.next()) {
+                varausTilat.add(tulos.getString("toimipiste_ID"));
+            }
+        }
+
+    } catch (SQLException e) {
+        System.out.println("Tietokantavirhe: " + e.getMessage());
+    }
+
+    ObservableList<String> observableVarausTilat = FXCollections.observableArrayList(varausTilat);
+    return observableVarausTilat;
+}
+
 
 
     public static void main(String[] args) {

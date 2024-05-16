@@ -9,6 +9,8 @@
    <children>
       <ListView fx:id="asiakasTiedot" layoutX="121.0" layoutY="203.0" prefHeight="200.0" prefWidth="200.0" visible="false"/>
       <Label layoutX="1116.0" layoutY="685.0" prefHeight="17.0" prefWidth="92.0" text="Versio @ 1.0.1" />
+      <ListView fx:id="lwToimitila" layoutX="148.0" layoutY="168.0" prefHeight="217.0" prefWidth="315.0" visible="false" />
+      <ListView fx:id="lwPvm" layoutX="484.0" layoutY="168.0" prefHeight="217.0" prefWidth="315.0" visible="false"/>
 
       <TextArea fx:id="laskunTiedot" layoutX="10.0" layoutY="14.0" prefHeight="445.0" prefWidth="823.0" editable="false" visible="false" />
 

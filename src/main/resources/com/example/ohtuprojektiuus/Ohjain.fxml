@@ -7,6 +7,8 @@
 
 <AnchorPane fx:id="alkuNakyma" prefHeight="705.0" prefWidth="1208.0" style="-fx-background-color: c3c3c3;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
    <children>
+      <ListView fx:id="lwToimitila" layoutX="148.0" layoutY="168.0" prefHeight="217.0" prefWidth="315.0" visible="false" />
+      <ListView fx:id="lwPvm" layoutX="484.0" layoutY="168.0" prefHeight="217.0" prefWidth="315.0" visible="false"/>
       <Label layoutX="1116.0" layoutY="685.0" prefHeight="17.0" prefWidth="92.0" text="Versio @ 1.0.1" />
 
       <Label layoutX="315.0" layoutY="64.0" prefHeight="93.0" prefWidth="626.0" text="Vuokratoimistot Oy">

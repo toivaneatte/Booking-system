@@ -64,6 +64,11 @@ public class SovellusUI extends Application {
     private CheckBox catering;
     @FXML
     private Button poistaAsiakas;
+    @FXML
+    private ListView lwPvm;
+    @FXML
+    private ListView lwToimitila;
+
 
 
     public static void main(String[] args) {
@@ -125,8 +130,52 @@ public class SovellusUI extends Application {
         int tokeni = Integer.parseInt(TiedostoonKirjoitus.tiedostostaLukeminen());
         ObservableList<String> asiakkaanTiedot = Tietokanta.haeAsiakkaat(tokeni);
         asiakasTiedot.setItems(asiakkaanTiedot);
-       // asiakasTiedot.setItems(asiakkaat);
+        // asiakasTiedot.setItems(asiakkaat);
+    }
+    public void initializepvmListView() {
+         int PVMtoken = Integer.parseInt(TiedostoonKirjoitus.tiedostostaLukeminen());
+            ObservableList<String> varauspvm = Tietokanta.haeVarausPvm(PVMtoken);
+            lwPvm.setItems(varauspvm);
+        System.out.println(varauspvm + "varauspvm");
+        }
 
+        public void initializevarausListView() {
+        int varausToken = Integer.parseInt(TiedostoonKirjoitus.tiedostostaLukeminen());
+            ObservableList<String> tuotuLista = Tietokanta.haeVarausToimitila(varausToken);
+            System.out.println(tuotuLista + "tuotulista");
+            ObservableList<String> varatutToimistot = FXCollections.observableArrayList();
+
+            for (String item : tuotuLista) {
+                try {
+                    int number = Integer.parseInt(item);
+
+
+                    String oikeaTila ="";
+
+                    if (number == 1) {
+                        oikeaTila = "Tiedepuisto 1 A 3";
+                    } else if (number == 2) {
+                        oikeaTila = "Tiedepuisto 1 A 4";
+                    } else if (number == 3) {
+                        oikeaTila = "Tiedepuisto 2 A 6";
+                    } else if (number == 4) {
+                        oikeaTila = "Tiedepuisto 2 A 8";
+                    } else if (number == 5) {
+                        oikeaTila = "Merimiehenkatu 6";
+                    } else if (number == 6) {
+                        oikeaTila = "Sepänkatu 4";
+                    } else {
+                    }
+
+                    varatutToimistot.add(oikeaTila);
+                } catch (NumberFormatException e) {
+                }
+                System.out.println(varatutToimistot + "toimistot");
+        }
+
+            lwToimitila.setItems(varatutToimistot);
+
+        }
 
 //        ObservableList<Asiakas> asiakkaat = Tietokanta.haeAsiakkaat();
 //
@@ -138,7 +187,7 @@ public class SovellusUI extends Application {
 //            }
 //
 //            asiakasTiedot.setItems(asiakasInfoList);
-        }
+
 
     public void initializeChoiceBox() {
         Tietokanta.lataaToimitilat(choiceBox);
@@ -171,6 +220,8 @@ public class SovellusUI extends Application {
             initializeChoiceBox();
             initializeTextArea();
             initializeListView();
+            initializepvmListView();
+            initializevarausListView();
             System.out.println("toimisko");
         }
 
@@ -740,7 +791,6 @@ private Button paluuVaraukseen;
     public void paluuVaraus(ActionEvent event11) throws IOException {
 
         int poistettavaID = Integer.valueOf(TiedostoonKirjoitus.tiedostostaLukeminen());
-        Tietokanta.poistaKayttaja(poistettavaID);
         Stage stage7 = (Stage) ((Node) event11.getSource()).getScene().getWindow();
         Scene alkuNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
         /**
@@ -762,7 +812,6 @@ private Button paluuVaraukseen;
     public void varaustenTarkistus(ActionEvent event11) throws IOException {
 
         int poistettavaID = Integer.valueOf(TiedostoonKirjoitus.tiedostostaLukeminen());
-        Tietokanta.poistaKayttaja(poistettavaID);
         Stage stage7 = (Stage) ((Node) event11.getSource()).getScene().getWindow();
         Scene alkuNakyma = new Scene(FXMLLoader.load(getClass().getResource("AsiakkaanVaraukset.fxml")), 1280, 720);
         /**

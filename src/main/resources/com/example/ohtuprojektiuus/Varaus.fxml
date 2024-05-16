@@ -9,6 +9,8 @@
 
     <ListView fx:id="asiakasTiedot" layoutX="121.0" layoutY="203.0" prefHeight="200.0" prefWidth="200.0" visible="false" />
     <TextArea fx:id="laskunTiedot" editable="false" layoutX="10.0" layoutY="14.0" prefHeight="445.0" prefWidth="823.0" visible="false" />
+    <ListView fx:id="lwToimitila" layoutX="148.0" layoutY="168.0" prefHeight="217.0" prefWidth="315.0" visible="false" />
+    <ListView fx:id="lwPvm" layoutX="484.0" layoutY="168.0" prefHeight="217.0" prefWidth="315.0" visible="false"/>
     <ChoiceBox fx:id="choiceBox" layoutX="50.0" layoutY="76.0" prefHeight="25.0" prefWidth="387.0">
     </ChoiceBox>
 

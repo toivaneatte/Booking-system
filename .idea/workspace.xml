@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="metodia tehty JL">
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Kayttajan varauksiin paasee, JH">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/KirjautunutToken.txt" beforeDir="false" afterPath="$PROJECT_DIR$/KirjautunutToken.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PalveluidenHinta.txt" beforeDir="false" afterPath="$PROJECT_DIR$/PalveluidenHinta.txt" afterDir="false" />
@@ -13,7 +13,10 @@
       <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Tietokanta.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Tietokanta.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Asiakastiedot.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Asiakastiedot.fxml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/AsiakkaanVaraukset.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/AsiakkaanVaraukset.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Lasku.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Lasku.fxml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Ohjain.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Ohjain.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Palvelut.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Palvelut.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/UusiKayttaja.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/UusiKayttaja.fxml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Varaus.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Varaus.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -128,14 +131,6 @@
       <workItem from="1715368882503" duration="1011000" />
       <workItem from="1715801075638" duration="1709000" />
       <workItem from="1715803107256" duration="26606000" />
-    </task>
-    <task id="LOCAL-00096" summary="Varaus luokkaa kokeiltu korjata JL.">
-      <option name="closed" value="true" />
-      <created>1715536690462</created>
-      <option name="number" value="00096" />
-      <option name="presentableId" value="LOCAL-00096" />
-      <option name="project" value="LOCAL" />
-      <updated>1715536690462</updated>
     </task>
     <task id="LOCAL-00097" summary="Varaus luokka temppuilee koitan korjata. JL">
       <option name="closed" value="true" />
@@ -518,7 +513,15 @@
       <option name="project" value="LOCAL" />
       <updated>1715890597418</updated>
     </task>
-    <option name="localTasksCounter" value="145" />
+    <task id="LOCAL-00145" summary="Kayttajan varauksiin paasee, JH">
+      <option name="closed" value="true" />
+      <created>1715892673604</created>
+      <option name="number" value="00145" />
+      <option name="presentableId" value="LOCAL-00145" />
+      <option name="project" value="LOCAL" />
+      <updated>1715892673604</updated>
+    </task>
+    <option name="localTasksCounter" value="146" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -536,7 +539,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Varaus luokkaa kokeiltu korjata JL." />
     <MESSAGE value="Varaus luokka temppuilee koitan korjata. JL" />
     <MESSAGE value="Varaus luokka temppuilee edelleen, koitan korjata. JL" />
     <MESSAGE value="Tietokantaan lisätty kaikille oliot, en tiedä tarvitseeko mutta nyt on. JL" />
@@ -561,7 +563,8 @@
     <MESSAGE value="ohjainta muokattu JL" />
     <MESSAGE value="Tämän hetken toimiva versio, JH" />
     <MESSAGE value="metodia tehty JL" />
-    <option name="LAST_COMMIT_MESSAGE" value="metodia tehty JL" />
+    <MESSAGE value="Kayttajan varauksiin paasee, JH" />
+    <option name="LAST_COMMIT_MESSAGE" value="Kayttajan varauksiin paasee, JH" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

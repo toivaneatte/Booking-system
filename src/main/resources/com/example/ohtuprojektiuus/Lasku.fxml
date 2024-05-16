@@ -45,7 +45,8 @@
       <Line endX="230.0" layoutX="212.0" layoutY="350.0" startX="-100.0" />
       <Line endX="230.0" layoutX="207.0" layoutY="150.0" startX="-100.0" />
 
-
+      <ListView fx:id="lwToimitila" layoutX="148.0" layoutY="168.0" prefHeight="217.0" prefWidth="315.0" visible="false" />
+      <ListView fx:id="lwPvm" layoutX="484.0" layoutY="168.0" prefHeight="217.0" prefWidth="315.0" visible="false"/>
       <TextArea fx:id="laskunTiedot" editable="false" layoutX="214.0" layoutY="359.0" prefHeight="220.0" prefWidth="225.0" />
       <ListView fx:id="asiakasTiedot" layoutX="214.0" layoutY="157.0" prefHeight="148.0" prefWidth="225.0" visible="true" />
 
