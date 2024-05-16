@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Varaukset nakyviin AsiakkaanVaraukset-nakymaan, JH">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" afterDir="false" />
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Kayttajan varauksiin paasee, JH">
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Tietokanta.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/Tietokanta.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -120,6 +119,14 @@
       <workItem from="1715368882503" duration="1011000" />
       <workItem from="1715801075638" duration="1709000" />
       <workItem from="1715803107256" duration="26606000" />
+    </task>
+    <task id="LOCAL-00097" summary="Varaus luokka temppuilee koitan korjata. JL">
+      <option name="closed" value="true" />
+      <created>1715536854573</created>
+      <option name="number" value="00097" />
+      <option name="presentableId" value="LOCAL-00097" />
+      <option name="project" value="LOCAL" />
+      <updated>1715536854573</updated>
     </task>
     <task id="LOCAL-00098" summary="Varaus luokka temppuilee koitan korjata. JL">
       <option name="closed" value="true" />
@@ -502,15 +509,7 @@
       <option name="project" value="LOCAL" />
       <updated>1715892673604</updated>
     </task>
-    <task id="LOCAL-00146" summary="Varaukset nakyviin AsiakkaanVaraukset-nakymaan, JH">
-      <option name="closed" value="true" />
-      <created>1715895137427</created>
-      <option name="number" value="00146" />
-      <option name="presentableId" value="LOCAL-00146" />
-      <option name="project" value="LOCAL" />
-      <updated>1715895137427</updated>
-    </task>
-    <option name="localTasksCounter" value="147" />
+    <option name="localTasksCounter" value="146" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -528,6 +527,7 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
+    <MESSAGE value="Varaus luokka temppuilee koitan korjata. JL" />
     <MESSAGE value="Varaus luokka temppuilee edelleen, koitan korjata. JL" />
     <MESSAGE value="Tietokantaan lisätty kaikille oliot, en tiedä tarvitseeko mutta nyt on. JL" />
     <MESSAGE value="Palvelu skaalattu uusiksi JL." />
@@ -552,8 +552,7 @@
     <MESSAGE value="Tämän hetken toimiva versio, JH" />
     <MESSAGE value="metodia tehty JL" />
     <MESSAGE value="Kayttajan varauksiin paasee, JH" />
-    <MESSAGE value="Varaukset nakyviin AsiakkaanVaraukset-nakymaan, JH" />
-    <option name="LAST_COMMIT_MESSAGE" value="Varaukset nakyviin AsiakkaanVaraukset-nakymaan, JH" />
+    <option name="LAST_COMMIT_MESSAGE" value="Kayttajan varauksiin paasee, JH" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

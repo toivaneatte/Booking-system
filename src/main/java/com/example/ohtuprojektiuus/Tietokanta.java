@@ -29,7 +29,7 @@ public class Tietokanta extends Asiakas {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely asiakkaan lisäämiseksi
         String sql = "INSERT INTO asiakas (nimi, osoite, email, puhelin_nro, postinro, postitoimipaikka, password)" +
@@ -59,10 +59,9 @@ public class Tietokanta extends Asiakas {
     }
 
     /**
-     * Tällä pystytään katsomaan tietokantaan lisätyt asiakkaat, niin ettei tarvitse pomppia
-     * MYSQL ja intellij välillä.
+     * Tämä metodi hakee asiakkaat tietokannasta.
      *
-     * @return
+     * @return palauttaa listam asiakkaista.
      */
 
     public static ObservableList<String> haeAsiakkaat(int tokeni) {
@@ -71,7 +70,7 @@ public class Tietokanta extends Asiakas {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely asiakkaan tietojen hakemiseksi asiakas_ID:n perusteella
         String sql = "SELECT * FROM asiakas WHERE asiakas_ID = ?";
@@ -104,98 +103,23 @@ public class Tietokanta extends Asiakas {
     }
 
 
-
-
-
-//    public static List<String> haeAsiakkaat(int asiakasID) {
-//        List<String> asiakasTiedot = new ArrayList<>();
-//
-//        // Tietokannan tiedot
-//        String url = "jdbc:mysql://localhost:3306/ohtu";
-//        String käyttäjä = "root";
-//        String salasana = "nukahelmi";
-//
-//        // SQL-kysely asiakkaan tietojen hakemiseksi asiakas_ID:n perusteella
-//        String sql = "SELECT * FROM asiakas WHERE asiakas_ID = ?";
-//
-//        try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
-//             PreparedStatement valmisteltuLause = yhteys.prepareStatement(sql)) {
-//
-//            // Asetetaan parametri kyselyyn
-//            valmisteltuLause.setInt(1, asiakasID);
-//
-//            // Suoritetaan kysely ja käsitellään tulokset
-//            try (ResultSet tulos = valmisteltuLause.executeQuery()) {
-//                if (tulos.next()) {
-//                    asiakasTiedot.add(tulos.getString("nimi"));
-//                    asiakasTiedot.add(tulos.getString("osoite"));
-//                    asiakasTiedot.add(tulos.getString("email"));
-//                    asiakasTiedot.add(tulos.getString("puhelin_nro"));
-//                    asiakasTiedot.add(tulos.getString("postinro"));
-//                    asiakasTiedot.add(tulos.getString("postitoimipaikka"));
-//                }
-//            }
-//
-//        } catch (SQLException e) {
-//            System.out.println("Tietokantavirhe: " + e.getMessage());
-//        }
-//        ObservableList<Asiakas> observableAsiakkaat = FXCollections.observableArrayList(asiakasTiedot);
-//        return asiakasTiedot; // Palautetaan asiakastiedot listana
-//    }
-
-
-
-//    public static ObservableList<Asiakas> haeAsiakkaat(String token) {
-//        ObservableList<Asiakas> asiakkaat = FXCollections.observableArrayList();
-//
-//        // Tietokannan tiedot
-//        String url = "jdbc:mysql://localhost:3306/ohtu";
-//        String käyttäjä = "root";
-//        String salasana = "nukahelmi";
-//
-//        // SQL-kysely asiakkaiden hakemiseksi
-//        String sql = "SELECT * FROM asiakas where asiakas_id = ?";
-//
-//        try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
-//             Statement lause = yhteys.createStatement();
-//             ResultSet tulos = lause.executeQuery(sql)) {
-//
-//            // Käydään läpi jokainen asiakas ja lisätään tiedot listaan
-//            while (tulos.next()) {
-//                int asiakasID = tulos.getInt("asiakas_ID");
-//                String nimi = tulos.getString("nimi");
-//                String osoite = tulos.getString("osoite");
-//                String email = tulos.getString("email");
-//                String puhelin_nro = tulos.getString("puhelin_nro");
-//                String postinro = tulos.getString("postinro");
-//                String postitoimipaikka = tulos.getString("postitoimipaikka");
-//                String password = tulos.getString("password");
-//
-//                // Luodaan uusi Asiakas-olio ja lisätään se listaan
-//                Tietokanta asiakas = new Tietokanta(asiakasID, nimi, osoite, email, puhelin_nro, postinro, postitoimipaikka, password);
-//                asiakkaat.add(asiakas);
-//            }
-//
-//        } catch (SQLException e) {
-//            System.out.println("Tietokantavirhe: " + e.getMessage());
-//        }
-//        return asiakkaat; // Palautetaan asiakaslista
-//    }
-
-
-    //Poistetaan kayttaja
-
+    /**
+     * Käyttäjän poistaminen.
+     *
+     * @param tunnus käyttäjän tunnus
+     * @return poistaa arvot
+     */
     public static Integer poistaKayttaja(Integer tunnus) {
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
         String sql1 = "DELETE FROM varaus WHERE asiakas_ID = ?;";
         String sql2 = "DELETE FROM asiakas WHERE asiakas_ID = ?";
         int a = 0;
         try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
              PreparedStatement pst = yhteys.prepareStatement(sql1)) {
 
-            pst.setInt(1,(tunnus));
+            pst.setInt(1, (tunnus));
             a = pst.executeUpdate();
         } catch (SQLException e) {
             System.out.println("Tietokantavirhe: " + e.getMessage());
@@ -204,7 +128,7 @@ public class Tietokanta extends Asiakas {
         try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
              PreparedStatement pst = yhteys.prepareStatement(sql2)) {
 
-            pst.setInt(1,(tunnus));
+            pst.setInt(1, (tunnus));
             a = pst.executeUpdate();
         } catch (SQLException e) {
             System.out.println("Tietokantavirhe: " + e.getMessage());
@@ -213,15 +137,19 @@ public class Tietokanta extends Asiakas {
     }
 
 
-
-    //hae asiakkaan ID
+    /**
+     * Hakee asiakkaat tietokannasta
+     *
+     * @param nimi Asiakkaan nimi
+     * @return palauttaa kaikki asiakkat.
+     */
     public static int haeAsiakkaanID(String nimi) {
         int asiakasID = 0;
 
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely asiakkaan ID:n hakemiseksi käyttäjänimen perusteella
         String sql = "SELECT asiakas_ID FROM Asiakas WHERE nimi = ?";
@@ -246,12 +174,17 @@ public class Tietokanta extends Asiakas {
         return asiakasID;
     }
 
-    //kirjaudu sisäänmetodi
-
+    /**
+     * Kirjautuminen järjestelmään
+     *
+     * @param nimi     käyttäjätunnus/nimi
+     * @param password salasana käyttäjän kirjautumiseen
+     * @return tarkistaa käyttäjän tiedot oikeiksi
+     */
     public static boolean kirjauduSisaan(String nimi, String password) {
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
 
         String sql = "SELECT * FROM asiakas WHERE nimi = ? AND password = ?";
@@ -286,17 +219,17 @@ public class Tietokanta extends Asiakas {
 
 
     /**
-     * Varauksen tiedot
+     * Varauksen tietojen lisäys
      *
-     * @param varattu_pvm       Varauksen pvm
-     * @param asiakas_ID        Asiakkaan ID joka teki varauksen
-     * @param toimipiste_ID     Toimipiste joka varataan.
+     * @param varattu_pvm   Varauksen pvm
+     * @param asiakas_ID    Asiakkaan ID joka teki varauksen
+     * @param toimipiste_ID Toimipiste joka varataan.
      */
     public static void lisaaVaraus(Date varattu_pvm, int asiakas_ID, int toimipiste_ID) {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
 
         // SQL-kysely varauksen lisäämiseksi
@@ -319,12 +252,16 @@ public class Tietokanta extends Asiakas {
         }
     }
 
-    // Metodi varauksen hakemiseksi tietokannasta
+    /**
+     * Haetaan varaus tietokannasta
+     *
+     * @param varaus_ID Varauksen id.
+     */
     public static void haeVaraus(int varaus_ID) {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely varauksen hakemiseksi
         String sql = "SELECT * FROM Varaus WHERE varaus_ID = ?";
@@ -361,12 +298,21 @@ public class Tietokanta extends Asiakas {
             System.out.println("Tietokantavirhe: " + e.getMessage());
         }
     }
-    // Metodi toimipisteen lisäämiseksi
+
+    /**
+     * Metodi, jolla lisätään toimitilat tietokannasta.
+     *
+     * @param nimet            toimipisteiden nimet.
+     * @param osoitteet        toimipisteiden osoitteet
+     * @param postinrot        toimipisteiden postinrot
+     * @param postitoimipaikat Toimipisteiden postitoimipaikat.
+     * @param puhelinNumerot   Toimipisteen puhelinnumero.
+     */
     public static void lisaaToimipiste(String[] nimet, String[] osoitteet, String[] postinrot, String[] postitoimipaikat, String[] puhelinNumerot) {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely toimipisteen lisäämiseksi
         String sql = "INSERT INTO Toimipiste (nimi, osoite, postinro, postitoimipaikka, puhelin) VALUES (?, ?, ?, ?, ?)";
@@ -394,11 +340,16 @@ public class Tietokanta extends Asiakas {
         }
     }
 
-    // Metodi toimipisteiden hakemiseksi
+    /**
+     * Toimitilojen hakeminen tietokannasta.
+     *
+     * @param nimi toimitilan nimi.
+     * @return toimipisteen Id
+     */
     public static Integer haeToimipisteet(String nimi) {
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         String sql = "SELECT toimipiste_ID FROM toimipiste WHERE nimi = ?";
         Integer toimipisteenId = null;
@@ -421,12 +372,16 @@ public class Tietokanta extends Asiakas {
     }
 
 
-    // Lataa toimitilat tietokannasta choice boxiin
+    /**
+     * Ladataan toimitilat tietokannasta.
+     *
+     * @param choiceBox toimitilat ladataan choiceboxiin.
+     */
     public static void lataaToimitilat(ChoiceBox<String> choiceBox) {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // Tehdään SQL-kysely toimitilojen hakemiseksi
         String sql = "SELECT nimi FROM toimipiste";
@@ -444,35 +399,21 @@ public class Tietokanta extends Asiakas {
         }
     }
 
-     // Metodi lataa kaikki toimipisteet tietokannasta ja lisää ne ListView:iin
-//    public static void lataaToimipisteet(ListView<String> listView) {
-//        // Tietokannan tiedot
-//        String url = "jdbc:mysql://localhost:3306/ohtu";
-//        String käyttäjä = "root";
-//        String salasana = "nukahelmi";
-//
-//        // Tehdään SQL-kysely toimitilojen hakemiseksi
-//        String sql = "SELECT nimi FROM Toimipiste";
-//
-//        try (Connection connection = DriverManager.getConnection(url, käyttäjä, salasana);
-//             Statement statement = connection.createStatement();
-//             ResultSet resultSet = statement.executeQuery(sql)) {
-//
-//            // Lisätään toimipisteet ListView:iin
-//            while (resultSet.next()) {
-//                String toimipisteNimi = resultSet.getString("nimi");
-//                listView.getItems().add(toimipisteNimi);
-//            }
-//        } catch (SQLException e) {
-//            e.printStackTrace();
-//        }
-//    }
-        // Metodi palvelun lisäämiseksi tietokantaan
+    /**
+     * Lisätään palvelut tietokantaan
+     *
+     * @param nimi          Palvelun nimi
+     * @param tyyppi        Palvelun tyyppi
+     * @param kuvaus        Palvelun kuvaus
+     * @param hinta         Palvelun hinta
+     * @param alv           Palvelun alv
+     * @param toimipiste_ID Palvelun ID
+     */
     public static void lisaaPalvelu(String nimi, String tyyppi, String kuvaus, double hinta, double alv, int toimipiste_ID) {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely palvelun lisäämiseksi
         String sql = "INSERT INTO Palvelu (nimi, tyyppi, kuvaus, hinta, alv, toimipiste_ID) VALUES (?, ?, ?, ?, ?, ?)";
@@ -497,14 +438,18 @@ public class Tietokanta extends Asiakas {
         }
     }
 
-    // Metodi kaikkien palveluiden hakemiseksi tietokannasta
+    /**
+     * Haetaan kaikki palvelut tietokannasta.
+     *
+     * @return kaikki palvelut.
+     */
     public static List<List<String>> haeKaikkiPalvelut() {
         List<List<String>> kaikkiPalvelut = new ArrayList<>();
 
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely kaikkien palveluiden hakemiseksi
         String sql = "SELECT * FROM Palvelu";
@@ -547,7 +492,7 @@ public class Tietokanta extends Asiakas {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely laskun lisäämiseksi
         String sql = "INSERT INTO Lasku (alv, asiakas_ID, nimi, osoite, postinro, postitoimipaikka, summa)" +
@@ -583,7 +528,10 @@ public class Tietokanta extends Asiakas {
     }
 
     /**
-     * @param laskuID
+     * Haetaan lasku tietokannasta.
+     *
+     * @param laskuID laskun id
+     * @return palauttaa laskun tiedot
      */
     // Metodi laskujen hakemiseksi tietystä asiakkaasta
     public static List<String> haeLasku(int laskuID) {
@@ -592,7 +540,7 @@ public class Tietokanta extends Asiakas {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelminukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely laskun hakemiseksi
         String sql = "SELECT * FROM Lasku WHERE lasku_ID = ?";
@@ -626,7 +574,12 @@ public class Tietokanta extends Asiakas {
         return laskunTiedot;
     }
 
-    // Haetaan asiakasID käyttäjätunnuksen ja salasanan perusteella
+    /**
+     * Haetaan varauksen pvm.
+     *
+     * @param tokeni Kirjautuneen käyttäjän id.
+     * @return palauttaa listan päivistä.
+     */
 
     public static ObservableList<String> haeVarausPvm(int tokeni) {
         ArrayList<String> varausPaivat = new ArrayList<>();
@@ -634,7 +587,7 @@ public class Tietokanta extends Asiakas {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely asiakkaan tietojen hakemiseksi asiakas_ID:n perusteella
         String sql = "SELECT * FROM varaus WHERE asiakas_id = ?;";
@@ -658,38 +611,40 @@ public class Tietokanta extends Asiakas {
         return observableVarausPaivat;
     }
 
+    /**
+     * Hakee varatun toimitilan
+     * @param tokeni kirjautuneen käyttäjän id
+     * @return Tilat listana.
+     */
+    public static ObservableList<String> haeVarausToimitila(int tokeni) {
+        ArrayList<String> varausTilat = new ArrayList<>();
 
+        // Tietokannan tiedot
+        String url = "jdbc:mysql://localhost:3306/ohtu";
+        String käyttäjä = "root";
+        String salasana = "Moimoi1212";
 
-public static ObservableList<String> haeVarausToimitila(int tokeni) {
-    ArrayList<String> varausTilat = new ArrayList<>();
+        // SQL-kysely asiakkaan tietojen hakemiseksi asiakas_ID:n perusteella
+        String sql = "SELECT * FROM varaus WHERE asiakas_id = ?;";
 
-    // Tietokannan tiedot
-    String url = "jdbc:mysql://localhost:3306/ohtu";
-    String käyttäjä = "root";
-    String salasana = "nukahelmi";
+        try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
+             PreparedStatement valmisteltuLause = yhteys.prepareStatement(sql)) {
 
-    // SQL-kysely asiakkaan tietojen hakemiseksi asiakas_ID:n perusteella
-    String sql = "SELECT * FROM varaus WHERE asiakas_id = ?;";
+            valmisteltuLause.setInt(1, tokeni);
 
-    try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
-         PreparedStatement valmisteltuLause = yhteys.prepareStatement(sql)) {
-
-        valmisteltuLause.setInt(1, tokeni);
-
-        try (ResultSet tulos = valmisteltuLause.executeQuery()) {
-            while (tulos.next()) {
-                varausTilat.add(tulos.getString("toimipiste_ID"));
+            try (ResultSet tulos = valmisteltuLause.executeQuery()) {
+                while (tulos.next()) {
+                    varausTilat.add(tulos.getString("toimipiste_ID"));
+                }
             }
+
+        } catch (SQLException e) {
+            System.out.println("Tietokantavirhe: " + e.getMessage());
         }
 
-    } catch (SQLException e) {
-        System.out.println("Tietokantavirhe: " + e.getMessage());
+        ObservableList<String> observableVarausTilat = FXCollections.observableArrayList(varausTilat);
+        return observableVarausTilat;
     }
-
-    ObservableList<String> observableVarausTilat = FXCollections.observableArrayList(varausTilat);
-    return observableVarausTilat;
-}
-
 
 
     public static void main(String[] args) {
@@ -743,8 +698,6 @@ public static ObservableList<String> haeVarausToimitila(int tokeni) {
 //        int toimipiste_ID = 1; // Toimipisteen ID
 //        lisaaVaraus(varattu_pvm, varattu_loppu_pvm, asiakas_ID, lasku_ID, toimipiste_ID);
 //        haeVaraus(1);
-
-
 
 
     }
