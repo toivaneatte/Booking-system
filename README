@@ -1,14 +1,58 @@
-tänne tulee ohjeet
-moi mr lukkarinen
-oot ihana
-testi testi
-Hyvin toimii
-hy
-moi
-terveppä terve
-Moikku moi
-joo
-jees
-jooooooo
-nonii nyt toimii
-moi
+Varaustenhallintajärjestelmä
+
+Järjestelmä Toimitilat Oy:n asiakkaille toimitilojen varauksien tekemistä varten
+Ominaisuudet
+-Luo ja poista käyttäjä
+-Varaa toimitiloja
+-Tarkastele varauksia
+
+Asennusohjeet
+Kloonaa repositorio
+
+   git clone https://dev.azure.com/OHTU12024/R07/_git/R07
+
+
+Tietokannan luonti
+
+
+-Luo uusi tietokanta nimellä "ohtu"
+
+-Suorita SQL-skripti "sql" kansiosta luodaksesi tarvittavat taulut ja tiedot
+
+
+Luo projekti
+
+Avaa projekti IntelliJ IDEAssa.
+Varmista, että sinulta löytyy Maven.
+
+
+Lataa ja asenna tarvittavat lisäosat
+
+DB Navigator: https://plugins.jetbrains.com/plugin/1800-database-navigator
+Connector/J: https://dev.mysql.com/downloads/connector/j/
+
+
+Tietokannan yhdistäminen
+
+-Yhdistä DB Navigator luotuun tietokantaan (Main menu > DB Navigator > settings > connections > new connection)
+-Vaihda Tietokanta.java sisältä tietokannan salasanat oikeiksi
+
+Suorita SovellusUI.java
+
+
+##Vaatimukset
+
+-Java SE 21 tai uudempi
+-MySQL Connector/J 8.4.0 tai uudempi
+-Database Navigator 3.4 tai uudempi
+-Maven
+-MySQL
+
+
+##Yhteystiedot
+
+Jos herää kysyttävää ohjelmasta tai sen toiminnasta otathan yhteyttä:
+
+Jonatan Lukkarinen
+jonatanl@uef.fi
++358404144736
