@@ -6,6 +6,7 @@ import javafx.event.ActionEvent;
 import javafx.event.EventHandler;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
+import javafx.geometry.Pos;
 import javafx.scene.Node;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
@@ -13,6 +14,10 @@ import javafx.scene.control.*;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.scene.layout.AnchorPane;
+import javafx.scene.layout.VBox;
+import javafx.scene.paint.Color;
+import javafx.scene.shape.Circle;
+import javafx.stage.Popup;
 import javafx.stage.Stage;
 import java.io.FileWriter;
 import java.io.IOException;
@@ -582,7 +587,69 @@ public class SovellusUI extends Application {
         stage5.setResizable(false);
         stage5.show();
     }
-}
+@FXML
+    private Button palaaAlkuNayttoon;
+
+    public void palaAlkuun(ActionEvent event9) throws IOException {
+
+            Stage stage5 = (Stage) ((Node) event9.getSource()).getScene().getWindow();
+            Scene alkuNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
+            /**
+             * Scenen asetus
+             */
+            stage5.setScene(alkuNakyma);
+
+            /**
+             * Otsikon asetus ja muita scenen toiminnallisuuksia
+             */
+            stage5.setTitle("Lasku");
+            stage5.setResizable(false);
+            stage5.show();
+        }
+        @FXML
+        private Button paperiLasku;
+        @FXML
+        private Button sahkoPostiLasku;
+        public void sahkoPostiLasku(ActionEvent event9) throws IOException {
+            System.out.println("Popup?");
+
+            Stage popupStage = new Stage();
+            popupStage.setTitle("Sähkpöpostilasku");
+
+            Label laskuSahkoPostiin = new Label("Lasku lähetetty Sähköpostiin");
+            laskuSahkoPostiin.setStyle("-fx-font-size: 14;");
+
+            Button suljePopup = new Button("Sulje");
+
+            VBox layout = new VBox(10);
+            layout.getChildren().addAll(laskuSahkoPostiin, suljePopup);
+            layout.setAlignment(Pos.CENTER);
+
+            Scene scene = new Scene(layout);
+            popupStage.setScene(scene);
+
+            // Show the popup
+            popupStage.showAndWait();
+
+
+//            final Popup SahkoLaskuPopup = new Popup();
+//            SahkoLaskuPopup.setX(300);
+//            SahkoLaskuPopup.setY(200);
+//            SahkoLaskuPopup.getContent().add(laskuSahkoPostiin);
+//            SahkoLaskuPopup.setAutoHide(true);
+//
+//            Stage currentStage = (Stage) ((Node) event9.getSource()).getScene().getWindow();
+//
+//
+//            SahkoLaskuPopup.show(currentStage);
+        }
+
+
+        public void paperLasku(ActionEvent event10) throws IOException {
+
+        }
+    }
+
 
 
 

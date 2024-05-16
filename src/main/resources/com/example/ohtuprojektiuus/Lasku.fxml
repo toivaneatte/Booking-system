@@ -7,7 +7,7 @@
 
 <AnchorPane fx:id="viidesNakyma" prefHeight="705.0" prefWidth="1208.0" style="-fx-background-color: c3c3c3;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
    <children>
-      <Button layoutX="33.0" layoutY="550.0" mnemonicParsing="false" prefHeight="30.0" prefWidth="143.0" text="Sähköpostilasku">
+      <Button fx:id="sahkoPostiLasku" layoutX="33.0" layoutY="550.0" mnemonicParsing="false" prefHeight="30.0" prefWidth="143.0" text="Sähköpostilasku" onAction="#sahkoPostiLasku">
          <font>
             <Font size="14.0" />
          </font>
@@ -41,7 +41,7 @@
          <image>
             <Image url="@Kuvat/rahat.png" />
          </image></ImageView>
-      <Button layoutX="33.0" layoutY="604.0" mnemonicParsing="false" prefHeight="30.0" prefWidth="143.0" text="Paperilasku">
+      <Button fx:id="paperiLasku" layoutX="33.0" layoutY="604.0" mnemonicParsing="false" prefHeight="30.0" prefWidth="143.0" text="Paperilasku" onAction="#paperLasku">
          <font>
             <Font size="14.0" />
          </font>
