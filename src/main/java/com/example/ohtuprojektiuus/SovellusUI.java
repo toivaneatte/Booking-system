@@ -33,39 +33,80 @@ import java.util.ArrayList;
 
 
 public class SovellusUI extends Application {
+    /**
+     *Listview, jossa näkyy asiakkaan tiedot
+     */
     @FXML
     private ListView<String> asiakasTiedot;
 
-
+    /**
+     * ID, jolla käyttäjä on kirjautunut sisään
+     */
     private int kirjautunutID = -1;
 
-
+    /**
+     * Painike uuden käyttäjän luontia varten
+     */
     @FXML
     private Button uusiKayttajaPainike;
+    /**
+     * ChoiceBox, jossa näkyy valittavat toimitilat
+     */
     @FXML
     private ChoiceBox<String> choiceBox;
-
+    /**
+     * TextArea, jossa näkyy laskun tiedot
+     */
     @FXML
     private TextArea laskunTiedot;
-
+    /**
+     * Checkbox, jolla valitaan ottaako siivouksen palveluksi
+     */
     @FXML
     private CheckBox siivous;
+    /**
+     * Checkbox, jolla valitaan ottaako kokoustilan palveluksi
+     */
     @FXML
     private CheckBox kokoustila;
+    /**
+     * Checkbox, jolla valitaan ottaako taukotilan palveluksi
+     */
     @FXML
     private CheckBox taukotila;
+    /**
+     * Checkbox, jolla valitaan ottaako suihkutilat palveluksi
+     */
     @FXML
     private CheckBox suihkutilat;
+    /**
+     * Checkbox, jolla valitaan ottaako esteettömän kulkemisen
+     */
     @FXML
     private CheckBox esteeton;
+    /**
+     * Checkbox, jolla valitaan ottaako pysäköinnin palveluksi
+     */
     @FXML
     private CheckBox pysakointi;
+    /**
+     * Checkbox, jolla valitaan ottaako cateringin palveluksi
+     */
     @FXML
     private CheckBox catering;
+    /**
+     * Painike, jolla poistetaan kayttäjä, sekä mennään seuraavaan näkymään
+     */
     @FXML
     private Button poistaAsiakas;
+    /**
+     * ListView, jossa näkyy käyttäjän tekemien varauksien päivämäärät
+     */
     @FXML
     private ListView lwPvm;
+    /**
+     * Listview, jossa näkyy käyttäjän varaamat toimitilat
+     */
     @FXML
     private ListView lwToimitila;
 
@@ -91,41 +132,11 @@ public class SovellusUI extends Application {
         primaryStage.setScene(scene);
         primaryStage.setResizable(false);
         primaryStage.show();
-
-//        FXMLLoader uusiKayttajaLoader = new FXMLLoader(SovellusUI.class.getResource("Uusikayttaja.fxml"));
-//        Parent ukScene = uusiKayttajaLoader.load();
-//        Stage ukStage = new Stage();
-//        ukStage.setScene(new Scene(ukScene, 1280, 720));
-//        ukStage.setTitle("Uusikäyttäjä");
-//        ukStage.setResizable(false);
-//        ukStage.show();
-
-//        FXMLLoader varausLoader = new FXMLLoader(SovellusUI.class.getResource("Varaus.fxml"));
-//        Parent vScene = varausLoader.load();
-//        Stage vStage = new Stage();
-//        vStage.setScene(new Scene(vScene, 1280, 720));
-//        vStage.setTitle("Varaus");
-//        vStage.setResizable(false);
-//        vStage.show();
-//
-//
-//        FXMLLoader palveluLoader = new FXMLLoader(SovellusUI.class.getResource("Palvelut.fxml"));
-//        Parent pScene = palveluLoader.load();
-//        Stage pStage = new Stage();
-//        pStage.setScene(new Scene(pScene, 1280, 720));
-//        pStage.setTitle("Palvelut");
-//        pStage.setResizable(false);
-//        pStage.show();
-//
-//        FXMLLoader laskuLoader = new FXMLLoader(SovellusUI.class.getResource("Lasku.fxml"));
-//        Parent lScene = laskuLoader.load();
-//        Stage lStage = new Stage();
-//        lStage.setScene(new Scene(lScene, 1280, 720));
-//        lStage.setTitle("Lasku");
-//        lStage.setResizable(false);
-//        lStage.show();
-
     }
+
+    /**
+     *
+     */
     public void initializeListView() {
         int tokeni = Integer.parseInt(TiedostoonKirjoitus.tiedostostaLukeminen());
         ObservableList<String> asiakkaanTiedot = Tietokanta.haeAsiakkaat(tokeni);
