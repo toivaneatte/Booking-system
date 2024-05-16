@@ -67,7 +67,7 @@ public class SovellusUI extends Application {
 
     @Override
     public void start(Stage primaryStage) throws IOException {
-        System.out.println(kirjautunutID + "alku");
+        System.out.println("Tuleeko tiedot tänne" + Tietokanta.haeAsiakkaat() );
 
 
 

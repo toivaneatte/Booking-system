@@ -1,7 +1,7 @@
 package com.example.ohtuprojektiuus;
 
+import javafx.collections.ObservableList;
 import javafx.scene.control.ChoiceBox;
-import org.controlsfx.control.tableview2.filter.filtereditor.SouthFilter;
 
 import java.sql.*;
 import java.util.ArrayList;
@@ -56,8 +56,10 @@ public class Tietokanta {
     /**
      * Tällä pystytään katsomaan tietokantaan lisätyt asiakkaat, niin ettei tarvitse pomppia
      * MYSQL ja intellij välillä.
+     *
+     * @return
      */
-    public static void haeAsiakkaat() {
+    public static ObservableList haeAsiakkaat() {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
@@ -94,6 +96,7 @@ public class Tietokanta {
         } catch (SQLException e) {
             System.out.println("Tietokantavirhe: " + e.getMessage());
         }
+        return null;
     }
 
     //hae asiakkaan ID
