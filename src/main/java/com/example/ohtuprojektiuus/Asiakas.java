@@ -28,6 +28,27 @@ public class Asiakas {
      * Postitoimipaikka
      */
     public String postitoimipaikka;
+
+    public String osoite;
+
+    public Asiakas(int asiakasID, String nimi, String osoite, String email, String puhelinNro, String postinro, String postitoimipaikka) {
+       int aID = this.asiakas_ID;
+       String aNimi = this.nimi;
+       String aOsoite = this.osoite;
+       String aEmail = this.email;
+       String aPuhelinNro = this.puhelin_nro;
+       String aPostitoimipaikka = this.postitoimipaikka;
+
+    }
+
+    public String getOsoite() {
+        return osoite;
+    }
+
+    public void setOsoite(String osoite) {
+        this.osoite = osoite;
+    }
+
     /**
      * Haetaan asiakkaan asiakas_ID.
      * @return asiakkaan tunnuksen.
