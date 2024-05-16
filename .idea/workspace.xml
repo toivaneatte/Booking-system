@@ -4,13 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Asiakastiedot-nakymaan paasee  ,JH">
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Pop-uppia  ,JH">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/PalveluidenHinta.txt" beforeDir="false" afterPath="$PROJECT_DIR$/PalveluidenHinta.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ValitutPalvelut.txt" beforeDir="false" afterPath="$PROJECT_DIR$/ValitutPalvelut.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Asiakastiedot.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Asiakastiedot.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Lasku.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/example/ohtuprojektiuus/Lasku.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -123,23 +121,7 @@
       <workItem from="1715363874685" duration="4568000" />
       <workItem from="1715368882503" duration="1011000" />
       <workItem from="1715801075638" duration="1709000" />
-      <workItem from="1715803107256" duration="23229000" />
-    </task>
-    <task id="LOCAL-00088" summary="Muokattu Palvelu fxml. JL">
-      <option name="closed" value="true" />
-      <created>1715533564249</created>
-      <option name="number" value="00088" />
-      <option name="presentableId" value="LOCAL-00088" />
-      <option name="project" value="LOCAL" />
-      <updated>1715533564249</updated>
-    </task>
-    <task id="LOCAL-00089" summary="Uusikayttaja fxml muokattu ja skaalattu. JL">
-      <option name="closed" value="true" />
-      <created>1715534692119</created>
-      <option name="number" value="00089" />
-      <option name="presentableId" value="LOCAL-00089" />
-      <option name="project" value="LOCAL" />
-      <updated>1715534692119</updated>
+      <workItem from="1715803107256" duration="24419000" />
     </task>
     <task id="LOCAL-00090" summary="Uusikayttaja fxml muokattu ja skaalattu. JL">
       <option name="closed" value="true" />
@@ -514,7 +496,23 @@
       <option name="project" value="LOCAL" />
       <updated>1715861919956</updated>
     </task>
-    <option name="localTasksCounter" value="137" />
+    <task id="LOCAL-00137" summary="Pop-uppia  ,JH">
+      <option name="closed" value="true" />
+      <created>1715865949876</created>
+      <option name="number" value="00137" />
+      <option name="presentableId" value="LOCAL-00137" />
+      <option name="project" value="LOCAL" />
+      <updated>1715865949876</updated>
+    </task>
+    <task id="LOCAL-00138" summary="Pop-uppia  ,JH">
+      <option name="closed" value="true" />
+      <created>1715866159253</created>
+      <option name="number" value="00138" />
+      <option name="presentableId" value="LOCAL-00138" />
+      <option name="project" value="LOCAL" />
+      <updated>1715866159253</updated>
+    </task>
+    <option name="localTasksCounter" value="139" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -532,7 +530,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Varaus-luokkaan choicebox-valintavaihtoehdot&#10;&#10;Melkein kaikkien nappien toiminnallisuudet tehty sunnuntai aamuna." />
     <MESSAGE value="UusiKäyttäjä-painike vaihtaa näkymää alkusivulta&#10;&#10;poistumispainike&#10;&#10;Kirjautumispainike alotus" />
     <MESSAGE value="Lasku fxml muokattu ja skaalattu. JL" />
     <MESSAGE value="Muokattu Palvelu fxml. JL" />
@@ -557,7 +554,8 @@
     <MESSAGE value="Textareaan nakyviin valitut tilat seka niiden hinnat (oikein formatoitu)  ,JH" />
     <MESSAGE value="Pikkusäätöä viimeiseen näkymään  ,JH" />
     <MESSAGE value="Asiakastiedot-nakymaan paasee  ,JH" />
-    <option name="LAST_COMMIT_MESSAGE" value="Asiakastiedot-nakymaan paasee  ,JH" />
+    <MESSAGE value="Pop-uppia  ,JH" />
+    <option name="LAST_COMMIT_MESSAGE" value="Pop-uppia  ,JH" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

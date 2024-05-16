@@ -1,3 +1,3 @@
-Kokoustila: 100,00€
 Taukotila: 30,00€
 Suihkutilat: 20,00€
+Esteetön: 5,00€

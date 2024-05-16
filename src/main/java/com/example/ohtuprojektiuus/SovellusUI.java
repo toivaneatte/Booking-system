@@ -611,22 +611,33 @@ public class SovellusUI extends Application {
         @FXML
         private Button sahkoPostiLasku;
         public void sahkoPostiLasku(ActionEvent event9) throws IOException {
-            System.out.println("Popup?");
+
 
             Stage popupStage = new Stage();
-            popupStage.setTitle("Sähkpöpostilasku");
+            popupStage.setTitle("Sähköpostilasku");
 
             Label laskuSahkoPostiin = new Label("Lasku lähetetty Sähköpostiin");
             laskuSahkoPostiin.setStyle("-fx-font-size: 14;");
 
-            Button suljePopup = new Button("Sulje");
+
+
 
             VBox spPopup = new VBox(10);
+            Scene scene = new Scene(spPopup,400,200);
+            popupStage.setScene(scene);
+
+
+            Button suljePopup = new Button("Sulje");
             spPopup.getChildren().addAll(laskuSahkoPostiin, suljePopup);
             spPopup.setAlignment(Pos.CENTER);
 
-            Scene scene = new Scene(spPopup,400,200);
-            popupStage.setScene(scene);
+            suljePopup.setOnAction(new EventHandler<ActionEvent>() {
+                @Override
+                public void handle(ActionEvent e) {
+                    popupStage.close();
+                }
+            });
+
 
             // Show the popup
             popupStage.showAndWait();
@@ -646,7 +657,34 @@ public class SovellusUI extends Application {
 
 
         public void paperLasku(ActionEvent event10) throws IOException {
+            Stage popupStage = new Stage();
+            popupStage.setTitle("Paperilasku");
 
+            Label laskuSahkoPostiin = new Label("Lasku lähetetty postissa");
+            laskuSahkoPostiin.setStyle("-fx-font-size: 14;");
+
+
+
+
+            VBox spPopup = new VBox(10);
+            Scene scene = new Scene(spPopup,400,200);
+            popupStage.setScene(scene);
+
+
+            Button suljePopup = new Button("Sulje");
+            spPopup.getChildren().addAll(laskuSahkoPostiin, suljePopup);
+            spPopup.setAlignment(Pos.CENTER);
+
+            suljePopup.setOnAction(new EventHandler<ActionEvent>() {
+                @Override
+                public void handle(ActionEvent e) {
+                    popupStage.close();
+                }
+            });
+
+
+            // Show the popup
+            popupStage.showAndWait();
         }
     }
 
