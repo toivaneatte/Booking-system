@@ -7,17 +7,17 @@
 
 <AnchorPane fx:id="viidesNakyma" prefHeight="705.0" prefWidth="1208.0" style="-fx-background-color: c3c3c3;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
    <children>
-      <Button layoutX="608.0" layoutY="496.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="114.0" text="Hyväksy">
+      <Button layoutX="33.0" layoutY="550.0" mnemonicParsing="false" prefHeight="30.0" prefWidth="143.0" text="Sähköpostilasku">
          <font>
             <Font size="14.0" />
          </font>
       </Button>
-      <Button fx:id="laskuUusiVaraus" layoutX="608.0" layoutY="541.0" mnemonicParsing="false" onAction="#laskuUusiVaraus" text="Luo uusi varaus">
+      <Button fx:id="laskuUusiVaraus" layoutX="551.0" layoutY="550.0" mnemonicParsing="false" onAction="#laskuUusiVaraus" text="Luo uusi varaus">
          <font>
             <Font size="14.0" />
          </font>
       </Button>
-      <Button fx:id="palaaPalveluihin" layoutX="608.0" layoutY="580.0" mnemonicParsing="false" onAction="#palveluihinPalaaminen" prefHeight="26.0" prefWidth="115.0" text="Palaa palveluihin" />
+      <Button fx:id="palaaPalveluihin" layoutX="550.0" layoutY="600.0" mnemonicParsing="false" onAction="#palveluihinPalaaminen" prefHeight="30.0" prefWidth="115.0" text="Palaa palveluihin" />
       <Button fx:id="laskuUlos" layoutX="1048.0" layoutY="604.0" mnemonicParsing="false" onAction="#ulosLasku" prefHeight="30.0" prefWidth="114.0" text="Kirjaudu ulos">
          <font>
             <Font size="14.0" />
@@ -28,28 +28,23 @@
             <Font size="14.0" />
          </font>
       </Label>
-      <Label layoutX="47.0" layoutY="516.0" text="Valitse laskutustapa:">
+      <Label layoutX="33.0" layoutY="516.0" text="Valitse laskutustapa:">
          <font>
             <Font size="16.0" />
          </font>
       </Label>
-      <RadioButton fx:id="sahkoPostiLasku" layoutX="47.0" layoutY="560.0" mnemonicParsing="false" text="Sähköpostilasku" >
-         <font>
-            <Font size="14.0" />
-         </font>
-      </RadioButton>
-      <RadioButton fx:id="paperiLasku" layoutX="47.0" layoutY="599.0" mnemonicParsing="false" text="Paperilasku">
-         <font>
-            <Font size="14.0" />
-         </font>
-      </RadioButton>
 
 
-      <TextArea fx:id="laskunTiedot" layoutX="10.0" layoutY="14.0" prefHeight="445.0" prefWidth="823.0" editable="false"/>
+      <TextArea fx:id="laskunTiedot" editable="false" layoutX="10.0" layoutY="14.0" prefHeight="445.0" prefWidth="823.0" />
       <ChoiceBox fx:id="choiceBox" layoutX="1007.0" layoutY="276.0" prefHeight="25.0" prefWidth="2.0" />
       <ImageView fitHeight="229.0" fitWidth="380.0" layoutX="833.0" layoutY="194.0" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@Kuvat/rahat.png" />
          </image></ImageView>
+      <Button layoutX="33.0" layoutY="604.0" mnemonicParsing="false" prefHeight="30.0" prefWidth="143.0" text="Paperilasku">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
    </children>
 </AnchorPane>
