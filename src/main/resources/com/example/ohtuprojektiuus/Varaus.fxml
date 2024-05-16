@@ -41,4 +41,5 @@
          <Font size="14.0" />
       </font>
    </Label>
+    <Button fx:id="siirryAsiakasTietoihin" layoutX="1072.0" layoutY="487.0" mnemonicParsing="false" onAction="#siirryAsiakas" prefHeight="63.0" prefWidth="104.0" text="Asiakastiedot" />
 </AnchorPane>

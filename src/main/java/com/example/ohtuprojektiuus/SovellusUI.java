@@ -2,6 +2,8 @@ package com.example.ohtuprojektiuus;
 
 import javafx.application.Application;
 import javafx.application.Platform;
+import javafx.collections.FXCollections;
+import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;
 import javafx.event.EventHandler;
 import javafx.fxml.FXML;
@@ -31,6 +33,9 @@ import java.util.ArrayList;
 
 
 public class SovellusUI extends Application {
+    @FXML
+    private ListView<Asiakas> asiakasTiedot;
+
 
     private int kirjautunutID = -1;
 
@@ -57,9 +62,9 @@ public class SovellusUI extends Application {
     private CheckBox pysakointi;
     @FXML
     private CheckBox catering;
-
     @FXML
-    private ListView asiakasTiedot;
+    private Button poistaAsiakas;
+
 
     public static void main(String[] args) {
         launch(args);
@@ -116,8 +121,22 @@ public class SovellusUI extends Application {
 
     }
     public void initializeListView() {
-        asiakasTiedot.setItems(Tietokanta.haeAsiakkaat());
-    }
+
+        ObservableList<Asiakas> asiakkaat = Tietokanta.haeAsiakkaat();
+        asiakasTiedot.setItems(asiakkaat);
+
+
+//        ObservableList<Asiakas> asiakkaat = Tietokanta.haeAsiakkaat();
+//
+//        ObservableList<String> asiakasInfoList = FXCollections.observableArrayList();
+//
+//            for (Asiakas asiakas : asiakkaat) {
+//                String asiakasInfo = "Nimi: " + asiakas.getNimi() + ", Email: " + asiakas.getEmail();
+//                asiakasInfoList.add(asiakasInfo);
+//            }
+//
+//            asiakasTiedot.setItems(asiakasInfoList);
+        }
 
     public void initializeChoiceBox() {
         Tietokanta.lataaToimitilat(choiceBox);
@@ -695,6 +714,25 @@ public class SovellusUI extends Application {
 
         }
 
+public void asiakkaanPoisto(ActionEvent event11) throws IOException {
+
+            int poistettavaID = Integer.valueOf(TiedostoonKirjoitus.tiedostostaLukeminen());
+    Tietokanta.poistaKayttaja(poistettavaID);
+    Stage stage7 = (Stage) ((Node) event11.getSource()).getScene().getWindow();
+    Scene alkuNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
+    /**
+     * Scenen asetus
+     */
+    stage7.setScene(alkuNakyma);
+
+    /**
+     * Otsikon asetus ja muita scenen toiminnallisuuksia
+     */
+    stage7.setTitle("Lasku");
+    stage7.setResizable(false);
+    stage7.show();
+
+}
 
 }
 
