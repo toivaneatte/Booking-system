@@ -7,7 +7,11 @@ import java.util.Scanner;
 
 public class TiedostoonKirjoitus {
 
-
+    /**
+     * Kirjoittaa tiedostoonn ID:N
+     *
+     * @param ID kirjatunut ID
+     */
     public static void tiedostoonKirjoitus(String ID) {
         try {
             FileWriter myWriter = new FileWriter("KirjautunutToken.txt");
@@ -20,10 +24,11 @@ public class TiedostoonKirjoitus {
         }
     }
 
-
-
-
-
+    /**
+     * Lukee tiedostosta kirjautuneen ID
+     *
+     * @return palauttaa kirjautuneen ID
+     */
     public static String tiedostostaLukeminen() {
         String fileData = "";
         try {
@@ -40,7 +45,11 @@ public class TiedostoonKirjoitus {
         return fileData;
     }
 
-
+    /**
+     * Kirjoitetaan palvelut tiedostoon
+     *
+     * @param lista lista palveluista
+     */
     public static void PalvelutTiedostoon(ArrayList<String> lista) {
         try {
             FileWriter myWriter = new FileWriter("ValitutPalvelut.txt");
@@ -55,8 +64,11 @@ public class TiedostoonKirjoitus {
         }
     }
 
-
-
+    /**
+     * Lukee tiedostosta palvelut
+     *
+     * @return palauttaa palvelut
+     */
     public static ArrayList<String> tuoListaTiedostosta() {
         ArrayList<String> palveluListaLaskuun = new ArrayList<>();
         try (BufferedReader br = new BufferedReader(new FileReader("ValitutPalvelut.txt"))) {
@@ -72,8 +84,11 @@ public class TiedostoonKirjoitus {
         return palveluListaLaskuun;
     }
 
-
-
+    /**
+     * Hakee palvelut tiedostosta.
+     *
+     * @return palveluiden tiedot
+     */
     public static List<String> PalvelutTiedostosta() {
         List<String> fileData = new ArrayList<>();
         try {
@@ -91,9 +106,10 @@ public class TiedostoonKirjoitus {
         return fileData;
     }
 
-
-
-
+    /**
+     * Kirjoittaa palveluiden hinnat tiedostoon.
+     * @param ID palvelu iD
+     */
     public static void PalveluidenHinnatTiedostoon(String ID) {
         try {
             FileWriter myWriter = new FileWriter("PalveluidenHinta.txt");
@@ -106,8 +122,10 @@ public class TiedostoonKirjoitus {
         }
     }
 
-
-
+    /**
+     * Hakee hinnat tiedostosta.
+     * @return hintojen tiedot
+     */
     public static String palveluidenHinnatTiedostosta() {
         String fileData = "";
         try {
