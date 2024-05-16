@@ -37,6 +37,6 @@
             <Font size="14.0" />
          </font></Button>
       <Button fx:id="poistumisPainike" layoutX="1072.0" layoutY="568.0" mnemonicParsing="false" onAction="#poistuminen" prefHeight="63.0" prefWidth="104.0" text="Poistu" />
-      <Button layoutX="1072.0" layoutY="487.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="104.0" text="Asiakastiedot" />
+      <Button fx:id="siirryAsiakasTietoihin" layoutX="1072.0" layoutY="487.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="104.0" text="Asiakastiedot" onAction="#siirryAsiakas" />
    </children>
 </AnchorPane>

@@ -11,6 +11,7 @@ import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.*;
 import javafx.scene.image.Image;
+import javafx.scene.image.ImageView;
 import javafx.scene.layout.AnchorPane;
 import javafx.stage.Stage;
 import java.io.FileWriter;
@@ -61,6 +62,8 @@ public class SovellusUI extends Application {
     @Override
     public void start(Stage primaryStage) throws IOException {
         System.out.println(kirjautunutID + "alku");
+
+
 
         FXMLLoader fxmlLoader = new FXMLLoader(SovellusUI.class.getResource("Ohjain.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 1280, 720);
@@ -558,8 +561,25 @@ public class SovellusUI extends Application {
         stage4.show();
 
 
+    }
 
 
+@FXML
+    private Button siirryAsiakasTietoihin;
+    public void siirryAsiakas(ActionEvent event9) throws IOException {
+        Stage stage5 = (Stage) ((Node) event9.getSource()).getScene().getWindow();
+        Scene tietoNakyma = new Scene(FXMLLoader.load(getClass().getResource("Asiakastiedot.fxml")), 1280, 720);
+        /**
+         * Scenen asetus
+         */
+        stage5.setScene(tietoNakyma);
+
+        /**
+         * Otsikon asetus ja muita scenen toiminnallisuuksia
+         */
+        stage5.setTitle("Lasku");
+        stage5.setResizable(false);
+        stage5.show();
     }
 }
 

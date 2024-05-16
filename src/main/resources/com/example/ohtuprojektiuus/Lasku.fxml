@@ -33,7 +33,7 @@
             <Font size="16.0" />
          </font>
       </Label>
-      <RadioButton fx:id="sahkoPostiLasku" layoutX="47.0" layoutY="560.0" mnemonicParsing="false" text="Sähköpostilasku">
+      <RadioButton fx:id="sahkoPostiLasku" layoutX="47.0" layoutY="560.0" mnemonicParsing="false" text="Sähköpostilasku" >
          <font>
             <Font size="14.0" />
          </font>
@@ -43,6 +43,8 @@
             <Font size="14.0" />
          </font>
       </RadioButton>
+
+
       <TextArea fx:id="laskunTiedot" layoutX="10.0" layoutY="14.0" prefHeight="445.0" prefWidth="823.0" editable="false"/>
       <ChoiceBox fx:id="choiceBox" layoutX="1007.0" layoutY="276.0" prefHeight="25.0" prefWidth="2.0" />
       <ImageView fitHeight="229.0" fitWidth="380.0" layoutX="833.0" layoutY="194.0" pickOnBounds="true" preserveRatio="true">

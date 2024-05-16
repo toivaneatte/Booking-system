@@ -19,7 +19,7 @@
             <Font size="14.0" />
          </font>
       </Button>
-      <ChoiceBox layoutX="1014.0" layoutY="152.0" prefHeight="12.0" prefWidth="33.0" />
+      <ChoiceBox fx:id="choiceBox" layoutX="1014.0" layoutY="152.0" prefHeight="12.0" prefWidth="33.0" />
       <ImageView fitHeight="279.0" fitWidth="393.0" layoutX="861.0" layoutY="106.0" pickOnBounds="true" preserveRatio="true">
          <image>
             <Image url="@Kuvat/talo.png" />
