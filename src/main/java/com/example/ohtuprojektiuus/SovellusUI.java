@@ -109,7 +109,142 @@ public class SovellusUI extends Application {
      */
     @FXML
     private ListView lwToimitila;
+    /**
+     * AnchorPane,joka on käyttöliittymän pohjapaneeli
+     */
+    @FXML
+    private AnchorPane alkuNakyma;
+    /**
+     * Ohjaimen poistumispainike, jonka avulla poistutaan ohjelmasta
+     */
+    @FXML
+    private Button poistumisPainike;
+    /**
+     * Painnike, jolla voidaan kirjautua sisään
+     */
+    @FXML
+    private Button kirjautumisPainike;
+    /**
+     * Passwordfield salasanalle
+     */
+    @FXML
+    public PasswordField pfSalasana;
+    /**
+     * TextField käyttäjälle
+     */
+    @FXML
+    public TextField tfKayttaja;
 
+    /**
+     * Textfield, johon syötetään uuden käyttäjän nimi
+     */
+    @FXML
+    public TextField tfNimi;
+    /**
+     * Textfield, johon syötetään uuden käyttäjän osoite
+     */
+    @FXML
+    public TextField tfOsoite;
+    /**
+     * Textfield, johon syötetään uuden käyttäjän sähköposti
+     */
+    @FXML
+    public TextField tfEmail;
+    /**
+     * Textfield, johon syötetään uuden käyttäjän puhelinnumero
+     */
+    @FXML
+    public TextField tfPuhelin;
+    /**
+     * Textfield, johon syötetään uuden käyttäjän postinumero
+     */
+    @FXML
+    public TextField tfPostiNro;
+    /**
+     * Textfield, johon syötetään uuden käyttäjän postitoimipaikka
+     */
+    @FXML
+    public TextField tfPostitoimipaikka;
+    /**
+     * Textfield, johon syötetään uuden käyttäjän salasana
+     */
+    @FXML
+    public PasswordField pfPassword;
+
+    /**
+     * Uusi-käyttäjä ikkunassa olevan peruuta napin toiminnallisuus, joka johtaa ohjain näkymään
+     */
+    @FXML
+    private Button peruuta;
+
+    /**
+     * Valitaan päivämäärä, jolloin varataan toimitila
+     */
+    @FXML
+    public DatePicker kalenteri;
+    /**
+     * Painike, jolla varataan tila
+     */
+    @FXML
+    public Button varaa;
+
+    /**
+     * Varaus näkymän kirjaudu-ulos nappi, joka johtaa ohjain näkymään
+     */
+    @FXML
+    private Button varausUlos;
+
+    /**
+     * Palvelut näkymän nappi siirry, joka johtaa lasku näkymään
+     */
+    @FXML
+    private Button siirry;
+    /**
+     * Lasku näkymän kirjaudu ulos nappula, joka johtaa takaisin Ohjain näkymään
+     */
+    @FXML
+    private Button ulosLasku;
+    /**
+     * lasku näkymän Luo uusi varaus napin toiminnallisuudet, joka johtaa takaisin varaus näkymään
+     */
+    @FXML
+    private Button laskuUusiVaraus;
+    /**
+     * Painike, jolla siirrytään asiakastieto-näkymään
+     */
+    @FXML
+    private Button siirryAsiakasTietoihin;
+
+    /**
+     * Lasku näkymän – palaa palveluihin napin toiminnallisuudet, joka johtaa palvelut näkymään
+     */
+    @FXML
+    private Button palveluihinPalaaminen;
+    /**
+     * Paperilaskulle painike
+     */
+    @FXML
+    private Button paperiLasku;
+    /**
+     * Painike, joka palauttaa alkynäkymään
+     */
+    @FXML
+    private Button palaaAlkuNayttoon;
+    /**
+     * Painike sähköpostilaskulle
+     */
+    @FXML
+    private Button sahkoPostiLasku;
+    /**
+     * Painike, joka palauttaa takaisin varaukseen
+     */
+    @FXML
+    private Button paluuVaraukseen;
+    /**
+     * Painike, jolla päästään tarkistelemaan varauksia
+     */
+    @FXML
+    private Button varauksenTarkistus;
 
 
     public static void main(String[] args) {
@@ -135,7 +270,7 @@ public class SovellusUI extends Application {
     }
 
     /**
-     *
+     * Alustaa asiakkaan tiedot ListViewiin
      */
     public void initializeListView() {
         int tokeni = Integer.parseInt(TiedostoonKirjoitus.tiedostostaLukeminen());
@@ -143,6 +278,10 @@ public class SovellusUI extends Application {
         asiakasTiedot.setItems(asiakkaanTiedot);
         // asiakasTiedot.setItems(asiakkaat);
     }
+
+    /**
+     * Alustaa asiakkaan tilanvarauspäivämäärän ListViewiin
+     */
     public void initializepvmListView() {
          int PVMtoken = Integer.parseInt(TiedostoonKirjoitus.tiedostostaLukeminen());
             ObservableList<String> varauspvm = Tietokanta.haeVarausPvm(PVMtoken);
@@ -150,6 +289,9 @@ public class SovellusUI extends Application {
         System.out.println(varauspvm + "varauspvm");
         }
 
+    /**
+     * Alustaa asiaakkaan varatut tilat ListViewiin
+     */
         public void initializevarausListView() {
         int varausToken = Integer.parseInt(TiedostoonKirjoitus.tiedostostaLukeminen());
             ObservableList<String> tuotuLista = Tietokanta.haeVarausToimitila(varausToken);
@@ -188,28 +330,22 @@ public class SovellusUI extends Application {
 
         }
 
-//        ObservableList<Asiakas> asiakkaat = Tietokanta.haeAsiakkaat();
-//
-//        ObservableList<String> asiakasInfoList = FXCollections.observableArrayList();
-//
-//            for (Asiakas asiakas : asiakkaat) {
-//                String asiakasInfo = "Nimi: " + asiakas.getNimi() + ", Email: " + asiakas.getEmail();
-//                asiakasInfoList.add(asiakasInfo);
-//            }
-//
-//            asiakasTiedot.setItems(asiakasInfoList);
 
 
+    /**
+     * Alustaa valittavat toimitilat ChoiceBoxiin
+     */
     public void initializeChoiceBox() {
         Tietokanta.lataaToimitilat(choiceBox);
         System.out.println("Haetaan tietokannasta toimitiloja...");
     }
 
-
+    /**
+     * Tulostaa laskun tiedot lasku-näymään
+     */
     public void tiedotLaskuun() {
-//        laskunTiedot.appendText("Lasku: \n \n");
 
-        System.out.println("moi");
+
         for (String item : TiedostoonKirjoitus.tuoListaTiedostosta()) {
             laskunTiedot.appendText(item  + "\n");
         }
@@ -223,46 +359,43 @@ public class SovellusUI extends Application {
         laskunTiedot.appendText("Yhteensä: " + summaFormatoitu + "€");
     }
 
-        public void initializeTextArea () {
+    /**
+     * Alustaa laskun tiedot TextAreaan
+     */
+    public void initializeTextArea () {
             tiedotLaskuun();
         }
-        @FXML
+
+    /**
+     * Metodi, joka alustaa käyttöliittymän komponentteja
+     */
+    @FXML
         public void initialize () {
             initializeChoiceBox();
             initializeTextArea();
             initializeListView();
             initializepvmListView();
             initializevarausListView();
-            System.out.println("toimisko");
         }
 
-// Luo kayttaja painike
-
-    @FXML
-    private AnchorPane alkuNakyma;
 
 
+    /**
+     *
+     * @param event1 event, joka käynnistää näkymän vaihdon nappia painaessa.
+     * @throws IOException jos FXML-tiedostoa ei voi ladata
+     */
     @FXML
     private void sceneVaihto(ActionEvent event1) throws IOException {
 
-        /**
-         * Tarkistaa mikä luokka käytössä
-         */
         Stage stage = (Stage) ((Node) event1.getSource()).getScene().getWindow();
 
-        /**
-         * Näkymä, johon vaihdetaan ja asetetaan näkymän koko
-         */
+
         Scene uusiKayttajaScene = new Scene(FXMLLoader.load(getClass().getResource("UusiKayttaja.fxml")), 1280, 720);
 
-        /**
-         * Asetetaan scene
-         */
         stage.setScene(uusiKayttajaScene);
 
-        /**
-         *  Asetetaan otsikko ja muita scenen toiminnallisuuksia
-         */
+
         stage.setTitle("Uusikäyttäjä");
         stage.setResizable(false);
         stage.show();
@@ -270,16 +403,18 @@ public class SovellusUI extends Application {
 
 
     /**
-     * Ohjaimen poistumispainikkeen toiminnallisuus
+     *
+     * @param event1 event, joka sulkee ohjelman
      */
-    @FXML
-    private Button poistumisPainike;
-
     public void poistuminen(ActionEvent event1) {
         Platform.exit();
     }
 
-    //virhe ikkuna
+    /**
+     * Näyttää virheilmoituksen käyttäjälle
+     * @param otsikko Virheilmoituksen otsikko
+     * @param viesti Virheilmoituksen viesti
+     */
     public static void virheIkkuna(String otsikko, String viesti) {
         Alert alert = new Alert(Alert.AlertType.ERROR);
         alert.setTitle("Virhe: " + otsikko);
@@ -288,23 +423,18 @@ public class SovellusUI extends Application {
         alert.showAndWait();
     }
 
-    // Kirjautumispainike kesken
-    @FXML
-    private Button kirjautumisPainike;
 
-    @FXML
-    public PasswordField pfSalasana;
-
-    @FXML
-    public TextField tfKayttaja;
-
-
+    /**
+     *
+     * @param event2 event, jolla kirjaudutaan sisään, sekä vaihtaa näkymän varaus-näkymään
+     * @throws IOException jos FXML-tiedostoa ei voi ladata
+     */
     public void kirjautuminen(ActionEvent event2) throws IOException {
         String kayttaja = tfKayttaja.getText();
         String salasana = pfSalasana.getText();
 
 
-        // Tarkista kirjautumistulos
+
         boolean kirjautuminenOnnistui = Tietokanta.kirjauduSisaan(kayttaja, salasana);
 
         if (kirjautuminenOnnistui) {
@@ -320,7 +450,7 @@ public class SovellusUI extends Application {
 
             System.out.println("Kirjautunut ID: " + updatedID);
 
-            // Siirry varausnäkymään
+
             Stage stageVaraus = (Stage) ((Node) event2.getSource()).getScene().getWindow();
             Scene varausNakyma = new Scene(FXMLLoader.load(getClass().getResource("Varaus.fxml")), 1280, 720);
 
@@ -329,48 +459,17 @@ public class SovellusUI extends Application {
             stageVaraus.setResizable(false);
             stageVaraus.show();
         } else {
-            // Ilmoita käyttäjälle epäonnistuneesta kirjautumisesta esimerkiksi tekstikentän kautta
+
             SovellusUI.virheIkkuna("Virhe", "Kirjautuminen epäonnistui. Tarkista käyttäjänimi ja salasana.");
         }
     }
 
 
-//        stage = (Stage) alkuNakyma.getScene().getWindow();
-//        System.out.println("sovellus meni kiinni");
-//
-
-
-    // Määrittää minkä toimistotilan käyttäjä on valinnut
-/* Muutetaan toimistotila ID:ksi??
-            @FXML
-            private ChoiceBox<String> toimistoValinta;
-
-            public void valittuToimisto() {
-                String valittu = toimistoValinta.getValue();
-                System.out.println(valittu);
-
-
-            }
-
-
-*/
-    //luokayttaja painike ja sen toiminnallisuus
-    @FXML
-    public TextField tfNimi;
-    @FXML
-    public TextField tfOsoite;
-    @FXML
-    public TextField tfEmail;
-    @FXML
-    public TextField tfPuhelin;
-    @FXML
-    public TextField tfPostiNro;
-    @FXML
-    public TextField tfPostitoimipaikka;
-    @FXML
-    public PasswordField pfPassword;
-
-
+    /**
+     * Luokäyttäjä-painikkeen toiminta
+     * @param eventJoo event, jolla luodaan käyttäjä, sekä vaihtaa näkymän alkunäkymään
+     * @throws IOException Exception, jos tapahtuu virhe FXML:ää ladatessa
+     */
     @FXML
     public void luoKayttajaButton(ActionEvent eventJoo) throws IOException {
         String nimi = tfNimi.getText();
@@ -393,50 +492,41 @@ public class SovellusUI extends Application {
 
     }
 
-
-    // Peruuttaminen uusikayttaja ikkunassa
     /**
-     * Uusi-käyttäjä ikkunassa olevan peruuta napin toiminnallisuus, joka johtaa ohjain näkymään
+     * Peruuta-painikkeen toiminta
+     * @param event4 event, jolla mennään takaisin ohjainnääkymään
+     * @throws IOException Exception, jos tapahtuu virhe FXML:ää ladatessa
      */
-    @FXML
-    private Button peruuta;
-
     public void peruuttaminen(ActionEvent event4) throws IOException {
 
 
         Stage stage1 = (Stage) ((Node) event4.getSource()).getScene().getWindow();
         Scene ohjainNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
-        /**
-         * Asetetaan scene
-         */
+
         stage1.setScene(ohjainNakyma);
 
-        /**
-         * Otsikon asetus ja muita scenen toiminnallisuuksia
-         */
+
         stage1.setTitle("Vuokratoimistot Oy");
         stage1.setResizable(false);
         stage1.show();
     }
 
 
-    //varaus nappi
-    @FXML
-    public DatePicker kalenteri;
-
-    @FXML
-    public Button varaa;
-
-
+    /**
+     * Asetetaan kirjautunutID käyttäjälle
+     * @param kirjautunutID
+     */
     private void setKirjautunutID(int kirjautunutID) {
         this.kirjautunutID = kirjautunutID;
         System.out.println("testi" + kirjautunutID);
     }
 
-    public int getKirjautunutID() {
-        return kirjautunutID;
-    }
 
+    /**
+     * Varaatoimitila-napin toiminta
+     * @param eventVaraa event, jolla varataan toimitila, sekä tallennetaan varaus tietokantaan
+     * @throws IOException Exception, jos tapahtuu virhe FXML:ää ladatessa
+     */
     public void varaaToimitilaNappi(ActionEvent eventVaraa) throws IOException {
 
 
@@ -446,75 +536,40 @@ public class SovellusUI extends Application {
         int haku = Integer.parseInt(TiedostoonKirjoitus.tiedostostaLukeminen());
 
         System.out.println("Varaajan id:" + kirjautunutID);
-        //Alla on komento millä lisää laskutukseen, mutta kirjautunutID ei päivity oikeaksi vielä eli korjaa se ensimmäisenä kts. rivi 172
-        //UPDATE: tohon kirjautunutID tilalle tarvii saada ilmeisesti se foreign key tai jotain emt oon aika väsyny atm, mutta suorita ja koita tehä varaus ja kato toi mitä tietokantavirhe sanoo konsolissa.
-        Tietokanta.lisaaVaraus(Date.valueOf(kalenteri.getValue()), haku, toimipisteenId);
 
+        Tietokanta.lisaaVaraus(Date.valueOf(kalenteri.getValue()), haku, toimipisteenId);
 
         Stage stage4 = (Stage) ((Node) eventVaraa.getSource()).getScene().getWindow();
         Scene toimiTilaNakyma = new Scene(FXMLLoader.load(getClass().getResource("Palvelut.fxml")), 1280, 720);
 
-
         stage4.setScene(toimiTilaNakyma);
 
-        /**
-         * Otsikon asetus ja muita scenen toiminnallisuuksia
-         */
         stage4.setTitle("Vuokratoimistot Oy");
         stage4.setResizable(false);
         stage4.show();
 
     }
 
-
-
     /**
-     * Varaus näkymän kirjaudu-ulos nappi, joka johtaa ohjain näkymään
+     * Varaus-näkymän-uloskirjautumisnapin toiminta
+     * @param event5 event, joka vaihtaa näkymää alkunäkymään
+     * @throws IOException Exception, jos tapahtuu virhe FXML:ää ladatessa
      */
-    @FXML
-    private Button varausUlos;
-
     public void varauksenUlos(ActionEvent event5) throws IOException {
         Stage stage1 = (Stage) ((Node) event5.getSource()).getScene().getWindow();
         Scene ohjainNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
-        /**
-         * Asetetaan scene
-         */
         stage1.setScene(ohjainNakyma);
 
-        /**
-         * Otsikon asetus ja muita scenen toiminnallisuuksia
-         */
         stage1.setTitle("Vuokratoimistot Oy");
         stage1.setResizable(false);
         stage1.show();
-
-
-        /**
-         * Lasku näkymän napit:
-         */
-
-
     }
-
-    /**
-     * lasku näkymän Luo uusi varaus napin toiminnallisuudet, joka johtaa takaisin varaus näkymään
-     */
-    @FXML
-    private Button laskuUusiVaraus;
 
     public void laskuUusiVaraus(ActionEvent event6) throws IOException {
         Stage stage2 = (Stage) ((Node) event6.getSource()).getScene().getWindow();
         Scene varausNakyma = new Scene(FXMLLoader.load(getClass().getResource("Varaus.fxml")), 1280, 720);
-        /**
-         * Asetetaan scene
-         */
 
         stage2.setScene(varausNakyma);
-
-        /**
-         * Asetetaan otsikko ja muita scenen toiminnallisuuksia
-         */
 
         stage2.setTitle("Varaus");
         stage2.setResizable(false);
@@ -523,61 +578,42 @@ public class SovellusUI extends Application {
     }
 
     /**
-     * Lasku näkymän palaa palveluihin napin toiminnallisuudet, joka johtaa palvelut näkymään
+     * Palveuilin palaus-napin toiminta
+     * @param event7 event, joka alauttaa näkymän takaisin palveluihin Lasku-näkymästä
+     * @throws IOException Exception, jos tapahtuu virhe FXML:ää ladatessa
      */
-    @FXML
-    private Button palveluihinPalaaminen;
-
     public void palveluihinPalaaminen(ActionEvent event7) throws IOException {
         Stage stage3 = (Stage) ((Node) event7.getSource()).getScene().getWindow();
         Scene palvelutNakyma = new Scene(FXMLLoader.load(getClass().getResource("Palvelut.fxml")), 1280, 720);
-        /**
-         * Asetetaan scene
-         */
         stage3.setScene(palvelutNakyma);
 
-        /**
-         * Otsikon asetus ja muita scenen toiminnallisuuksia
-         */
         stage3.setTitle("Palvelut");
         stage3.setResizable(false);
         stage3.show();
     }
 
     /**
-     * Lasku näkymän kirjaudu ulos nappula, joka johtaa takaisin Ohjain näkymään
+     * Lasku-näkymän kirjaudu-ulos-painikkeen toiminta
+     * @param event8 event, joka vaihtaa näkymän
+     * @throws IOException Exception, jos tapahtuu virhe FXML:ää ladatessa
      */
-    @FXML
-    private Button ulosLasku;
-
     public void ulosLasku(ActionEvent event8) throws IOException {
         Stage stage1 = (Stage) ((Node) event8.getSource()).getScene().getWindow();
         Scene ohjainNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
-        /**
-         * Asetetaan secene
-         */
+
         stage1.setScene(ohjainNakyma);
 
-        /**
-         * Otsikon asetus ja muita scenen toiminnallisuuksia
-         */
         stage1.setTitle("Vuokratoimistot Oy");
         stage1.setResizable(false);
         stage1.show();
     }
 
     /**
-     * Palveluiden nappi toiminnot
+     * Siirry-laskuun napin toiminta
+     * Kirjaa valitut palvelut ylös
+     * @param event9 event, joka vaihtaa palvelunäkymästä laskunäkymään
+     * @throws IOException Exception, jos tapahtuu virhe FXML:ää ladatessa
      */
-
-    /**
-     * Palvelut näkymän nappi siirry, joka johtaa lasku näkymään
-     */
-    @FXML
-    private Button siirry;
-
-
-
     public void siirryLaskuun(ActionEvent event9) throws IOException {
 
         int lisahinta = 0;
@@ -637,68 +673,52 @@ public class SovellusUI extends Application {
 
         TiedostoonKirjoitus.PalvelutTiedostoon(palveluLista);
 
-
-
         Stage stage4 = (Stage) ((Node) event9.getSource()).getScene().getWindow();
         Scene laskuNakyma = new Scene(FXMLLoader.load(getClass().getResource("Lasku.fxml")), 1280, 720);
-        /**
-         * Scenen asetus
-         */
         stage4.setScene(laskuNakyma);
 
-        /**
-         * Otsikon asetus ja muita scenen toiminnallisuuksia
-         */
         stage4.setTitle("Lasku");
         stage4.setResizable(false);
         stage4.show();
-
-
-
     }
 
-
-@FXML
-    private Button siirryAsiakasTietoihin;
+    /**
+     * Asiakastiedot-painikkeen toiminta
+     * @param event9 event, joka vaihtaa näkymän varausnäkymästä asiakastieto-näkymään
+     * @throws IOException Exception, jos tapahtuu virhe FXML:ää ladatessa
+     */
     public void siirryAsiakas(ActionEvent event9) throws IOException {
 
         Stage stage5 = (Stage) ((Node) event9.getSource()).getScene().getWindow();
         Scene tietoNakyma = new Scene(FXMLLoader.load(getClass().getResource("Asiakastiedot.fxml")), 1280, 720);
-        /**
-         * Scenen asetus
-         */
         stage5.setScene(tietoNakyma);
 
-        /**
-         * Otsikon asetus ja muita scenen toiminnallisuuksia
-         */
         stage5.setTitle("Lasku");
         stage5.setResizable(false);
         stage5.show();
     }
-@FXML
-    private Button palaaAlkuNayttoon;
 
+    /**
+     *
+     * @param event9 event, joka vaihtaa takaisin alkunäkymään
+     * @throws IOException Exception, jos tapahtuu virhe FXML:ää ladatessa
+     */
     public void palaAlkuun(ActionEvent event9) throws IOException {
 
             Stage stage5 = (Stage) ((Node) event9.getSource()).getScene().getWindow();
             Scene alkuNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
-            /**
-             * Scenen asetus
-             */
+
             stage5.setScene(alkuNakyma);
 
-            /**
-             * Otsikon asetus ja muita scenen toiminnallisuuksia
-             */
             stage5.setTitle("Lasku");
             stage5.setResizable(false);
             stage5.show();
         }
-        @FXML
-        private Button paperiLasku;
-        @FXML
-        private Button sahkoPostiLasku;
+    /**
+     *
+     * @param event9 event, joka tekee pop-up-ilmoituksen
+     * @throws IOException Exception, jos tapahtuu virhe FXML:ää ladatessa
+     */
         public void sahkoPostiLasku(ActionEvent event9) throws IOException {
 
 
@@ -708,9 +728,6 @@ public class SovellusUI extends Application {
             Label laskuSahkoPostiin = new Label("Lasku lähetetty sähköpostiin");
             laskuSahkoPostiin.setStyle("-fx-font-size: 14;");
 
-
-
-
             VBox spPopup = new VBox(10);
             Scene scene = new Scene(spPopup,400,200);
             popupStage.setScene(scene);
@@ -726,25 +743,14 @@ public class SovellusUI extends Application {
                     popupStage.close();
                 }
             });
-
-
-            // Show the popup
             popupStage.showAndWait();
-
-
-//            final Popup SahkoLaskuPopup = new Popup();
-//            SahkoLaskuPopup.setX(300);
-//            SahkoLaskuPopup.setY(200);
-//            SahkoLaskuPopup.getContent().add(laskuSahkoPostiin);
-//            SahkoLaskuPopup.setAutoHide(true);
-//
-//            Stage currentStage = (Stage) ((Node) event9.getSource()).getScene().getWindow();
-//
-//
-//            SahkoLaskuPopup.show(currentStage);
         }
 
-
+    /**
+     *
+     * @param event10 event, joka tekee popup-ilmoituksen
+     * @throws IOException Exception, jos tapahtuu virhe FXML:ää ladatessa
+     */
         public void paperLasku(ActionEvent event10) throws IOException {
             Stage popupStage = new Stage();
             popupStage.setTitle("Paperilasku");
@@ -753,8 +759,6 @@ public class SovellusUI extends Application {
             laskuSahkoPostiin.setStyle("-fx-font-size: 14;");
 
 
-
-
             VBox spPopup = new VBox(10);
             Scene scene = new Scene(spPopup,400,200);
             popupStage.setScene(scene);
@@ -770,69 +774,56 @@ public class SovellusUI extends Application {
                     popupStage.close();
                 }
             });
-
-
-            // Show the popup
             popupStage.showAndWait();
-
-
         }
 
-public void asiakkaanPoisto(ActionEvent event11) throws IOException {
+    /**
+     * Poista asiakas-painikkeen toiminta
+     * @param event11 event, joka palauttaa näkymän alkunäkymään, sekä poistaa asiakkaan tietokannasta
+     * @throws IOException Exception, jos tapahtuu virhe FXML:ää ladatessa
+     */
+    public void asiakkaanPoisto(ActionEvent event11) throws IOException {
 
             int poistettavaID = Integer.valueOf(TiedostoonKirjoitus.tiedostostaLukeminen());
     Tietokanta.poistaKayttaja(poistettavaID);
     Stage stage7 = (Stage) ((Node) event11.getSource()).getScene().getWindow();
     Scene alkuNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
-    /**
-     * Scenen asetus
-     */
-    stage7.setScene(alkuNakyma);
+        stage7.setScene(alkuNakyma);
 
-    /**
-     * Otsikon asetus ja muita scenen toiminnallisuuksia
-     */
-    stage7.setTitle("Lasku");
+        stage7.setTitle("Lasku");
     stage7.setResizable(false);
     stage7.show();
-
 }
-@FXML
-private Button paluuVaraukseen;
+    /**
+     *
+     * @param event11 event, joka vaihtaa näkymää takaisin Varaus-näkymään
+     * @throws IOException Exception, jos tapahtuu virhe FXML:ää ladatessa
+     */
     public void paluuVaraus(ActionEvent event11) throws IOException {
 
         int poistettavaID = Integer.valueOf(TiedostoonKirjoitus.tiedostostaLukeminen());
         Stage stage7 = (Stage) ((Node) event11.getSource()).getScene().getWindow();
         Scene alkuNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
-        /**
-         * Scenen asetus
-         */
         stage7.setScene(alkuNakyma);
 
-        /**
-         * Otsikon asetus ja muita scenen toiminnallisuuksia
-         */
         stage7.setTitle("Vuokratoimistot Oy");
         stage7.setResizable(false);
         stage7.show();
 
     }
-@FXML
-    private Button varauksenTarkistus;
 
+    /**
+     *
+     * @param event11 event, joka vaihtaa varausnäkymän näkymään, jossa on käyttäjän tekemät varaukset
+     * @throws IOException Exception, jos tapahtuu virhe FXML:ää ladatessa
+     */
     public void varaustenTarkistus(ActionEvent event11) throws IOException {
 
         int poistettavaID = Integer.valueOf(TiedostoonKirjoitus.tiedostostaLukeminen());
         Stage stage7 = (Stage) ((Node) event11.getSource()).getScene().getWindow();
         Scene alkuNakyma = new Scene(FXMLLoader.load(getClass().getResource("AsiakkaanVaraukset.fxml")), 1280, 720);
-        /**
-         * Scenen asetus
-         */
         stage7.setScene(alkuNakyma);
 
-        /**
-         * Otsikon asetus ja muita scenen toiminnallisuuksia
-         */
         stage7.setTitle("Asiakkaan varaukset");
         stage7.setResizable(false);
         stage7.show();

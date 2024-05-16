@@ -4,12 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="Kirjoitettu javadoc Tiedostonkirjoitukseen JL.">
+    <list default="true" id="0a90df54-fe71-409e-93ab-4019a988c104" name="Changes" comment="java-doc-kommentointia, JH">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/KirjautunutToken.txt" beforeDir="false" afterPath="$PROJECT_DIR$/KirjautunutToken.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PalveluidenHinta.txt" beforeDir="false" afterPath="$PROJECT_DIR$/PalveluidenHinta.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README" beforeDir="false" afterPath="$PROJECT_DIR$/README" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ValitutPalvelut.txt" beforeDir="false" afterPath="$PROJECT_DIR$/ValitutPalvelut.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/ohtuprojektiuus/SovellusUI.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -497,21 +494,21 @@
       <option name="project" value="LOCAL" />
       <updated>1715892673604</updated>
     </task>
-    <task id="LOCAL-00146" summary="Kirjoitettu javadoc tietokantaluokkaan JL.">
+    <task id="LOCAL-00146" summary="Varaukset nakyviin AsiakkaanVaraukset-nakymaan, JH">
       <option name="closed" value="true" />
-      <created>1715896410411</created>
+      <created>1715895137427</created>
       <option name="number" value="00146" />
       <option name="presentableId" value="LOCAL-00146" />
       <option name="project" value="LOCAL" />
-      <updated>1715896410411</updated>
+      <updated>1715895137427</updated>
     </task>
-    <task id="LOCAL-00147" summary="Kirjoitettu javadoc Tiedostonkirjoitukseen JL.">
+    <task id="LOCAL-00147" summary="java-doc-kommentointia, JH">
       <option name="closed" value="true" />
-      <created>1715897119458</created>
+      <created>1715896367516</created>
       <option name="number" value="00147" />
       <option name="presentableId" value="LOCAL-00147" />
       <option name="project" value="LOCAL" />
-      <updated>1715897119458</updated>
+      <updated>1715896367516</updated>
     </task>
     <option name="localTasksCounter" value="148" />
     <servers />
@@ -554,9 +551,9 @@
     <MESSAGE value="Tämän hetken toimiva versio, JH" />
     <MESSAGE value="metodia tehty JL" />
     <MESSAGE value="Kayttajan varauksiin paasee, JH" />
-    <MESSAGE value="Kirjoitettu javadoc tietokantaluokkaan JL." />
-    <MESSAGE value="Kirjoitettu javadoc Tiedostonkirjoitukseen JL." />
-    <option name="LAST_COMMIT_MESSAGE" value="Kirjoitettu javadoc Tiedostonkirjoitukseen JL." />
+    <MESSAGE value="Varaukset nakyviin AsiakkaanVaraukset-nakymaan, JH" />
+    <MESSAGE value="java-doc-kommentointia, JH" />
+    <option name="LAST_COMMIT_MESSAGE" value="java-doc-kommentointia, JH" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
