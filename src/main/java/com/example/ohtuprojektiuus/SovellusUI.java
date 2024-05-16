@@ -735,6 +735,49 @@ public void asiakkaanPoisto(ActionEvent event11) throws IOException {
     stage7.show();
 
 }
+@FXML
+private Button paluuVaraukseen;
+    public void paluuVaraus(ActionEvent event11) throws IOException {
+
+        int poistettavaID = Integer.valueOf(TiedostoonKirjoitus.tiedostostaLukeminen());
+        Tietokanta.poistaKayttaja(poistettavaID);
+        Stage stage7 = (Stage) ((Node) event11.getSource()).getScene().getWindow();
+        Scene alkuNakyma = new Scene(FXMLLoader.load(getClass().getResource("Ohjain.fxml")), 1280, 720);
+        /**
+         * Scenen asetus
+         */
+        stage7.setScene(alkuNakyma);
+
+        /**
+         * Otsikon asetus ja muita scenen toiminnallisuuksia
+         */
+        stage7.setTitle("Vuokratoimistot Oy");
+        stage7.setResizable(false);
+        stage7.show();
+
+    }
+@FXML
+    private Button varauksenTarkistus;
+
+    public void varaustenTarkistus(ActionEvent event11) throws IOException {
+
+        int poistettavaID = Integer.valueOf(TiedostoonKirjoitus.tiedostostaLukeminen());
+        Tietokanta.poistaKayttaja(poistettavaID);
+        Stage stage7 = (Stage) ((Node) event11.getSource()).getScene().getWindow();
+        Scene alkuNakyma = new Scene(FXMLLoader.load(getClass().getResource("AsiakkaanVaraukset.fxml")), 1280, 720);
+        /**
+         * Scenen asetus
+         */
+        stage7.setScene(alkuNakyma);
+
+        /**
+         * Otsikon asetus ja muita scenen toiminnallisuuksia
+         */
+        stage7.setTitle("Asiakkaan varaukset");
+        stage7.setResizable(false);
+        stage7.show();
+
+    }
 
 }
 

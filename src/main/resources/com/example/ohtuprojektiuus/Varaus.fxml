@@ -47,7 +47,7 @@
       <font>
          <Font size="14.0" />
       </font></Button>
-   <Button layoutX="1070.0" layoutY="565.0" mnemonicParsing="false" onAction="#varaustenTarkistus" prefHeight="63.0" prefWidth="104.0" text="Varaukset">
+   <Button fx:id="varauksenTarkistus" layoutX="1070.0" layoutY="565.0" mnemonicParsing="false" onAction="#varaustenTarkistus" prefHeight="63.0" prefWidth="104.0" text="Varaukset">
       <font>
          <Font size="14.0" />
       </font>

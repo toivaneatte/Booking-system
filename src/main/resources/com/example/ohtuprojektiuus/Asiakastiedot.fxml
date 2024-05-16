@@ -7,6 +7,7 @@
 
 <AnchorPane prefHeight="705.0" prefWidth="1280.0" style="-fx-background-color: c3c3c3;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
    <children>
+
       <Label layoutX="1116.0" layoutY="685.0" prefHeight="17.0" prefWidth="92.0" text="Versio @ 1.0.1" />
 
       <Button fx:id="poistaAsiakas" layoutX="598.0" layoutY="373.0" mnemonicParsing="false" onAction="#asiakkaanPoisto" prefHeight="52.0" prefWidth="139.0" text="Poista käyttäjä" textFill="#c91515">
