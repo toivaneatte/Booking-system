@@ -64,42 +64,123 @@ public class Tietokanta extends Asiakas {
      *
      * @return
      */
-    public static ObservableList<Asiakas> haeAsiakkaat() {
-        ObservableList<Asiakas> asiakkaat = FXCollections.observableArrayList();
+
+    public static ObservableList<String> haeAsiakkaat(int tokeni) {
+        ArrayList<String> asiakasTiedot = new ArrayList<>();
 
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
         String salasana = "nukahelmi";
 
-        // SQL-kysely asiakkaiden hakemiseksi
-        String sql = "SELECT * FROM asiakas";
+        // SQL-kysely asiakkaan tietojen hakemiseksi asiakas_ID:n perusteella
+        String sql = "SELECT * FROM asiakas WHERE asiakas_ID = ?";
 
         try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
-             Statement lause = yhteys.createStatement();
-             ResultSet tulos = lause.executeQuery(sql)) {
+             PreparedStatement valmisteltuLause = yhteys.prepareStatement(sql)) {
 
-            // Käydään läpi jokainen asiakas ja lisätään tiedot listaan
-            while (tulos.next()) {
-                int asiakasID = tulos.getInt("asiakas_ID");
-                String nimi = tulos.getString("nimi");
-                String osoite = tulos.getString("osoite");
-                String email = tulos.getString("email");
-                String puhelin_nro = tulos.getString("puhelin_nro");
-                String postinro = tulos.getString("postinro");
-                String postitoimipaikka = tulos.getString("postitoimipaikka");
-                String password = tulos.getString("password");
+            // Asetetaan parametri kyselyyn
+            valmisteltuLause.setInt(1, tokeni);
 
-                // Luodaan uusi Asiakas-olio ja lisätään se listaan
-                Tietokanta asiakas = new Tietokanta(asiakasID, nimi, osoite, email, puhelin_nro, postinro, postitoimipaikka, password);
-                asiakkaat.add(asiakas);
+            // Suoritetaan kysely ja käsitellään tulokset
+            try (ResultSet tulos = valmisteltuLause.executeQuery()) {
+                if (tulos.next()) {
+                    asiakasTiedot.add(tulos.getString("nimi"));
+                    asiakasTiedot.add(tulos.getString("osoite"));
+                    asiakasTiedot.add(tulos.getString("email"));
+                    asiakasTiedot.add(tulos.getString("puhelin_nro"));
+                    asiakasTiedot.add(tulos.getString("postinro"));
+                    asiakasTiedot.add(tulos.getString("postitoimipaikka"));
+                }
             }
 
         } catch (SQLException e) {
             System.out.println("Tietokantavirhe: " + e.getMessage());
         }
-        return asiakkaat; // Palautetaan asiakaslista
+
+        // Muutetaan ArrayList ObservableList-tyyppiseksi ja palautetaan se
+        ObservableList<String> observableAsiakasTiedot = FXCollections.observableArrayList(asiakasTiedot);
+        return observableAsiakasTiedot; // Palautetaan asiakastiedot observable-listana
     }
+
+
+
+
+
+//    public static List<String> haeAsiakkaat(int asiakasID) {
+//        List<String> asiakasTiedot = new ArrayList<>();
+//
+//        // Tietokannan tiedot
+//        String url = "jdbc:mysql://localhost:3306/ohtu";
+//        String käyttäjä = "root";
+//        String salasana = "nukahelmi";
+//
+//        // SQL-kysely asiakkaan tietojen hakemiseksi asiakas_ID:n perusteella
+//        String sql = "SELECT * FROM asiakas WHERE asiakas_ID = ?";
+//
+//        try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
+//             PreparedStatement valmisteltuLause = yhteys.prepareStatement(sql)) {
+//
+//            // Asetetaan parametri kyselyyn
+//            valmisteltuLause.setInt(1, asiakasID);
+//
+//            // Suoritetaan kysely ja käsitellään tulokset
+//            try (ResultSet tulos = valmisteltuLause.executeQuery()) {
+//                if (tulos.next()) {
+//                    asiakasTiedot.add(tulos.getString("nimi"));
+//                    asiakasTiedot.add(tulos.getString("osoite"));
+//                    asiakasTiedot.add(tulos.getString("email"));
+//                    asiakasTiedot.add(tulos.getString("puhelin_nro"));
+//                    asiakasTiedot.add(tulos.getString("postinro"));
+//                    asiakasTiedot.add(tulos.getString("postitoimipaikka"));
+//                }
+//            }
+//
+//        } catch (SQLException e) {
+//            System.out.println("Tietokantavirhe: " + e.getMessage());
+//        }
+//        ObservableList<Asiakas> observableAsiakkaat = FXCollections.observableArrayList(asiakasTiedot);
+//        return asiakasTiedot; // Palautetaan asiakastiedot listana
+//    }
+
+
+
+//    public static ObservableList<Asiakas> haeAsiakkaat(String token) {
+//        ObservableList<Asiakas> asiakkaat = FXCollections.observableArrayList();
+//
+//        // Tietokannan tiedot
+//        String url = "jdbc:mysql://localhost:3306/ohtu";
+//        String käyttäjä = "root";
+//        String salasana = "nukahelmi";
+//
+//        // SQL-kysely asiakkaiden hakemiseksi
+//        String sql = "SELECT * FROM asiakas where asiakas_id = ?";
+//
+//        try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
+//             Statement lause = yhteys.createStatement();
+//             ResultSet tulos = lause.executeQuery(sql)) {
+//
+//            // Käydään läpi jokainen asiakas ja lisätään tiedot listaan
+//            while (tulos.next()) {
+//                int asiakasID = tulos.getInt("asiakas_ID");
+//                String nimi = tulos.getString("nimi");
+//                String osoite = tulos.getString("osoite");
+//                String email = tulos.getString("email");
+//                String puhelin_nro = tulos.getString("puhelin_nro");
+//                String postinro = tulos.getString("postinro");
+//                String postitoimipaikka = tulos.getString("postitoimipaikka");
+//                String password = tulos.getString("password");
+//
+//                // Luodaan uusi Asiakas-olio ja lisätään se listaan
+//                Tietokanta asiakas = new Tietokanta(asiakasID, nimi, osoite, email, puhelin_nro, postinro, postitoimipaikka, password);
+//                asiakkaat.add(asiakas);
+//            }
+//
+//        } catch (SQLException e) {
+//            System.out.println("Tietokantavirhe: " + e.getMessage());
+//        }
+//        return asiakkaat; // Palautetaan asiakaslista
+//    }
 
 
     //Poistetaan kayttaja
@@ -108,19 +189,29 @@ public class Tietokanta extends Asiakas {
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
         String salasana = "nukahelmi";
-
-        String sql = "DELETE FROM asiakas WHERE asiakas_ID = tunnus;";
-        int a = 2;
+        String sql1 = "DELETE FROM varaus WHERE asiakas_ID = ?;";
+        String sql2 = "DELETE FROM asiakas WHERE asiakas_ID = ?";
+        int a = 0;
         try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
-             PreparedStatement pst = yhteys.prepareStatement(sql)) {
+             PreparedStatement pst = yhteys.prepareStatement(sql1)) {
 
-         //   pst.setString(1, String.valueOf(tunnus));
+            pst.setInt(1,(tunnus));
+            a = pst.executeUpdate();
+        } catch (SQLException e) {
+            System.out.println("Tietokantavirhe: " + e.getMessage());
+        }
 
+        try (Connection yhteys = DriverManager.getConnection(url, käyttäjä, salasana);
+             PreparedStatement pst = yhteys.prepareStatement(sql2)) {
+
+            pst.setInt(1,(tunnus));
+            a = pst.executeUpdate();
         } catch (SQLException e) {
             System.out.println("Tietokantavirhe: " + e.getMessage());
         }
         return a;
     }
+
 
 
     //hae asiakkaan ID

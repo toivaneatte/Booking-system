@@ -34,7 +34,7 @@ import java.util.ArrayList;
 
 public class SovellusUI extends Application {
     @FXML
-    private ListView<Asiakas> asiakasTiedot;
+    private ListView<String> asiakasTiedot;
 
 
     private int kirjautunutID = -1;
@@ -72,7 +72,8 @@ public class SovellusUI extends Application {
 
     @Override
     public void start(Stage primaryStage) throws IOException {
-        System.out.println("Tuleeko tiedot tänne" + Tietokanta.haeAsiakkaat() );
+        int tokeni = Integer.parseInt(TiedostoonKirjoitus.tiedostostaLukeminen());
+        System.out.println("Tuleeko tiedot tänne" + Tietokanta.haeAsiakkaat(tokeni) );
 
 
 
@@ -121,9 +122,10 @@ public class SovellusUI extends Application {
 
     }
     public void initializeListView() {
-
-        ObservableList<Asiakas> asiakkaat = Tietokanta.haeAsiakkaat();
-        asiakasTiedot.setItems(asiakkaat);
+        int tokeni = Integer.parseInt(TiedostoonKirjoitus.tiedostostaLukeminen());
+        ObservableList<String> asiakkaanTiedot = Tietokanta.haeAsiakkaat(tokeni);
+        asiakasTiedot.setItems(asiakkaanTiedot);
+       // asiakasTiedot.setItems(asiakkaat);
 
 
 //        ObservableList<Asiakas> asiakkaat = Tietokanta.haeAsiakkaat();
@@ -597,7 +599,7 @@ public class SovellusUI extends Application {
 @FXML
     private Button siirryAsiakasTietoihin;
     public void siirryAsiakas(ActionEvent event9) throws IOException {
-        Tietokanta.haeAsiakkaat();
+
         Stage stage5 = (Stage) ((Node) event9.getSource()).getScene().getWindow();
         Scene tietoNakyma = new Scene(FXMLLoader.load(getClass().getResource("Asiakastiedot.fxml")), 1280, 720);
         /**
