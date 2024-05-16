@@ -147,7 +147,7 @@ public class SovellusUI extends Application {
 
 
     public void tiedotLaskuun() {
-        laskunTiedot.appendText("Lasku: \n \n");
+//        laskunTiedot.appendText("Lasku: \n \n");
 
         System.out.println("moi");
         for (String item : TiedostoonKirjoitus.tuoListaTiedostosta()) {

@@ -7,6 +7,8 @@
 
 <AnchorPane fx:id="alkuNakyma" prefHeight="705.0" prefWidth="1208.0" style="-fx-background-color: c3c3c3;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
    <children>
+      <Label layoutX="1116.0" layoutY="685.0" prefHeight="17.0" prefWidth="92.0" text="Versio @ 1.0.1" />
+
       <Label layoutX="315.0" layoutY="64.0" prefHeight="93.0" prefWidth="626.0" text="Vuokratoimistot Oy">
          <font>
             <Font name="Arial" size="64.0" />
@@ -38,6 +40,7 @@
          </font></Button>
       <Button fx:id="poistumisPainike" layoutX="1072.0" layoutY="568.0" mnemonicParsing="false" onAction="#poistuminen" prefHeight="63.0" prefWidth="104.0" text="Poistu" />
 
-      <ListView fx:id="asiakasTiedot" layoutX="121.0" layoutY="203.0" prefHeight="200.0" prefWidth="200.0" visible="false"/>
+      <ListView fx:id="asiakasTiedot" layoutX="121.0" layoutY="203.0" prefHeight="200.0" prefWidth="200.0" visible="false" />
+      <Label layoutX="1116.0" layoutY="685.0" prefHeight="17.0" prefWidth="92.0" text="Versio @ 1.0.1" />
    </children>
 </AnchorPane>

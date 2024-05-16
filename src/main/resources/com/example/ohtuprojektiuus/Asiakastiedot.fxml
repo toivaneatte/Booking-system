@@ -7,14 +7,15 @@
 
 <AnchorPane prefHeight="705.0" prefWidth="1280.0" style="-fx-background-color: c3c3c3;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ohtuprojektiuus.SovellusUI">
    <children>
-      <Button fx:id="poistaAsiakas" layoutX="614.0" layoutY="496.0" mnemonicParsing="false" prefHeight="52.0" prefWidth="107.0" text="Poista" onAction="#asiakkaanPoisto">
+      <Label layoutX="1116.0" layoutY="685.0" prefHeight="17.0" prefWidth="92.0" text="Versio @ 1.0.1" />
+
+      <Button fx:id="poistaAsiakas" layoutX="598.0" layoutY="373.0" mnemonicParsing="false" onAction="#asiakkaanPoisto" prefHeight="52.0" prefWidth="139.0" text="Poista käyttäjä" textFill="#c91515">
          <font>
             <Font size="14.0" />
          </font>
       </Button>
        <TextArea fx:id="laskunTiedot" editable="false" layoutX="10.0" layoutY="14.0" prefHeight="445.0" prefWidth="823.0" visible="false" />
-       <ListView fx:id="asiakasTiedot" layoutX="510.0" layoutY="79.0" prefHeight="402.0" prefWidth="315.0" />
-      <Button fx:id="palaaAlkuNayttoon" layoutX="614.0" layoutY="559.0" mnemonicParsing="false" prefHeight="52.0" prefWidth="107.0" text="Palaa" onAction="#palaAlkuun">
+      <Button fx:id="palaaAlkuNayttoon" layoutX="616.0" layoutY="445.0" mnemonicParsing="false" onAction="#palaAlkuun" prefHeight="52.0" prefWidth="107.0" text="Palaa">
          <font>
             <Font size="14.0" />
          </font>
@@ -26,6 +27,37 @@
          </image>
       </ImageView>
       <Label layoutX="1125.0" layoutY="23.0" prefHeight="20.0" prefWidth="129.0" text="Vuokratoimistot Oy">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+       <ListView fx:id="asiakasTiedot" layoutX="512.0" layoutY="197.0" prefHeight="144.0" prefWidth="315.0" />
+      <Label layoutX="456.0" layoutY="196.0" prefHeight="20.0" prefWidth="55.0" text="Käyttäjä">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="463.0" layoutY="219.0" prefHeight="20.0" prefWidth="42.0" text="Osoite">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="435.0" layoutY="241.0" prefHeight="20.0" prefWidth="75.0" text="Sähköposti">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="410.0" layoutY="264.0" prefHeight="20.0" prefWidth="100.0" text="Puhelinnumero">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="425.0" layoutY="289.0" prefHeight="20.0" prefWidth="82.0" text="Postinumero">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="402.0" layoutY="312.0" prefHeight="25.0" prefWidth="107.0" text="Postitoimipaikka">
          <font>
             <Font size="14.0" />
          </font>

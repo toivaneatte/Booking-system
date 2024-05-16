@@ -29,7 +29,7 @@ public class Tietokanta extends Asiakas {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely asiakkaan lisäämiseksi
         String sql = "INSERT INTO asiakas (nimi, osoite, email, puhelin_nro, postinro, postitoimipaikka, password)" +
@@ -71,7 +71,7 @@ public class Tietokanta extends Asiakas {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely asiakkaan tietojen hakemiseksi asiakas_ID:n perusteella
         String sql = "SELECT * FROM asiakas WHERE asiakas_ID = ?";
@@ -188,7 +188,7 @@ public class Tietokanta extends Asiakas {
     public static Integer poistaKayttaja(Integer tunnus) {
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
         String sql1 = "DELETE FROM varaus WHERE asiakas_ID = ?;";
         String sql2 = "DELETE FROM asiakas WHERE asiakas_ID = ?";
         int a = 0;
@@ -221,7 +221,7 @@ public class Tietokanta extends Asiakas {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely asiakkaan ID:n hakemiseksi käyttäjänimen perusteella
         String sql = "SELECT asiakas_ID FROM Asiakas WHERE nimi = ?";
@@ -251,7 +251,7 @@ public class Tietokanta extends Asiakas {
     public static boolean kirjauduSisaan(String nimi, String password) {
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
 
         String sql = "SELECT * FROM asiakas WHERE nimi = ? AND password = ?";
@@ -296,7 +296,7 @@ public class Tietokanta extends Asiakas {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
 
         // SQL-kysely varauksen lisäämiseksi
@@ -324,7 +324,7 @@ public class Tietokanta extends Asiakas {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely varauksen hakemiseksi
         String sql = "SELECT * FROM Varaus WHERE varaus_ID = ?";
@@ -366,7 +366,7 @@ public class Tietokanta extends Asiakas {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely toimipisteen lisäämiseksi
         String sql = "INSERT INTO Toimipiste (nimi, osoite, postinro, postitoimipaikka, puhelin) VALUES (?, ?, ?, ?, ?)";
@@ -398,7 +398,7 @@ public class Tietokanta extends Asiakas {
     public static Integer haeToimipisteet(String nimi) {
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         String sql = "SELECT toimipiste_ID FROM toimipiste WHERE nimi = ?";
         Integer toimipisteenId = null;
@@ -426,7 +426,7 @@ public class Tietokanta extends Asiakas {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // Tehdään SQL-kysely toimitilojen hakemiseksi
         String sql = "SELECT nimi FROM toimipiste";
@@ -472,7 +472,7 @@ public class Tietokanta extends Asiakas {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely palvelun lisäämiseksi
         String sql = "INSERT INTO Palvelu (nimi, tyyppi, kuvaus, hinta, alv, toimipiste_ID) VALUES (?, ?, ?, ?, ?, ?)";
@@ -504,7 +504,7 @@ public class Tietokanta extends Asiakas {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely kaikkien palveluiden hakemiseksi
         String sql = "SELECT * FROM Palvelu";
@@ -547,7 +547,7 @@ public class Tietokanta extends Asiakas {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely laskun lisäämiseksi
         String sql = "INSERT INTO Lasku (alv, asiakas_ID, nimi, osoite, postinro, postitoimipaikka, summa)" +
@@ -592,7 +592,7 @@ public class Tietokanta extends Asiakas {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelminukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely laskun hakemiseksi
         String sql = "SELECT * FROM Lasku WHERE lasku_ID = ?";
