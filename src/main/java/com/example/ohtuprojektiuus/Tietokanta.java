@@ -1,5 +1,6 @@
 package com.example.ohtuprojektiuus;
 
+import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.scene.control.ChoiceBox;
 
@@ -7,7 +8,11 @@ import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
 
-public class Tietokanta {
+public class Tietokanta extends Asiakas {
+    public Tietokanta(int asiakasID, String nimi, String osoite, String email, String puhelinNro, String postinro, String postitoimipaikka, String password) {
+        super();
+    }
+
     /**
      * Asiakkaan tietoja.
      *
@@ -24,7 +29,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely asiakkaan lisäämiseksi
         String sql = "INSERT INTO asiakas (nimi, osoite, email, puhelin_nro, postinro, postitoimipaikka, password)" +
@@ -59,11 +64,13 @@ public class Tietokanta {
      *
      * @return
      */
-    public static ObservableList haeAsiakkaat() {
+    public static ObservableList<Asiakas> haeAsiakkaat() {
+        ObservableList<Asiakas> asiakkaat = FXCollections.observableArrayList();
+
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely asiakkaiden hakemiseksi
         String sql = "SELECT * FROM asiakas";
@@ -72,32 +79,29 @@ public class Tietokanta {
              Statement lause = yhteys.createStatement();
              ResultSet tulos = lause.executeQuery(sql)) {
 
-            // Käydään läpi jokainen asiakas ja tulostetaan tiedot
+            // Käydään läpi jokainen asiakas ja lisätään tiedot listaan
             while (tulos.next()) {
                 int asiakasID = tulos.getInt("asiakas_ID");
                 String nimi = tulos.getString("nimi");
                 String osoite = tulos.getString("osoite");
                 String email = tulos.getString("email");
-                int puhelin_nro = tulos.getInt("puhelin_nro");
-                int postinro = tulos.getInt("postinro");
+                String puhelin_nro = tulos.getString("puhelin_nro");
+                String postinro = tulos.getString("postinro");
                 String postitoimipaikka = tulos.getString("postitoimipaikka");
                 String password = tulos.getString("password");
 
-                System.out.println("Asiakas ID: " + asiakasID);
-                System.out.println("Nimi: " + nimi);
-                System.out.println("Osoite: " + osoite);
-                System.out.println("Email: " + email);
-                System.out.println("Puhelinnumero: " + puhelin_nro);
-                System.out.println("Postinumero: " + postinro);
-                System.out.println("Postitoimipaikka: " + postitoimipaikka);
-                System.out.println("Salasana: " + password);
+                // Luodaan uusi Asiakas-olio ja lisätään se listaan
+                Tietokanta asiakas = new Tietokanta(asiakasID, nimi, osoite, email, puhelin_nro, postinro, postitoimipaikka, password);
+                asiakkaat.add(asiakas);
             }
 
         } catch (SQLException e) {
             System.out.println("Tietokantavirhe: " + e.getMessage());
         }
-        return null;
+        return asiakkaat; // Palautetaan asiakaslista
     }
+
+
 
     //hae asiakkaan ID
     public static int haeAsiakkaanID(String nimi) {
@@ -106,7 +110,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely asiakkaan ID:n hakemiseksi käyttäjänimen perusteella
         String sql = "SELECT asiakas_ID FROM Asiakas WHERE nimi = ?";
@@ -136,7 +140,7 @@ public class Tietokanta {
     public static boolean kirjauduSisaan(String nimi, String password) {
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
 
         String sql = "SELECT * FROM asiakas WHERE nimi = ? AND password = ?";
@@ -181,7 +185,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
 
         // SQL-kysely varauksen lisäämiseksi
@@ -209,7 +213,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely varauksen hakemiseksi
         String sql = "SELECT * FROM Varaus WHERE varaus_ID = ?";
@@ -251,7 +255,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely toimipisteen lisäämiseksi
         String sql = "INSERT INTO Toimipiste (nimi, osoite, postinro, postitoimipaikka, puhelin) VALUES (?, ?, ?, ?, ?)";
@@ -283,7 +287,7 @@ public class Tietokanta {
     public static Integer haeToimipisteet(String nimi) {
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         String sql = "SELECT toimipiste_ID FROM toimipiste WHERE nimi = ?";
         Integer toimipisteenId = null;
@@ -311,7 +315,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // Tehdään SQL-kysely toimitilojen hakemiseksi
         String sql = "SELECT nimi FROM toimipiste";
@@ -357,7 +361,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely palvelun lisäämiseksi
         String sql = "INSERT INTO Palvelu (nimi, tyyppi, kuvaus, hinta, alv, toimipiste_ID) VALUES (?, ?, ?, ?, ?, ?)";
@@ -389,7 +393,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely kaikkien palveluiden hakemiseksi
         String sql = "SELECT * FROM Palvelu";
@@ -432,7 +436,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely laskun lisäämiseksi
         String sql = "INSERT INTO Lasku (alv, asiakas_ID, nimi, osoite, postinro, postitoimipaikka, summa)" +
@@ -477,7 +481,7 @@ public class Tietokanta {
         // Tietokannan tiedot
         String url = "jdbc:mysql://localhost:3306/ohtu";
         String käyttäjä = "root";
-        String salasana = "nukahelminukahelmi";
+        String salasana = "Moimoi1212";
 
         // SQL-kysely laskun hakemiseksi
         String sql = "SELECT * FROM Lasku WHERE lasku_ID = ?";
